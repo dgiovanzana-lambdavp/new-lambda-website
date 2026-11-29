@@ -3,14 +3,11 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import Hero from '@/components/Hero';
-import PortfolioCard from '@/components/PortfolioCard';
-import { portfolioCompanies, focusAreas } from '@/lib/data';
+import PortfolioPreviewSection from '@/components/marketing/PortfolioPreviewSection';
+import { focusAreas } from '@/lib/data';
 import Button from '@/components/Button';
 
 export default function HomePage() {
-  // Get first 6 portfolio companies for homepage preview
-  const featuredCompanies = portfolioCompanies.slice(0, 6);
-
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
@@ -134,34 +131,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Portfolio Preview */}
-      <section className="section-padding bg-tactical-gray/20">
-        <div className="container-custom">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            viewport={{ once: true }}
-            className="text-center mb-16"
-          >
-            <h2 className="text-4xl md:text-5xl font-bold mb-6">
-              Portfolio <span className="text-foreground">Companies</span>
-            </h2>
-            <Button href="/portfolio" variant="secondary" size="lg">
-              View All Companies
-            </Button>
-          </motion.div>
-
-          <div className="flex flex-wrap justify-center gap-8">
-            {featuredCompanies.map((company, index) => (
-              <div key={company.id} className="w-full md:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.33rem)] max-w-sm">
-                <PortfolioCard company={company} index={index} />
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
+      <PortfolioPreviewSection />
 
       {/* CTA Section */}
       <section className="section-padding bg-gradient-to-r from-tactical-navy to-tactical-green">
