@@ -1132,6 +1132,44 @@ export const TERM_LOAN_AMORTIZING_POST: BlogPostMeta = {
   breadcrumbsTitle: "Bullet Loan vs Amortizing Loan",
 };
 
+const WHAT_IS_A_CAP_TABLE_SLUG = "what-is-a-cap-table";
+
+const WHAT_IS_A_CAP_TABLE_DATE = "2026-11-29";
+
+const WHAT_IS_A_CAP_TABLE_H2_TEXTS = [
+  "The direct answer",
+  "What is a cap table?",
+  "What is the difference between authorized, issued, and outstanding shares?",
+  "What kinds of shares show up on a cap table?",
+  "How do you read your share of the company on a cap table?",
+  "What is dilution, and how does a cap table change?",
+  "Is a cap table the same thing as market cap?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const WHAT_IS_A_CAP_TABLE_HEADINGS: BlogHeading[] =
+  WHAT_IS_A_CAP_TABLE_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const WHAT_IS_A_CAP_TABLE_POST: BlogPostMeta = {
+  slug: WHAT_IS_A_CAP_TABLE_SLUG,
+  metaTitle: "What Is a Cap Table and How Does It Work?",
+  h1: "What Is a Cap Table and How Does It Work?",
+  description:
+    "A cap table is the list of who owns a company's shares. Learn authorized shares, outstanding shares, dilution, and why a cap table is not market cap.",
+  category: "Growth capital",
+  date: WHAT_IS_A_CAP_TABLE_DATE,
+  updated: WHAT_IS_A_CAP_TABLE_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage: "/blog/featured-what-is-a-cap-table-hero.jpg",
+  ogImage: `/og/blog-${WHAT_IS_A_CAP_TABLE_SLUG}.jpg`,
+  breadcrumbsTitle: "What Is a Cap Table",
+};
+
 const OPTIONS_VS_WARRANTS_SLUG = "options-vs-warrants";
 
 const OPTIONS_VS_WARRANTS_DATE = "2026-11-28";
@@ -1926,6 +1964,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  WHAT_IS_A_CAP_TABLE_POST,
   OPTIONS_VS_WARRANTS_POST,
   SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_POST,
   GOVERNMENT_CONTRACT_TYPE_CASH_GAP_POST,
@@ -2055,6 +2094,7 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (slug === WHAT_IS_A_CAP_TABLE_SLUG) return WHAT_IS_A_CAP_TABLE_HEADINGS;
   if (slug === OPTIONS_VS_WARRANTS_SLUG) return OPTIONS_VS_WARRANTS_HEADINGS;
   return [];
 }
@@ -2146,6 +2186,7 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (slug === WHAT_IS_A_CAP_TABLE_SLUG) return WHAT_IS_A_CAP_TABLE_JSON_LD;
   if (slug === OPTIONS_VS_WARRANTS_SLUG) return OPTIONS_VS_WARRANTS_JSON_LD;
   return null;
 }
@@ -4345,6 +4386,73 @@ export const PURCHASE_ORDER_BALANCE_JSON_LD = {
     {
       "@type": "FAQPage",
       mainEntity: PURCHASE_ORDER_BALANCE_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const WHAT_IS_A_CAP_TABLE_FAQ: FaqItem[] = [
+  {
+    question: "What is a cap table?",
+    answer:
+      "It is the company's list of who owns its shares, what kind, and how many. It tends to show ownership on a set date.",
+  },
+  {
+    question: "What is the difference between authorized and outstanding shares?",
+    answer:
+      "Authorized shares are the most the company may issue. Outstanding shares are the ones owners still hold. The official ownership formula uses the outstanding number.",
+  },
+  {
+    question: "How do you read your share of the company?",
+    answer:
+      "Take the shares you own. Divide by the shares outstanding. A fully diluted view also counts rights to buy shares later (our reading). Ask your counsel which view you see.",
+  },
+  {
+    question: "What is dilution?",
+    answer:
+      "Dilution happens when a company issues new shares. Each old owner then holds a smaller slice. The cap table changes when the new shares are issued.",
+  },
+  {
+    question: "Is a cap table the same as market cap?",
+    answer:
+      "No. A cap table is the ownership list. Market cap is the value of a public company's shares. It is the share price times the shares outstanding.",
+  },
+  {
+    question: "Are common stock and preferred stock the same?",
+    answer:
+      "No. They are the two main kinds of stock. In the general official picture, preferred stock usually gets dividends first. It also comes first if the company is wound up. The exact rights are in the company's papers.",
+  },
+];
+
+export const WHAT_IS_A_CAP_TABLE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "What Is a Cap Table and How Does It Work?",
+      description:
+        "A cap table is the list of who owns a company's shares. Learn authorized shares, outstanding shares, dilution, and why a cap table is not market cap.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-11-29",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: WHAT_IS_A_CAP_TABLE_FAQ.map((item) => ({
         "@type": "Question",
         name: item.question,
         acceptedAnswer: {
