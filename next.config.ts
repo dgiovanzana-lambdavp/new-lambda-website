@@ -21,6 +21,12 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/:path*",
+        has: [{ type: "host", value: "lambdavp.com" }],
+        destination: "https://www.lambdavp.com/:path*",
+        statusCode: 301,
+      },
+      {
         source: DEAD_GROWTH_DEBT_PATH,
         destination: VENTURE_DEBT_VS_VC_PATH,
         statusCode: 301,
