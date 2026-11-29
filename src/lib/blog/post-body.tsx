@@ -34,6 +34,7 @@ import ExtraWorkGovernmentContractModificationPostContent from "@/components/blo
 import GovernmentContractCloseoutFinalInvoicePaymentPostContent from "@/components/blog/GovernmentContractCloseoutFinalInvoicePaymentPostContent";
 import GovernmentPaymentOffsetWarrantHoldPostContent from "@/components/blog/GovernmentPaymentOffsetWarrantHoldPostContent";
 import GovernmentStopWorkOrderPaymentPostContent from "@/components/blog/GovernmentStopWorkOrderPaymentPostContent";
+import WhatIsACapTablePostContent from "@/components/blog/WhatIsACapTablePostContent";
 import OptionsVsWarrantsPostContent from "@/components/blog/OptionsVsWarrantsPostContent";
 import SelfFundedGrowthGovernmentContractorsPostContent from "@/components/blog/SelfFundedGrowthGovernmentContractorsPostContent";
 import GovernmentContractTypeCashGapPostContent from "@/components/blog/GovernmentContractTypeCashGapPostContent";
@@ -51,6 +52,7 @@ import {
   DATA_CENTER_LEASE_POST,
   GOVERNMENT_CONTRACT_CLOSEOUT_FINAL_INVOICE_PAYMENT_POST,
   GOVERNMENT_PAYMENT_OFFSET_WARRANT_HOLD_POST,
+  WHAT_IS_A_CAP_TABLE_POST,
   OPTIONS_VS_WARRANTS_POST,
   SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_POST,
   GOVERNMENT_CONTRACT_TYPE_CASH_GAP_POST,
@@ -97,6 +99,8 @@ import {
 
 /** Article body only (no chrome). Shared by the blog page and agent markdown export. */
 export function BlogPostBody({ slug }: { slug: string }) {
+  if (slug === WHAT_IS_A_CAP_TABLE_POST.slug)
+    return <WhatIsACapTablePostContent />;
   if (slug === OPTIONS_VS_WARRANTS_POST.slug)
     return <OptionsVsWarrantsPostContent />;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_POST.slug)
