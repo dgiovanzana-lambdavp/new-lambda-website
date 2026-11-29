@@ -1,7 +1,4 @@
-'use client';
-
 import React from 'react';
-import { motion, useReducedMotion } from 'framer-motion';
 import type { PortfolioCompany } from '@/lib/data';
 
 function monogram(name: string) {
@@ -13,23 +10,9 @@ function monogram(name: string) {
     .toUpperCase();
 }
 
-export default function PortfolioPreviewCard({
-  company,
-  index,
-}: {
-  company: PortfolioCompany;
-  index: number;
-}) {
-  const reduceMotion = useReducedMotion();
-
+export default function PortfolioPreviewCard({ company }: { company: PortfolioCompany }) {
   return (
-    <motion.article
-      className="portfolio-preview-card group flex h-full flex-col"
-      initial={reduceMotion ? false : { opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.2 }}
-      transition={{ duration: 0.5, delay: reduceMotion ? 0 : index * 0.08 }}
-    >
+    <article className="portfolio-preview-card group flex h-full flex-col">
       <a
         href={company.website}
         target="_blank"
@@ -57,6 +40,6 @@ export default function PortfolioPreviewCard({
           </span>
         </div>
       </a>
-    </motion.article>
+    </article>
   );
 }

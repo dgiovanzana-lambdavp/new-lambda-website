@@ -1,5 +1,3 @@
-'use client';
-
 import React from 'react';
 import { portfolioCompanies } from '@/lib/data';
 import PortfolioPreviewCard from '@/components/marketing/PortfolioPreviewCard';
@@ -15,21 +13,13 @@ export default function PortfolioPreviewSection() {
           <h2 className="text-4xl font-semibold leading-[0.95] tracking-tight text-foreground md:text-5xl">
             Portfolio <span className="text-foreground">Companies</span>
           </h2>
-          <PillLink
-            href="/portfolio"
-            variant="secondary"
-            showArrow
-            className="hidden md:inline-flex"
-          >
+          <PillLink href="/portfolio" variant="secondary" showArrow className="w-fit">
             View all companies
           </PillLink>
         </div>
-        <PillLink href="/portfolio" variant="secondary" showArrow className="mb-8 md:hidden">
-          View all companies
-        </PillLink>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
-          {featuredCompanies.map((company, index) => (
-            <PortfolioPreviewCard key={company.id} company={company} index={index} />
+          {featuredCompanies.map((company) => (
+            <PortfolioPreviewCard key={company.id} company={company} />
           ))}
         </div>
       </div>

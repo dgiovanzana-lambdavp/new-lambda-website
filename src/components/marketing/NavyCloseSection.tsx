@@ -1,7 +1,4 @@
-'use client';
-
 import React from 'react';
-import { motion, useReducedMotion } from 'framer-motion';
 import PillLink from '@/components/marketing/PillLink';
 
 type NavyCloseSectionProps = {
@@ -21,18 +18,10 @@ export default function NavyCloseSection({
   secondaryHref,
   secondaryLabel,
 }: NavyCloseSectionProps) {
-  const reduceMotion = useReducedMotion();
-
   return (
     <section className="navy-close-band section-padding relative overflow-hidden">
       <div className="container-custom relative z-10">
-        <motion.div
-          className="mx-auto max-w-3xl text-center"
-          initial={reduceMotion ? false : { opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.35 }}
-          transition={{ duration: 0.55 }}
-        >
+        <div className="mx-auto max-w-3xl text-center">
           <h2 className="mb-6 text-4xl font-semibold leading-[0.95] tracking-tight text-white md:text-5xl">
             {heading}
           </h2>
@@ -54,7 +43,7 @@ export default function NavyCloseSection({
               {secondaryLabel}
             </PillLink>
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

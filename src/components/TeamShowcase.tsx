@@ -1,11 +1,9 @@
 'use client';
 
 import React from 'react';
-import { motion, useReducedMotion } from 'framer-motion';
 import { TeamMember } from '@/lib/data';
 
 const BIO_CHIPS: Record<string, string[]> = {
-  'domenic-giovanzana': ['Caio Terra Academy'],
   'seamus-ruiz-earle': ['Forbes 30 Under 30, 2022', 'Pavilion', 'Dreamforce'],
   'cameron-broussard': ['SS&C Blue Prism'],
 };
@@ -56,18 +54,11 @@ export default function TeamShowcase({
   member: TeamMember;
   index: number;
 }) {
-  const reduceMotion = useReducedMotion();
   const reverse = index % 2 === 1;
   const chips = BIO_CHIPS[member.id] ?? [];
 
   return (
-    <motion.article
-      initial={reduceMotion ? false : { opacity: 0, y: 24 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: '-60px' }}
-      transition={{ duration: 0.55 }}
-      className="scroll-mt-28 grid items-start gap-10 border-b border-border py-16 last:border-b-0 md:grid-cols-2 md:gap-12 lg:gap-16 lg:py-24"
-    >
+    <article className="scroll-mt-28 grid items-start gap-10 border-b border-border py-16 last:border-b-0 md:grid-cols-2 md:gap-12 lg:gap-16 lg:py-24">
       <div className={`w-full ${reverse ? 'md:order-2' : ''}`}>
         <div className="team-portrait-sticky relative mx-auto aspect-[4/5] max-w-md overflow-hidden rounded-2xl border border-border bg-[#F3F4F6] shadow-sm md:max-w-none">
           {member.image ? (
@@ -121,6 +112,6 @@ export default function TeamShowcase({
         ) : null}
         <SocialLinks member={member} />
       </div>
-    </motion.article>
+    </article>
   );
 }
