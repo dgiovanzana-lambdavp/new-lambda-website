@@ -112,6 +112,70 @@
     @apply hover:scale-105 hover:shadow-xl hover:shadow-accent/10;
   }
 
+  .section-kicker {
+    @apply text-xs font-semibold uppercase tracking-[0.22em];
+  }
+
+  .below-hero-band {
+    position: relative;
+    margin-top: -6rem;
+    padding-top: calc(4rem + 2.5rem);
+    background: linear-gradient(
+      to bottom,
+      hsl(220 70% 18% / 0.35) 0,
+      hsl(220 70% 18% / 0.12) 4rem,
+      #ffffff 7.5rem
+    );
+  }
+
+  .navy-close-band {
+    background-color: #0e234e;
+  }
+
+  .navy-close-band::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    opacity: 0.05;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.35'/%3E%3C/svg%3E");
+  }
+
+  .team-portrait-sticky {
+    @apply md:top-28 md:self-start;
+  }
+
+  @media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+    .team-portrait-sticky {
+      position: sticky;
+    }
+  }
+
+  .portfolio-preview-card-link {
+    transition:
+      transform 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 0.3s ease,
+      box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .portfolio-preview-card:hover .portfolio-preview-card-link {
+      transform: translateY(-4px);
+      border-color: hsl(210 100% 42% / 0.35);
+      box-shadow: 0 18px 40px -24px hsl(210 100% 42% / 0.45);
+    }
+
+    .focus-bento-tile {
+      transition:
+        transform 0.35s ease,
+        border-color 0.35s ease;
+    }
+
+    .focus-bento-tile:hover {
+      transform: translateY(-2px);
+    }
+  }
+
   .text-gradient {
     @apply bg-gradient-to-r from-accent to-accent/80 bg-clip-text text-transparent;
   }
@@ -160,7 +224,44 @@
   }
 }
 
-/* First section after a hero: white strip at top aligns with the hero gap. */
-.section-after-hero {
-  background: linear-gradient(to bottom, #ffffff 44px, hsl(220 25% 45% / 0.2) 44px);
+@keyframes lore-ticker-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.lore-ticker-animated:hover .lore-ticker-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lore-ticker-track {
+    animation: lore-ticker-scroll 48s linear infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .lore-ticker-animated {
+    display: none;
+  }
+
+  .lore-ticker-static {
+    display: block !important;
+  }
+
+  .portfolio-preview-card:hover .portfolio-preview-card-link,
+  .focus-bento-tile:hover {
+    transform: none !important;
+  }
+
+  .portfolio-preview-media .group-hover\:scale-\[1\.04\] {
+    transform: none !important;
+  }
 }

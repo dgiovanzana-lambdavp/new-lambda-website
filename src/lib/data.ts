@@ -85,7 +85,7 @@ export const portfolioCompanies: PortfolioCompany[] = [
   {
     id: 'pdhi',
     name: 'PDHI',
-    description: 'Powering Digital Health & Welness Solutions',
+    description: 'Powering Digital Health & Wellness Solutions',
     website: 'https://www.pdhi.com/',
     logo: '',
     category: 'Healthcare Technology',
