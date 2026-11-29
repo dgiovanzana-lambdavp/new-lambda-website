@@ -69,7 +69,7 @@ export const portfolioCompanies: PortfolioCompany[] = [
     name: 'Databento',
     description: 'Real-time financial market data platform for institutional traders',
     website: 'https://databento.com',
-    logo: '/portfolio-logos/databento-logo.png',
+    logo: '/portfolio-logos/databento-logo.svg',
     category: 'Financial Markets',
     founded: '2019',
   },
