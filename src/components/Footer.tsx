@@ -36,14 +36,8 @@ const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="relative overflow-hidden border-t border-[#172136] bg-[#0E234E]">
-      <div
-        className="footer-ghost-wordmark pointer-events-none absolute inset-x-0 bottom-0 select-none font-display text-[clamp(4rem,18vw,11rem)] font-bold leading-none tracking-tight text-white/[0.04]"
-        aria-hidden
-      >
-        Lambda
-      </div>
-      <div className="container-custom relative z-10">
+    <footer className="bg-gray-900 border-t border-gray-700">
+      <div className="container-custom">
         <div className="py-16">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {/* Company Info */}
@@ -110,7 +104,7 @@ const Footer: React.FC = () => {
             whileInView={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.3 }}
             viewport={{ once: true }}
-            className="border-t border-white/15 mt-12 pt-8"
+            className="border-t border-gray-700 mt-12 pt-8"
           >
             <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
               <p className="text-gray-300 text-sm">
