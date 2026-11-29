@@ -1,15 +1,6 @@
 import React from 'react';
 import type { PortfolioCompany } from '@/lib/data';
 
-function monogram(name: string) {
-  return name
-    .split(/\s+/)
-    .map((part) => part[0])
-    .join('')
-    .slice(0, 3)
-    .toUpperCase();
-}
-
 export default function PortfolioPreviewCard({ company }: { company: PortfolioCompany }) {
   return (
     <article className="portfolio-preview-card group flex h-full flex-col">
@@ -20,10 +11,20 @@ export default function PortfolioPreviewCard({ company }: { company: PortfolioCo
         className="portfolio-preview-card-link flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
       >
         <div className="portfolio-preview-media relative aspect-[16/10] overflow-hidden bg-[#F3F4F6]">
-          <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-[#0E234E]/8 to-accent/10 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04] motion-reduce:transform-none">
-            <span className="font-display text-4xl font-semibold tracking-tight text-[#0E234E]/80 md:text-5xl">
-              {monogram(company.name)}
-            </span>
+          <div className="absolute inset-0 flex items-center justify-center p-8 transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04] motion-reduce:transform-none md:p-10">
+            {company.logo ? (
+              <img
+                src={company.logo}
+                alt={company.name}
+                width={240}
+                height={96}
+                className="max-h-12 w-auto max-w-[80%] object-contain md:max-h-14"
+              />
+            ) : (
+              <span className="text-center font-display text-2xl font-semibold tracking-tight text-[#0E234E] md:text-3xl">
+                {company.name}
+              </span>
+            )}
           </div>
           <span className="portfolio-preview-pill pointer-events-none absolute bottom-3 left-3 translate-y-2 rounded-full border border-border bg-white/95 px-3 py-1 text-xs font-semibold text-foreground opacity-0 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:translate-y-0 group-hover:opacity-100 motion-reduce:static motion-reduce:translate-y-0 motion-reduce:opacity-100">
             Learn more →
