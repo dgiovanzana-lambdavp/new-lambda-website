@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import PortfolioCard from '@/components/PortfolioCard';
+import PortfolioPreviewCard from '@/components/marketing/PortfolioPreviewCard';
 import NewsCard from '@/components/NewsCard';
 import Button from '@/components/Button';
 import { portfolioCompanies, newsItems } from '@/lib/data';
@@ -101,7 +101,7 @@ export default function PortfolioPage() {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="w-full md:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.33rem)] max-w-sm"
               >
-                <PortfolioCard company={company} index={index} />
+                <PortfolioPreviewCard company={company} />
               </motion.div>
             ))}
           </motion.div>
