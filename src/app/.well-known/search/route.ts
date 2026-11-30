@@ -11,10 +11,10 @@ function parseQueryFromGet(url: URL): string {
 export async function GET(request: Request) {
   const url = new URL(request.url);
   const accept = request.headers.get("accept") ?? "";
-  const res = searchResponse(parseQueryFromGet(url), accept);
+  const res = searchResponse(parseQueryFromGet(url), accept, { emptyAsHint: true });
   return new NextResponse(res.body, {
     status: res.status,
-    headers: { "Content-Type": res.contentType },
+    headers: { "Content-Type": res.contentType, ...res.headers },
   });
 }
 
@@ -28,7 +28,7 @@ export async function QUERY(request: Request) {
   const res = searchResponse(query, accept);
   return new NextResponse(res.body, {
     status: res.status,
-    headers: { "Content-Type": res.contentType },
+    headers: { "Content-Type": res.contentType, ...res.headers },
   });
 }
 
@@ -43,6 +43,6 @@ export async function POST(request: Request) {
   const res = searchResponse(query, accept);
   return new NextResponse(res.body, {
     status: res.status,
-    headers: { "Content-Type": res.contentType },
+    headers: { "Content-Type": res.contentType, ...res.headers },
   });
 }

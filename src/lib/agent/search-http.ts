@@ -44,11 +44,29 @@ export function runSearch(query: string, limit = 15): SearchHit[] {
   return searchSite(query, limit);
 }
 
+export type SearchHttpResponse = {
+  status: number;
+  body: string;
+  contentType: string;
+  headers?: Record<string, string>;
+};
+
 export function searchResponse(
   query: string,
   accept: string,
-): { status: number; body: string; contentType: string } {
+  opts?: { emptyAsHint?: boolean },
+): SearchHttpResponse {
   if (!query) {
+    if (opts?.emptyAsHint) {
+      return {
+        status: 200,
+        body: JSON.stringify({
+          hint: 'Use ?q=... or JSON {"q":"..."}',
+        }),
+        contentType: "application/json",
+        headers: { "X-Robots-Tag": "noindex" },
+      };
+    }
     return {
       status: 400,
       body: JSON.stringify({

@@ -7,6 +7,7 @@ import {
   readMarkdownForPath,
   searchSite,
 } from "@/lib/agent/search-index";
+import { searchResponse } from "@/lib/agent/search-http";
 
 describe("agent artifacts", () => {
   it("search index exists after prebuild", () => {
@@ -27,6 +28,22 @@ describe("agent artifacts", () => {
     expect(readMarkdownForPath("/blog")).toMatch(/Blog/);
     expect(readMarkdownForPath("/privacy")).toMatch(/Privacy Policy/i);
     expect(readMarkdownForPath("/terms")).toMatch(/Terms of Service/i);
+  });
+
+  it("empty GET search query returns 200 hint with noindex", () => {
+    const res = searchResponse("", "application/json", { emptyAsHint: true });
+    expect(res.status).toBe(200);
+    expect(res.headers?.["X-Robots-Tag"]).toBe("noindex");
+    const body = JSON.parse(res.body) as { hint?: string; error?: string };
+    expect(body.hint).toContain("?q=");
+    expect(body.error).toBeUndefined();
+  });
+
+  it("empty QUERY search query still returns 400", () => {
+    const res = searchResponse("", "application/json");
+    expect(res.status).toBe(400);
+    expect(res.headers?.["X-Robots-Tag"]).toBeUndefined();
+    expect(JSON.parse(res.body).error).toBe("missing_query");
   });
 
   it("search returns relevant site hits", () => {

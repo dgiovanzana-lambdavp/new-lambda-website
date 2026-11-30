@@ -45,7 +45,7 @@ export async function middleware(request: NextRequest) {
     const res = searchResponse(query, accept);
     return new NextResponse(res.body, {
       status: res.status,
-      headers: { "Content-Type": res.contentType },
+      headers: { "Content-Type": res.contentType, ...res.headers },
     });
   }
 
