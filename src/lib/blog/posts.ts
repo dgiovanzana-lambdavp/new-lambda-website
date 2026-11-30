@@ -1132,6 +1132,45 @@ export const TERM_LOAN_AMORTIZING_POST: BlogPostMeta = {
   breadcrumbsTitle: "Bullet Loan vs Amortizing Loan",
 };
 
+const WHAT_IS_AN_ACCREDITED_INVESTOR_SLUG = "what-is-an-accredited-investor";
+
+const WHAT_IS_AN_ACCREDITED_INVESTOR_DATE = "2026-11-30";
+
+const WHAT_IS_AN_ACCREDITED_INVESTOR_H2_TEXTS = [
+  "The direct answer",
+  "What is an accredited investor?",
+  "Why does the accredited investor label exist?",
+  "How does a person qualify as an accredited investor?",
+  "Can your own directors and officers be accredited investors?",
+  "Can a company, trust, or fund be an accredited investor?",
+  "Why does the accredited label matter when your company raises money?",
+  "What is a Form D, and is it public?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const WHAT_IS_AN_ACCREDITED_INVESTOR_HEADINGS: BlogHeading[] =
+  WHAT_IS_AN_ACCREDITED_INVESTOR_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const WHAT_IS_AN_ACCREDITED_INVESTOR_POST: BlogPostMeta = {
+  slug: WHAT_IS_AN_ACCREDITED_INVESTOR_SLUG,
+  metaTitle: "What Is an Accredited Investor? A Plain Guide for Founders",
+  h1: "What Is an Accredited Investor? A Plain Guide for Founders",
+  description:
+    "An accredited investor meets tests in an SEC rule. Learn who qualifies, why the label exists, and why it matters when your company raises private money.",
+  category: "Growth capital",
+  date: WHAT_IS_AN_ACCREDITED_INVESTOR_DATE,
+  updated: WHAT_IS_AN_ACCREDITED_INVESTOR_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage: "/blog/featured-what-is-an-accredited-investor-hero.jpg",
+  ogImage: `/og/blog-${WHAT_IS_AN_ACCREDITED_INVESTOR_SLUG}.jpg`,
+  breadcrumbsTitle: "What Is an Accredited Investor",
+};
+
 const WHAT_IS_A_CAP_TABLE_SLUG = "what-is-a-cap-table";
 
 const WHAT_IS_A_CAP_TABLE_DATE = "2026-11-29";
@@ -1964,6 +2003,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  WHAT_IS_AN_ACCREDITED_INVESTOR_POST,
   WHAT_IS_A_CAP_TABLE_POST,
   OPTIONS_VS_WARRANTS_POST,
   SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_POST,
@@ -2094,6 +2134,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (slug === WHAT_IS_AN_ACCREDITED_INVESTOR_SLUG)
+    return WHAT_IS_AN_ACCREDITED_INVESTOR_HEADINGS;
   if (slug === WHAT_IS_A_CAP_TABLE_SLUG) return WHAT_IS_A_CAP_TABLE_HEADINGS;
   if (slug === OPTIONS_VS_WARRANTS_SLUG) return OPTIONS_VS_WARRANTS_HEADINGS;
   return [];
@@ -2186,6 +2228,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (slug === WHAT_IS_AN_ACCREDITED_INVESTOR_SLUG)
+    return WHAT_IS_AN_ACCREDITED_INVESTOR_JSON_LD;
   if (slug === WHAT_IS_A_CAP_TABLE_SLUG) return WHAT_IS_A_CAP_TABLE_JSON_LD;
   if (slug === OPTIONS_VS_WARRANTS_SLUG) return OPTIONS_VS_WARRANTS_JSON_LD;
   return null;
@@ -4386,6 +4430,73 @@ export const PURCHASE_ORDER_BALANCE_JSON_LD = {
     {
       "@type": "FAQPage",
       mainEntity: PURCHASE_ORDER_BALANCE_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const WHAT_IS_AN_ACCREDITED_INVESTOR_FAQ: FaqItem[] = [
+  {
+    question: "What is an accredited investor?",
+    answer:
+      "A person or entity that meets one of the tests in Rule 501(a) of Regulation D, such as income, net worth, certain licenses, or being a director or executive officer of the company selling. The test applies at the time of the sale.",
+  },
+  {
+    question: "Why do accredited investors matter to a company raising money?",
+    answer:
+      "Some common exemptions from SEC registration let a company sell to accredited investors, with limits on everyone else. The label can decide who is in your pool of potential investors.",
+  },
+  {
+    question: "Does my home count toward net worth for this test?",
+    answer:
+      "No. The value of your primary residence is not included. There are special rules for a mortgage or other debt on the home, explained in the SEC's investor bulletin.",
+  },
+  {
+    question: "Are a company's directors and officers accredited investors?",
+    answer:
+      "The rule lists directors, executive officers, and general partners of the company selling as accredited investors. Ask your counsel who counts as an executive officer.",
+  },
+  {
+    question: "Does being accredited mean an investment is safe?",
+    answer:
+      "No. The SEC's investor bulletin says these offerings involve unique risks and an investor could lose the entire investment.",
+  },
+  {
+    question: "Is a Form D public?",
+    answer:
+      "Yes. After it is filed, a company's Form D is publicly available on EDGAR, the SEC's electronic filing system.",
+  },
+];
+
+export const WHAT_IS_AN_ACCREDITED_INVESTOR_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "What Is an Accredited Investor? A Plain Guide for Founders",
+      description:
+        "An accredited investor meets tests in an SEC rule. Learn who qualifies, why the label exists, and why it matters when your company raises private money.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-11-30",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: WHAT_IS_AN_ACCREDITED_INVESTOR_FAQ.map((item) => ({
         "@type": "Question",
         name: item.question,
         acceptedAnswer: {
