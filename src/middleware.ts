@@ -28,9 +28,15 @@ function wantsMarkdown(request: NextRequest): boolean {
 
 function rewriteMarkdown(request: NextRequest, pagePath: string) {
   const url = request.nextUrl.clone();
-  url.pathname = MARKDOWN_INTERNAL;
-  url.searchParams.set("path", pagePath);
+  const norm = normalizeMarkdownRewritePath(pagePath);
+  url.pathname = `${MARKDOWN_INTERNAL}/${norm}`;
+  url.search = "";
   return NextResponse.rewrite(url);
+}
+
+function normalizeMarkdownRewritePath(pagePath: string): string {
+  if (pagePath === "/" || pagePath === "/index") return "index";
+  return pagePath.replace(/^\//, "");
 }
 
 export async function middleware(request: NextRequest) {

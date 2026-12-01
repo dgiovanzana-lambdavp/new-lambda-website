@@ -7,6 +7,7 @@ import {
   readMarkdownForPath,
   searchSite,
 } from "@/lib/agent/search-index";
+import { pagePathFromMarkdownSegments } from "@/lib/agent/markdown-http";
 import { pathIsGone } from "@/lib/agent/gone-paths";
 import { searchResponse } from "@/lib/agent/search-http";
 
@@ -46,6 +47,15 @@ describe("agent artifacts", () => {
     expect(res.status).toBe(200);
     expect(res.body).toContain('meta name="robots" content="noindex"');
     expect(res.body).toContain("QUERY");
+  });
+
+  it("maps markdown API path segments to page paths", () => {
+    expect(pagePathFromMarkdownSegments(undefined)).toBe("/");
+    expect(pagePathFromMarkdownSegments(["index"])).toBe("/");
+    expect(pagePathFromMarkdownSegments(["about"])).toBe("/about");
+    expect(pagePathFromMarkdownSegments(["blog", "options-vs-warrants"])).toBe(
+      "/blog/options-vs-warrants",
+    );
   });
 
   it("markdown paths resolve to distinct page bodies", () => {

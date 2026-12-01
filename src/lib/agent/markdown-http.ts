@@ -6,32 +6,25 @@ import {
   readMarkdownForPath,
 } from "@/lib/agent/search-index";
 
-export const dynamic = "force-dynamic";
-
-function pathFromBlogSlug(path: string): string {
-  const m = path.match(/^\/blog\/([^/]+)$/);
-  if (m) return `/blog/${m[1]}`;
-  return path;
+export function pagePathFromMarkdownSegments(segments: string[] | undefined): string {
+  if (!segments?.length) return "/";
+  if (segments.length === 1 && segments[0] === "index") return "/";
+  return normalizeAgentPath(`/${segments.join("/")}`);
 }
 
-export async function GET(request: Request) {
-  const url = new URL(request.url);
-  const raw = url.searchParams.get("path") ?? "/";
-  let pagePath = normalizeAgentPath(raw);
-  pagePath = pathFromBlogSlug(pagePath);
+export function markdownResponseForPagePath(pagePath: string): NextResponse {
+  const norm = pagePath === "/index" ? "/" : normalizeAgentPath(pagePath);
 
-  if (pagePath === "/index") pagePath = "/";
-
-  if (pathIsGone(pagePath)) {
+  if (pathIsGone(norm)) {
     return new NextResponse(null, { status: 410 });
   }
 
-  const body = readMarkdownForPath(pagePath);
+  const body = readMarkdownForPath(norm);
   if (!body) {
     return NextResponse.json({ error: "not_found" }, { status: 404 });
   }
 
-  const canonical = canonicalUrlForPath(pagePath);
+  const canonical = canonicalUrlForPath(norm);
   const headers = new Headers({
     "Content-Type": "text/markdown; charset=utf-8",
     "Content-Disposition": "inline",
