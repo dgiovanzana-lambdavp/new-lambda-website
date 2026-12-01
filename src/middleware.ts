@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
+import { pathIsGone } from "@/lib/agent/gone-paths";
 import { AGENT_SEARCH_PATH, SITE_ORIGIN } from "@/lib/agent/constants";
 import {
   parseSearchQueryFromBody,
@@ -27,9 +28,15 @@ function wantsMarkdown(request: NextRequest): boolean {
 
 function rewriteMarkdown(request: NextRequest, pagePath: string) {
   const url = request.nextUrl.clone();
-  url.pathname = MARKDOWN_INTERNAL;
-  url.searchParams.set("path", pagePath);
+  const norm = normalizeMarkdownRewritePath(pagePath);
+  url.pathname = `${MARKDOWN_INTERNAL}/${norm}`;
+  url.search = "";
   return NextResponse.rewrite(url);
+}
+
+function normalizeMarkdownRewritePath(pagePath: string): string {
+  if (pagePath === "/" || pagePath === "/index") return "index";
+  return pagePath.replace(/^\//, "");
 }
 
 export async function middleware(request: NextRequest) {
@@ -45,12 +52,16 @@ export async function middleware(request: NextRequest) {
     const res = searchResponse(query, accept);
     return new NextResponse(res.body, {
       status: res.status,
-      headers: { "Content-Type": res.contentType },
+      headers: { "Content-Type": res.contentType, ...res.headers },
     });
   }
 
   if (pathname.startsWith("/api/") || pathname.startsWith("/.well-known/")) {
     return NextResponse.next();
+  }
+
+  if (pathIsGone(pathname)) {
+    return new NextResponse(null, { status: 410 });
   }
 
   if (pathname.endsWith(".md")) {

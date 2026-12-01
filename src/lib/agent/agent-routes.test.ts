@@ -7,6 +7,9 @@ import {
   readMarkdownForPath,
   searchSite,
 } from "@/lib/agent/search-index";
+import { pagePathFromMarkdownSegments } from "@/lib/agent/markdown-http";
+import { pathIsGone } from "@/lib/agent/gone-paths";
+import { searchResponse } from "@/lib/agent/search-http";
 
 describe("agent artifacts", () => {
   it("search index exists after prebuild", () => {
@@ -18,6 +21,7 @@ describe("agent artifacts", () => {
     expect(txt).toContain("/.well-known/search");
     expect(txt).toContain(".md");
     expect(txt).not.toContain("\u2014");
+    expect(txt).not.toContain("/what-we-fund");
   });
 
   it("serves key markdown paths", () => {
@@ -27,6 +31,60 @@ describe("agent artifacts", () => {
     expect(readMarkdownForPath("/blog")).toMatch(/Blog/);
     expect(readMarkdownForPath("/privacy")).toMatch(/Privacy Policy/i);
     expect(readMarkdownForPath("/terms")).toMatch(/Terms of Service/i);
+  });
+
+  it("empty GET search query returns 200 usage doc with noindex", () => {
+    const res = searchResponse("", "application/json", { emptyAsHint: true });
+    expect(res.status).toBe(200);
+    expect(res.headers?.["X-Robots-Tag"]).toBe("noindex");
+    const body = JSON.parse(res.body) as { get?: string; error?: string };
+    expect(body.get).toContain("?q=");
+    expect(body.error).toBeUndefined();
+  });
+
+  it("empty GET search usage HTML includes noindex meta", () => {
+    const res = searchResponse("", "text/html", { emptyAsHint: true });
+    expect(res.status).toBe(200);
+    expect(res.body).toContain('meta name="robots" content="noindex"');
+    expect(res.body).toContain("QUERY");
+  });
+
+  it("maps markdown API path segments to page paths", () => {
+    expect(pagePathFromMarkdownSegments(undefined)).toBe("/");
+    expect(pagePathFromMarkdownSegments(["index"])).toBe("/");
+    expect(pagePathFromMarkdownSegments(["about"])).toBe("/about");
+    expect(pagePathFromMarkdownSegments(["blog", "options-vs-warrants"])).toBe(
+      "/blog/options-vs-warrants",
+    );
+  });
+
+  it("markdown paths resolve to distinct page bodies", () => {
+    const home = readMarkdownForPath("/");
+    const about = readMarkdownForPath("/about");
+    const privacy = readMarkdownForPath("/privacy");
+    const unknown = readMarkdownForPath("/does-not-exist");
+    expect(home).toBeTruthy();
+    expect(about).toBeTruthy();
+    expect(home).not.toBe(about);
+    expect(privacy).toMatch(/Privacy Policy/i);
+    expect(unknown).toBeNull();
+  });
+
+  it("removed warrant post paths are gone", () => {
+    expect(pathIsGone("/blog/warrant-coverage-explained-for-govtech-ceos")).toBe(
+      true,
+    );
+    expect(
+      pathIsGone("/blog/warrant-coverage-explained-for-govtech-ceos.md"),
+    ).toBe(true);
+    expect(pathIsGone("/blog/options-vs-warrants")).toBe(false);
+  });
+
+  it("empty QUERY search query still returns 400", () => {
+    const res = searchResponse("", "application/json");
+    expect(res.status).toBe(400);
+    expect(res.headers?.["X-Robots-Tag"]).toBeUndefined();
+    expect(JSON.parse(res.body).error).toBe("missing_query");
   });
 
   it("search returns relevant site hits", () => {
