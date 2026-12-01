@@ -6,11 +6,6 @@ import { ALL_POSTS } from "@/lib/blog/posts";
 const keyPages: { label: string; html: string; md: string }[] = [
   { label: "Home", html: "/", md: "/index.md" },
   { label: "About (who we are)", html: "/about", md: "/about.md" },
-  {
-    label: "What we fund / how it works",
-    html: "/what-we-fund",
-    md: "/what-we-fund.md",
-  },
   { label: "Team", html: "/team", md: "/team.md" },
   { label: "Contact", html: "/contact", md: "/contact.md" },
   { label: "Privacy Policy", html: "/privacy", md: "/privacy.md" },

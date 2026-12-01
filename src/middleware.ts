@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
+import { pathIsGone } from "@/lib/agent/gone-paths";
 import { AGENT_SEARCH_PATH, SITE_ORIGIN } from "@/lib/agent/constants";
 import {
   parseSearchQueryFromBody,
@@ -51,6 +52,10 @@ export async function middleware(request: NextRequest) {
 
   if (pathname.startsWith("/api/") || pathname.startsWith("/.well-known/")) {
     return NextResponse.next();
+  }
+
+  if (pathIsGone(pathname)) {
+    return new NextResponse(null, { status: 410 });
   }
 
   if (pathname.endsWith(".md")) {

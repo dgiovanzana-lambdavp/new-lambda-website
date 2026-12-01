@@ -1,11 +1,12 @@
 import { NextResponse } from "next/server";
+import { pathIsGone } from "@/lib/agent/gone-paths";
 import {
   canonicalUrlForPath,
   normalizeAgentPath,
   readMarkdownForPath,
 } from "@/lib/agent/search-index";
 
-export const dynamic = "force-static";
+export const dynamic = "force-dynamic";
 
 function pathFromBlogSlug(path: string): string {
   const m = path.match(/^\/blog\/([^/]+)$/);
@@ -20,6 +21,10 @@ export async function GET(request: Request) {
   pagePath = pathFromBlogSlug(pagePath);
 
   if (pagePath === "/index") pagePath = "/";
+
+  if (pathIsGone(pagePath)) {
+    return new NextResponse(null, { status: 410 });
+  }
 
   const body = readMarkdownForPath(pagePath);
   if (!body) {
