@@ -1132,6 +1132,45 @@ export const TERM_LOAN_AMORTIZING_POST: BlogPostMeta = {
   breadcrumbsTitle: "Bullet Loan vs Amortizing Loan",
 };
 
+const WHAT_ARE_RESTRICTED_SECURITIES_SLUG = "what-are-restricted-securities";
+
+const WHAT_ARE_RESTRICTED_SECURITIES_DATE = "2026-12-01";
+
+const WHAT_ARE_RESTRICTED_SECURITIES_H2_TEXTS = [
+  "The direct answer",
+  "What are restricted securities?",
+  "What is a restrictive legend?",
+  "What is Rule 144, and how long is the holding period?",
+  "What is a transfer agent, and who can take a legend off?",
+  "Who is an affiliate, and why does that word show up with restricted securities?",
+  "Are restricted securities the same as restricted stock?",
+  "Why are private company shares often hard to sell, and why does this matter when you issue shares?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const WHAT_ARE_RESTRICTED_SECURITIES_HEADINGS: BlogHeading[] =
+  WHAT_ARE_RESTRICTED_SECURITIES_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const WHAT_ARE_RESTRICTED_SECURITIES_POST: BlogPostMeta = {
+  slug: WHAT_ARE_RESTRICTED_SECURITIES_SLUG,
+  metaTitle: "What Are Restricted Securities? A Plain Guide for Founders",
+  h1: "What Are Restricted Securities? A Plain Guide for Founders",
+  description:
+    "Restricted securities usually come from a private sale. Learn what a restrictive legend is, what Rule 144 is, and why those shares can be hard to sell.",
+  category: "Growth capital",
+  date: WHAT_ARE_RESTRICTED_SECURITIES_DATE,
+  updated: WHAT_ARE_RESTRICTED_SECURITIES_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage: "/blog/featured-what-are-restricted-securities-hero.jpg",
+  ogImage: `/og/blog-${WHAT_ARE_RESTRICTED_SECURITIES_SLUG}.jpg`,
+  breadcrumbsTitle: "What Are Restricted Securities",
+};
+
 const WHAT_IS_AN_ACCREDITED_INVESTOR_SLUG = "what-is-an-accredited-investor";
 
 const WHAT_IS_AN_ACCREDITED_INVESTOR_DATE = "2026-11-30";
@@ -2003,6 +2042,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  WHAT_ARE_RESTRICTED_SECURITIES_POST,
   WHAT_IS_AN_ACCREDITED_INVESTOR_POST,
   WHAT_IS_A_CAP_TABLE_POST,
   OPTIONS_VS_WARRANTS_POST,
@@ -2134,6 +2174,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (slug === WHAT_ARE_RESTRICTED_SECURITIES_SLUG)
+    return WHAT_ARE_RESTRICTED_SECURITIES_HEADINGS;
   if (slug === WHAT_IS_AN_ACCREDITED_INVESTOR_SLUG)
     return WHAT_IS_AN_ACCREDITED_INVESTOR_HEADINGS;
   if (slug === WHAT_IS_A_CAP_TABLE_SLUG) return WHAT_IS_A_CAP_TABLE_HEADINGS;
@@ -2228,6 +2270,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (slug === WHAT_ARE_RESTRICTED_SECURITIES_SLUG)
+    return WHAT_ARE_RESTRICTED_SECURITIES_JSON_LD;
   if (slug === WHAT_IS_AN_ACCREDITED_INVESTOR_SLUG)
     return WHAT_IS_AN_ACCREDITED_INVESTOR_JSON_LD;
   if (slug === WHAT_IS_A_CAP_TABLE_SLUG) return WHAT_IS_A_CAP_TABLE_JSON_LD;
@@ -4430,6 +4474,73 @@ export const PURCHASE_ORDER_BALANCE_JSON_LD = {
     {
       "@type": "FAQPage",
       mainEntity: PURCHASE_ORDER_BALANCE_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const WHAT_ARE_RESTRICTED_SECURITIES_FAQ: FaqItem[] = [
+  {
+    question: "What are restricted securities?",
+    answer:
+      "Shares acquired in an unregistered, private sale from the issuing company or from an affiliate of the issuer. The holder usually cannot resell them in the public marketplace unless the sale is exempt.",
+  },
+  {
+    question: "What is a restrictive legend?",
+    answer:
+      "A notice on the certificate, or on another instrument that represents the shares, saying the shares may not be resold in the public marketplace unless the sale is exempt.",
+  },
+  {
+    question: "What is Rule 144?",
+    answer:
+      "An SEC rule that can provide an exemption for a public resale of restricted securities if its conditions are met, including a holding period. It is one common rule, not the only exemption, and not a recommendation.",
+  },
+  {
+    question: "How long is the holding period for a private company?",
+    answer:
+      "Official pages say at least a year if the company does not file periodic reports with the SEC, and six months if it does. Most private companies do not file those reports. A waiting time is not a promise that you can then sell.",
+  },
+  {
+    question: "Are restricted securities the same as restricted stock?",
+    answer:
+      "No. Restricted securities is the resale law term. In official staff glossary language, restricted stock units and restricted stock awards are employee compensation. Do not mix the two phrases.",
+  },
+  {
+    question: "Can a private company share still be hard to sell after you wait?",
+    answer:
+      "Yes. Official pages say a private placement is highly illiquid, information about a private company is not typically public, and any restricted status may also transfer to your buyer.",
+  },
+];
+
+export const WHAT_ARE_RESTRICTED_SECURITIES_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "What Are Restricted Securities? A Plain Guide for Founders",
+      description:
+        "Restricted securities usually come from a private sale. Learn what a restrictive legend is, what Rule 144 is, and why those shares can be hard to sell.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-01",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: WHAT_ARE_RESTRICTED_SECURITIES_FAQ.map((item) => ({
         "@type": "Question",
         name: item.question,
         acceptedAnswer: {
