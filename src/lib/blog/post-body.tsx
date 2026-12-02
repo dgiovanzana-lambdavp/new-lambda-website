@@ -34,6 +34,7 @@ import ExtraWorkGovernmentContractModificationPostContent from "@/components/blo
 import GovernmentContractCloseoutFinalInvoicePaymentPostContent from "@/components/blog/GovernmentContractCloseoutFinalInvoicePaymentPostContent";
 import GovernmentPaymentOffsetWarrantHoldPostContent from "@/components/blog/GovernmentPaymentOffsetWarrantHoldPostContent";
 import GovernmentStopWorkOrderPaymentPostContent from "@/components/blog/GovernmentStopWorkOrderPaymentPostContent";
+import WhatIsABalanceSheetPostContent from "@/components/blog/WhatIsABalanceSheetPostContent";
 import WhatAreRestrictedSecuritiesPostContent from "@/components/blog/WhatAreRestrictedSecuritiesPostContent";
 import WhatIsAnAccreditedInvestorPostContent from "@/components/blog/WhatIsAnAccreditedInvestorPostContent";
 import WhatIsACapTablePostContent from "@/components/blog/WhatIsACapTablePostContent";
@@ -54,6 +55,7 @@ import {
   DATA_CENTER_LEASE_POST,
   GOVERNMENT_CONTRACT_CLOSEOUT_FINAL_INVOICE_PAYMENT_POST,
   GOVERNMENT_PAYMENT_OFFSET_WARRANT_HOLD_POST,
+  WHAT_IS_A_BALANCE_SHEET_POST,
   WHAT_ARE_RESTRICTED_SECURITIES_POST,
   WHAT_IS_AN_ACCREDITED_INVESTOR_POST,
   WHAT_IS_A_CAP_TABLE_POST,
@@ -103,6 +105,8 @@ import {
 
 /** Article body only (no chrome). Shared by the blog page and agent markdown export. */
 export function BlogPostBody({ slug }: { slug: string }) {
+  if (slug === WHAT_IS_A_BALANCE_SHEET_POST.slug)
+    return <WhatIsABalanceSheetPostContent />;
   if (slug === WHAT_ARE_RESTRICTED_SECURITIES_POST.slug)
     return <WhatAreRestrictedSecuritiesPostContent />;
   if (slug === WHAT_IS_AN_ACCREDITED_INVESTOR_POST.slug)
