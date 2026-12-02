@@ -1132,6 +1132,45 @@ export const TERM_LOAN_AMORTIZING_POST: BlogPostMeta = {
   breadcrumbsTitle: "Bullet Loan vs Amortizing Loan",
 };
 
+const META_CRUX_AI_GOOGLE_TPU_LEASE_SLUG = "meta-crux-ai-google-tpu-lease";
+
+const META_CRUX_AI_GOOGLE_TPU_LEASE_DATE = "2026-12-02";
+
+const META_CRUX_AI_GOOGLE_TPU_LEASE_H2_TEXTS = [
+  "What exactly did Bloomberg report?",
+  "What is Crux AI, and how is it paid for?",
+  "What is a chip lease, and how does it differ from buying?",
+  "Why do companies lease instead of building or buying?",
+  "What can a GovTech software CEO take from this?",
+  "Where do you go from here?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const META_CRUX_AI_GOOGLE_TPU_LEASE_HEADINGS: BlogHeading[] =
+  META_CRUX_AI_GOOGLE_TPU_LEASE_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const META_CRUX_AI_GOOGLE_TPU_LEASE_POST: BlogPostMeta = {
+  slug: META_CRUX_AI_GOOGLE_TPU_LEASE_SLUG,
+  metaTitle: "Meta's Reported Google Chip Lease With Crux AI, Explained",
+  h1: "What Does Meta's Reported Google Chip Lease Mean for a Software CEO?",
+  description:
+    "Bloomberg reports Meta is nearing a deal to lease Google TPUs from Crux AI. Here is what a chip lease is and how leasing, buying and equity differ.",
+  category: "Growth capital",
+  date: META_CRUX_AI_GOOGLE_TPU_LEASE_DATE,
+  updated: META_CRUX_AI_GOOGLE_TPU_LEASE_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-meta-crux-ai-google-tpu-lease-hero.jpg",
+  ogImage: `/og/blog-${META_CRUX_AI_GOOGLE_TPU_LEASE_SLUG}.jpg`,
+  breadcrumbsTitle: "Meta Crux AI Google TPU Lease",
+};
+
 const WHAT_IS_A_BALANCE_SHEET_SLUG = "what-is-a-balance-sheet";
 
 const WHAT_IS_A_BALANCE_SHEET_DATE = "2026-12-02";
@@ -2081,6 +2120,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  META_CRUX_AI_GOOGLE_TPU_LEASE_POST,
   WHAT_IS_A_BALANCE_SHEET_POST,
   WHAT_ARE_RESTRICTED_SECURITIES_POST,
   WHAT_IS_AN_ACCREDITED_INVESTOR_POST,
@@ -2214,6 +2254,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (slug === META_CRUX_AI_GOOGLE_TPU_LEASE_SLUG)
+    return META_CRUX_AI_GOOGLE_TPU_LEASE_HEADINGS;
   if (slug === WHAT_IS_A_BALANCE_SHEET_SLUG)
     return WHAT_IS_A_BALANCE_SHEET_HEADINGS;
   if (slug === WHAT_ARE_RESTRICTED_SECURITIES_SLUG)
@@ -2312,6 +2354,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (slug === META_CRUX_AI_GOOGLE_TPU_LEASE_SLUG)
+    return META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD;
   if (slug === WHAT_IS_A_BALANCE_SHEET_SLUG)
     return WHAT_IS_A_BALANCE_SHEET_JSON_LD;
   if (slug === WHAT_ARE_RESTRICTED_SECURITIES_SLUG)
@@ -4518,6 +4562,74 @@ export const PURCHASE_ORDER_BALANCE_JSON_LD = {
     {
       "@type": "FAQPage",
       mainEntity: PURCHASE_ORDER_BALANCE_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const META_CRUX_AI_GOOGLE_TPU_LEASE_FAQ: FaqItem[] = [
+  {
+    question:
+      "Who is nearing a deal to lease chips from the Google and Blackstone venture?",
+    answer:
+      "According to Bloomberg, Meta. The reported deal is for about 375 megawatts of Google TPUs from Crux AI, a venture backed by Blackstone and Alphabet. It is not signed, and terms could change.",
+  },
+  {
+    question: "How much is the Meta and Crux AI deal worth?",
+    answer:
+      "Bloomberg, citing people familiar with the matter, says the deal should be worth tens of billions of dollars. No exact figure was reported.",
+  },
+  {
+    question: "What is a TPU?",
+    answer:
+      "A tensor processing unit is a chip Google designed for heavy computing work. Meta is reported to be discussing a five year lease of Google's TPUs.",
+  },
+  {
+    question: "What is the difference between leasing and buying an asset?",
+    answer:
+      "Leasing means paying for the use of an asset over a set term. Buying means paying for ownership, from cash or borrowing. A lease commits you to payments. A purchase commits you to the asset and to what it is worth later.",
+  },
+  {
+    question: "Is there also a deal with Google Cloud?",
+    answer:
+      "Bloomberg reports that Meta is close to a separate Google Cloud deal that could also be worth tens of billions of dollars. Terms on both deals are still being negotiated.",
+  },
+  {
+    question: "What should a software founder take from this?",
+    answer:
+      "Start with what the money is for and when cash comes back. Then compare leasing, buying and equity against those dates.",
+  },
+];
+
+export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Meta's Reported Google Chip Lease With Crux AI, Explained",
+      description:
+        "Bloomberg reports Meta is nearing a deal to lease Google TPUs from Crux AI. Here is what a chip lease is and how leasing, buying and equity differ.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-02",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: META_CRUX_AI_GOOGLE_TPU_LEASE_FAQ.map((item) => ({
         "@type": "Question",
         name: item.question,
         acceptedAnswer: {
