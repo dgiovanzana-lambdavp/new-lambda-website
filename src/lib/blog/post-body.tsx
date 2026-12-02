@@ -34,6 +34,7 @@ import ExtraWorkGovernmentContractModificationPostContent from "@/components/blo
 import GovernmentContractCloseoutFinalInvoicePaymentPostContent from "@/components/blog/GovernmentContractCloseoutFinalInvoicePaymentPostContent";
 import GovernmentPaymentOffsetWarrantHoldPostContent from "@/components/blog/GovernmentPaymentOffsetWarrantHoldPostContent";
 import GovernmentStopWorkOrderPaymentPostContent from "@/components/blog/GovernmentStopWorkOrderPaymentPostContent";
+import MetaCruxAiGoogleTpuLeasePostContent from "@/components/blog/MetaCruxAiGoogleTpuLeasePostContent";
 import WhatIsABalanceSheetPostContent from "@/components/blog/WhatIsABalanceSheetPostContent";
 import WhatAreRestrictedSecuritiesPostContent from "@/components/blog/WhatAreRestrictedSecuritiesPostContent";
 import WhatIsAnAccreditedInvestorPostContent from "@/components/blog/WhatIsAnAccreditedInvestorPostContent";
@@ -55,6 +56,7 @@ import {
   DATA_CENTER_LEASE_POST,
   GOVERNMENT_CONTRACT_CLOSEOUT_FINAL_INVOICE_PAYMENT_POST,
   GOVERNMENT_PAYMENT_OFFSET_WARRANT_HOLD_POST,
+  META_CRUX_AI_GOOGLE_TPU_LEASE_POST,
   WHAT_IS_A_BALANCE_SHEET_POST,
   WHAT_ARE_RESTRICTED_SECURITIES_POST,
   WHAT_IS_AN_ACCREDITED_INVESTOR_POST,
@@ -105,6 +107,8 @@ import {
 
 /** Article body only (no chrome). Shared by the blog page and agent markdown export. */
 export function BlogPostBody({ slug }: { slug: string }) {
+  if (slug === META_CRUX_AI_GOOGLE_TPU_LEASE_POST.slug)
+    return <MetaCruxAiGoogleTpuLeasePostContent />;
   if (slug === WHAT_IS_A_BALANCE_SHEET_POST.slug)
     return <WhatIsABalanceSheetPostContent />;
   if (slug === WHAT_ARE_RESTRICTED_SECURITIES_POST.slug)
