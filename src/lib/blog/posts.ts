@@ -1132,6 +1132,45 @@ export const TERM_LOAN_AMORTIZING_POST: BlogPostMeta = {
   breadcrumbsTitle: "Bullet Loan vs Amortizing Loan",
 };
 
+const WHAT_IS_A_BALANCE_SHEET_SLUG = "what-is-a-balance-sheet";
+
+const WHAT_IS_A_BALANCE_SHEET_DATE = "2026-12-02";
+
+const WHAT_IS_A_BALANCE_SHEET_H2_TEXTS = [
+  "The direct answer",
+  "What is a balance sheet?",
+  "Why does a balance sheet always balance?",
+  "What counts as an asset?",
+  "What counts as a liability?",
+  "What is stockholders' equity, and is it what your company is worth?",
+  "What are the lines inside the equity section?",
+  "How is a balance sheet different from an income statement?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const WHAT_IS_A_BALANCE_SHEET_HEADINGS: BlogHeading[] =
+  WHAT_IS_A_BALANCE_SHEET_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const WHAT_IS_A_BALANCE_SHEET_POST: BlogPostMeta = {
+  slug: WHAT_IS_A_BALANCE_SHEET_SLUG,
+  metaTitle: "What Is a Balance Sheet and How Does It Work?",
+  h1: "What Is a Balance Sheet and How Does It Work?",
+  description:
+    "A balance sheet shows what a company owns, what it owes, and what is left for the owners on one date. Learn assets, liabilities, and equity in plain words.",
+  category: "Growth capital",
+  date: WHAT_IS_A_BALANCE_SHEET_DATE,
+  updated: WHAT_IS_A_BALANCE_SHEET_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage: "/blog/featured-what-is-a-balance-sheet-hero.jpg",
+  ogImage: `/og/blog-${WHAT_IS_A_BALANCE_SHEET_SLUG}.jpg`,
+  breadcrumbsTitle: "What Is a Balance Sheet",
+};
+
 const WHAT_ARE_RESTRICTED_SECURITIES_SLUG = "what-are-restricted-securities";
 
 const WHAT_ARE_RESTRICTED_SECURITIES_DATE = "2026-12-01";
@@ -2042,6 +2081,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  WHAT_IS_A_BALANCE_SHEET_POST,
   WHAT_ARE_RESTRICTED_SECURITIES_POST,
   WHAT_IS_AN_ACCREDITED_INVESTOR_POST,
   WHAT_IS_A_CAP_TABLE_POST,
@@ -2174,6 +2214,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (slug === WHAT_IS_A_BALANCE_SHEET_SLUG)
+    return WHAT_IS_A_BALANCE_SHEET_HEADINGS;
   if (slug === WHAT_ARE_RESTRICTED_SECURITIES_SLUG)
     return WHAT_ARE_RESTRICTED_SECURITIES_HEADINGS;
   if (slug === WHAT_IS_AN_ACCREDITED_INVESTOR_SLUG)
@@ -2270,6 +2312,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (slug === WHAT_IS_A_BALANCE_SHEET_SLUG)
+    return WHAT_IS_A_BALANCE_SHEET_JSON_LD;
   if (slug === WHAT_ARE_RESTRICTED_SECURITIES_SLUG)
     return WHAT_ARE_RESTRICTED_SECURITIES_JSON_LD;
   if (slug === WHAT_IS_AN_ACCREDITED_INVESTOR_SLUG)
@@ -4474,6 +4518,73 @@ export const PURCHASE_ORDER_BALANCE_JSON_LD = {
     {
       "@type": "FAQPage",
       mainEntity: PURCHASE_ORDER_BALANCE_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const WHAT_IS_A_BALANCE_SHEET_FAQ: FaqItem[] = [
+  {
+    question: "What is a balance sheet?",
+    answer:
+      "A financial statement that shows what a company owns (assets), what it owes (liabilities), and what is left for the owners (equity), on one date.",
+  },
+  {
+    question: "Why is it called a balance sheet?",
+    answer:
+      "Because total assets must equal total liabilities plus equity, so the two sides balance.",
+  },
+  {
+    question: "What is the difference between current and long term?",
+    answer:
+      "Current items turn into cash, or come due, within about 12 months. Long term items take longer.",
+  },
+  {
+    question: "Is stockholders' equity the same as what my company is worth?",
+    answer:
+      "No. It is sometimes called book value, and it is an accounting number. What someone would pay can be very different.",
+  },
+  {
+    question: "What are retained earnings?",
+    answer:
+      "All the profit or loss the company has made since it began, added up. If the total is negative, it is called an accumulated loss.",
+  },
+  {
+    question: "Is revenue on the balance sheet?",
+    answer:
+      "No. Revenue is on the income statement, which covers a period of time. The balance sheet is a picture on one date.",
+  },
+];
+
+export const WHAT_IS_A_BALANCE_SHEET_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "What Is a Balance Sheet and How Does It Work?",
+      description:
+        "A balance sheet shows what a company owns, what it owes, and what is left for the owners on one date. Learn assets, liabilities, and equity in plain words.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-02",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: WHAT_IS_A_BALANCE_SHEET_FAQ.map((item) => ({
         "@type": "Question",
         name: item.question,
         acceptedAnswer: {
