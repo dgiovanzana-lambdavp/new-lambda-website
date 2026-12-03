@@ -1171,6 +1171,48 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_POST: BlogPostMeta = {
   breadcrumbsTitle: "Meta Crux AI Google TPU Lease",
 };
 
+const OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_SLUG =
+  "options-if-you-cant-raise-next-round";
+
+const OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_DATE = "2026-12-03";
+
+const OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_H2_TEXTS = [
+  "The direct answer",
+  "What does it mean when your next round is not coming?",
+  "How long is your runway?",
+  "What are your options if you can't raise your next round?",
+  "Can you reach profitability on the cash you already have?",
+  "What is a bridge round, and what happens if existing investors say no?",
+  "What is a down round, and what happens to preferred stock?",
+  "How is growth capital different from another venture round?",
+  "What should you do first when the round is not coming?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_HEADINGS: BlogHeading[] =
+  OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST: BlogPostMeta = {
+  slug: OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_SLUG,
+  metaTitle: "What Are Your Options If You Can't Raise Your Next Round?",
+  h1: "What Are Your Options If You Can't Raise Your Next Round?",
+  description:
+    "Your next round is not coming. Here is a plain map of your options: runway, break even, a bridge, a down round, debt, growth capital, and what to do first.",
+  category: "Growth capital",
+  date: OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_DATE,
+  updated: OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-options-if-you-cant-raise-next-round-hero.jpg",
+  ogImage: `/og/blog-${OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_SLUG}.jpg`,
+  breadcrumbsTitle: "Options If You Can't Raise Your Next Round",
+};
+
 const WHAT_IS_A_BALANCE_SHEET_SLUG = "what-is-a-balance-sheet";
 
 const WHAT_IS_A_BALANCE_SHEET_DATE = "2026-12-02";
@@ -2120,6 +2162,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST,
   META_CRUX_AI_GOOGLE_TPU_LEASE_POST,
   WHAT_IS_A_BALANCE_SHEET_POST,
   WHAT_ARE_RESTRICTED_SECURITIES_POST,
@@ -2254,6 +2297,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (slug === OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_SLUG)
+    return OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_HEADINGS;
   if (slug === META_CRUX_AI_GOOGLE_TPU_LEASE_SLUG)
     return META_CRUX_AI_GOOGLE_TPU_LEASE_HEADINGS;
   if (slug === WHAT_IS_A_BALANCE_SHEET_SLUG)
@@ -2354,6 +2399,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (slug === OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_SLUG)
+    return OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_JSON_LD;
   if (slug === META_CRUX_AI_GOOGLE_TPU_LEASE_SLUG)
     return META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD;
   if (slug === WHAT_IS_A_BALANCE_SHEET_SLUG)
@@ -4630,6 +4677,75 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
     {
       "@type": "FAQPage",
       mainEntity: META_CRUX_AI_GOOGLE_TPU_LEASE_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_FAQ: FaqItem[] = [
+  {
+    question: "What are your options if you can't raise your next round?",
+    answer:
+      "Reach break even on the cash you have, raise a bridge from existing investors, take a down round, use venture debt or revenue based financing, or raise growth capital. Some companies sell or wind down.",
+  },
+  {
+    question: "How do you work out your runway?",
+    answer:
+      "First work out net burn: cash going out each month minus cash coming in each month. Then divide your cash on hand by your net burn.",
+  },
+  {
+    question: "What is a bridge round?",
+    answer:
+      "A smaller raise, often from existing investors, meant to carry the company to a later round or milestone. It often uses a convertible note or a SAFE.",
+  },
+  {
+    question:
+      "What happens to your convertible notes or SAFEs if there is no next round?",
+    answer:
+      "They were built to convert at a later round. What happens without one depends on your company papers, so read them with your lawyer and your board.",
+  },
+  {
+    question: "What is a down round?",
+    answer:
+      "A new round priced lower per share than the last one. It usually means more dilution for existing owners.",
+  },
+  {
+    question:
+      "Can a venture backed company become a profitable, cash flow business?",
+    answer:
+      "Yes. Many reach break even and then grow on their own cash or with growth capital instead of more venture rounds.",
+  },
+];
+
+export const OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "What Are Your Options If You Can't Raise Your Next Round?",
+      description:
+        "Your next round is not coming. Here is a plain map of your options: runway, break even, a bridge, a down round, debt, growth capital, and what to do first.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-03",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_FAQ.map((item) => ({
         "@type": "Question",
         name: item.question,
         acceptedAnswer: {
