@@ -1171,6 +1171,47 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_POST: BlogPostMeta = {
   breadcrumbsTitle: "Meta Crux AI Google TPU Lease",
 };
 
+const HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_SLUG =
+  "how-to-get-to-profitability-without-a-new-round";
+
+const HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_DATE = "2026-12-04";
+
+const HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_H2_TEXTS = [
+  "The direct answer",
+  "What does it mean to get to profitability?",
+  "How is a venture style business different from a profitable, cash flow style business?",
+  "How many months do you have to get there?",
+  "What can you change to move toward break even?",
+  "Do you have to stop growing to get profitable?",
+  "Does getting profitable mean you can never raise money again?",
+  "What is the next step if you want capital to keep growing?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_HEADINGS: BlogHeading[] =
+  HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST: BlogPostMeta = {
+  slug: HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_SLUG,
+  metaTitle: "How Do You Get to Profitability Without a New Round?",
+  h1: "How Do You Get to Profitability Without a New Round?",
+  description:
+    "Your next round is not coming. Learn what profitability means, how many months you have to reach break even, and what changes along the way.",
+  category: "Growth capital",
+  date: HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_DATE,
+  updated: HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-how-to-get-to-profitability-without-a-new-round-hero.jpg",
+  ogImage: `/og/blog-${HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_SLUG}.jpg`,
+  breadcrumbsTitle: "Get to Profitability Without a New Round",
+};
+
 const OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_SLUG =
   "options-if-you-cant-raise-next-round";
 
@@ -2162,6 +2203,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST,
   OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST,
   META_CRUX_AI_GOOGLE_TPU_LEASE_POST,
   WHAT_IS_A_BALANCE_SHEET_POST,
@@ -2297,6 +2339,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (slug === HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_SLUG)
+    return HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_HEADINGS;
   if (slug === OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_SLUG)
     return OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_HEADINGS;
   if (slug === META_CRUX_AI_GOOGLE_TPU_LEASE_SLUG)
@@ -2399,6 +2443,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (slug === HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_SLUG)
+    return HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_JSON_LD;
   if (slug === OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_SLUG)
     return OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_JSON_LD;
   if (slug === META_CRUX_AI_GOOGLE_TPU_LEASE_SLUG)
@@ -4684,6 +4730,76 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
           text: item.answer,
         },
       })),
+    },
+  ],
+} as const;
+
+export const HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_FAQ: FaqItem[] = [
+  {
+    question: "How do you get to profitability without a new round?",
+    answer:
+      "Work out your runway and your net burn. Then count the months it takes to close the gap between cash going out and cash coming in. That is your path to break even. Growth often slows, but it does not have to stop.",
+  },
+  {
+    question: "What is the difference between profitable and cash flow positive?",
+    answer:
+      "Profitable means net income is above zero for a period. Cash flow positive means more cash comes in than goes out in a month. The two can differ.",
+  },
+  {
+    question: "What is break even?",
+    answer:
+      "The point where cash coming in each month covers cash going out.",
+  },
+  {
+    question:
+      "Can a venture backed company become a profitable, cash flow style business?",
+    answer:
+      "Yes. A company can reach break even on the cash it has, then grow on its own cash or with growth capital instead of more venture rounds.",
+  },
+  {
+    question: "Do you have to stop growing to reach break even?",
+    answer:
+      "Not always. Growth usually costs cash, so many companies grow more slowly while they close the gap.",
+  },
+  {
+    question: "Who offers growth capital to venture backed software companies?",
+    answer:
+      "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+  },
+];
+
+export const HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "How Do You Get to Profitability Without a New Round?",
+      description:
+        "Your next round is not coming. Learn what profitability means, how many months you have to reach break even, and what changes along the way.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-04",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_FAQ.map(
+        (item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        }),
+      ),
     },
   ],
 } as const;

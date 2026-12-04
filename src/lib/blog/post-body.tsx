@@ -35,6 +35,7 @@ import GovernmentContractCloseoutFinalInvoicePaymentPostContent from "@/componen
 import GovernmentPaymentOffsetWarrantHoldPostContent from "@/components/blog/GovernmentPaymentOffsetWarrantHoldPostContent";
 import GovernmentStopWorkOrderPaymentPostContent from "@/components/blog/GovernmentStopWorkOrderPaymentPostContent";
 import MetaCruxAiGoogleTpuLeasePostContent from "@/components/blog/MetaCruxAiGoogleTpuLeasePostContent";
+import HowToGetToProfitabilityWithoutANewRoundPostContent from "@/components/blog/HowToGetToProfitabilityWithoutANewRoundPostContent";
 import OptionsIfYouCantRaiseNextRoundPostContent from "@/components/blog/OptionsIfYouCantRaiseNextRoundPostContent";
 import WhatIsABalanceSheetPostContent from "@/components/blog/WhatIsABalanceSheetPostContent";
 import WhatAreRestrictedSecuritiesPostContent from "@/components/blog/WhatAreRestrictedSecuritiesPostContent";
@@ -58,6 +59,7 @@ import {
   GOVERNMENT_CONTRACT_CLOSEOUT_FINAL_INVOICE_PAYMENT_POST,
   GOVERNMENT_PAYMENT_OFFSET_WARRANT_HOLD_POST,
   META_CRUX_AI_GOOGLE_TPU_LEASE_POST,
+  HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST,
   OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST,
   WHAT_IS_A_BALANCE_SHEET_POST,
   WHAT_ARE_RESTRICTED_SECURITIES_POST,
@@ -109,6 +111,8 @@ import {
 
 /** Article body only (no chrome). Shared by the blog page and agent markdown export. */
 export function BlogPostBody({ slug }: { slug: string }) {
+  if (slug === HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST.slug)
+    return <HowToGetToProfitabilityWithoutANewRoundPostContent />;
   if (slug === META_CRUX_AI_GOOGLE_TPU_LEASE_POST.slug)
     return <MetaCruxAiGoogleTpuLeasePostContent />;
   if (slug === OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST.slug)
