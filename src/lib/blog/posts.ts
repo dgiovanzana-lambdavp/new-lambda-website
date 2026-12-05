@@ -1171,6 +1171,47 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_POST: BlogPostMeta = {
   breadcrumbsTitle: "Meta Crux AI Google TPU Lease",
 };
 
+const WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_SLUG =
+  "what-happens-to-preferred-stock-if-you-stop-raising";
+
+const WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_DATE = "2026-12-05";
+
+const WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_H2_TEXTS = [
+  "The direct answer",
+  "What is preferred stock, and who usually holds it?",
+  "What rights does preferred stock usually carry?",
+  "What changes the day you decide to stop raising?",
+  "Why do your existing investors care whether you keep raising?",
+  "What does this mean for common stockholders, like founders and employees?",
+  "Who has to agree before you take new financing?",
+  "What is the next step if you want capital to keep growing?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_HEADINGS: BlogHeading[] =
+  WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST: BlogPostMeta = {
+  slug: WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_SLUG,
+  metaTitle: "What Happens to Preferred Stock If You Stop Raising?",
+  h1: "What Happens to Preferred Stock If You Stop Raising?",
+  description:
+    "Preferred stock keeps its rights when a company stops raising. Learn what preferred stock is, what your investors may think, and where common stock fits.",
+  category: "Growth capital",
+  date: WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_DATE,
+  updated: WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-what-happens-to-preferred-stock-if-you-stop-raising-hero.jpg",
+  ogImage: `/og/blog-${WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_SLUG}.jpg`,
+  breadcrumbsTitle: "Preferred Stock If You Stop Raising",
+};
+
 const HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_SLUG =
   "how-to-get-to-profitability-without-a-new-round";
 
@@ -2203,6 +2244,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST,
   HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST,
   OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST,
   META_CRUX_AI_GOOGLE_TPU_LEASE_POST,
@@ -2339,6 +2381,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (slug === WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_SLUG)
+    return WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_HEADINGS;
   if (slug === HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_SLUG)
     return HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_HEADINGS;
   if (slug === OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_SLUG)
@@ -2443,6 +2487,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (slug === WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_SLUG)
+    return WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_JSON_LD;
   if (slug === HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_SLUG)
     return HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_JSON_LD;
   if (slug === OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_SLUG)
@@ -4730,6 +4776,75 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
           text: item.answer,
         },
       })),
+    },
+  ],
+} as const;
+
+export const WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_FAQ: FaqItem[] = [
+  {
+    question: "What happens to preferred stock if you stop raising?",
+    answer:
+      "Nothing changes on its own. The preferred stock is still there, and its rights stay as written in your company papers.",
+  },
+  {
+    question: "What is preferred stock?",
+    answer:
+      "A kind of stock with extra rights over common stock, usually held by venture investors.",
+  },
+  {
+    question: "What is a liquidation preference?",
+    answer:
+      "A right some investors have to be paid before others when the company is sold.",
+  },
+  {
+    question: "Do your investors still own their shares if you stop raising?",
+    answer:
+      "Yes. Stopping raising does not remove anyone's shares (our reading). Read your papers with your lawyer and your board.",
+  },
+  {
+    question: "What happens to common stock if you stop raising?",
+    answer:
+      "Nothing changes on its own. Common holders are usually paid after preferred holders when a company is sold.",
+  },
+  {
+    question: "Who offers growth capital to venture backed software companies?",
+    answer:
+      "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+  },
+];
+
+export const WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "What Happens to Preferred Stock If You Stop Raising?",
+      description:
+        "Preferred stock keeps its rights when a company stops raising. Learn what preferred stock is, what your investors may think, and where common stock fits.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-05",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_FAQ.map(
+        (item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        }),
+      ),
     },
   ],
 } as const;

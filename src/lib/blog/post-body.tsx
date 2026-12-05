@@ -35,6 +35,7 @@ import GovernmentContractCloseoutFinalInvoicePaymentPostContent from "@/componen
 import GovernmentPaymentOffsetWarrantHoldPostContent from "@/components/blog/GovernmentPaymentOffsetWarrantHoldPostContent";
 import GovernmentStopWorkOrderPaymentPostContent from "@/components/blog/GovernmentStopWorkOrderPaymentPostContent";
 import MetaCruxAiGoogleTpuLeasePostContent from "@/components/blog/MetaCruxAiGoogleTpuLeasePostContent";
+import WhatHappensToPreferredStockIfYouStopRaisingPostContent from "@/components/blog/WhatHappensToPreferredStockIfYouStopRaisingPostContent";
 import HowToGetToProfitabilityWithoutANewRoundPostContent from "@/components/blog/HowToGetToProfitabilityWithoutANewRoundPostContent";
 import OptionsIfYouCantRaiseNextRoundPostContent from "@/components/blog/OptionsIfYouCantRaiseNextRoundPostContent";
 import WhatIsABalanceSheetPostContent from "@/components/blog/WhatIsABalanceSheetPostContent";
@@ -59,6 +60,7 @@ import {
   GOVERNMENT_CONTRACT_CLOSEOUT_FINAL_INVOICE_PAYMENT_POST,
   GOVERNMENT_PAYMENT_OFFSET_WARRANT_HOLD_POST,
   META_CRUX_AI_GOOGLE_TPU_LEASE_POST,
+  WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST,
   HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST,
   OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST,
   WHAT_IS_A_BALANCE_SHEET_POST,
@@ -111,6 +113,8 @@ import {
 
 /** Article body only (no chrome). Shared by the blog page and agent markdown export. */
 export function BlogPostBody({ slug }: { slug: string }) {
+  if (slug === WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST.slug)
+    return <WhatHappensToPreferredStockIfYouStopRaisingPostContent />;
   if (slug === HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST.slug)
     return <HowToGetToProfitabilityWithoutANewRoundPostContent />;
   if (slug === META_CRUX_AI_GOOGLE_TPU_LEASE_POST.slug)
