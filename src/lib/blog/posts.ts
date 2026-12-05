@@ -1132,6 +1132,740 @@ export const TERM_LOAN_AMORTIZING_POST: BlogPostMeta = {
   breadcrumbsTitle: "Bullet Loan vs Amortizing Loan",
 };
 
+const META_CRUX_AI_GOOGLE_TPU_LEASE_SLUG = "meta-crux-ai-google-tpu-lease";
+
+const META_CRUX_AI_GOOGLE_TPU_LEASE_DATE = "2026-12-02";
+
+const META_CRUX_AI_GOOGLE_TPU_LEASE_H2_TEXTS = [
+  "What exactly did Bloomberg report?",
+  "What is Crux AI, and how is it paid for?",
+  "What is a chip lease, and how does it differ from buying?",
+  "Why do companies lease instead of building or buying?",
+  "What can a GovTech software CEO take from this?",
+  "Where do you go from here?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const META_CRUX_AI_GOOGLE_TPU_LEASE_HEADINGS: BlogHeading[] =
+  META_CRUX_AI_GOOGLE_TPU_LEASE_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const META_CRUX_AI_GOOGLE_TPU_LEASE_POST: BlogPostMeta = {
+  slug: META_CRUX_AI_GOOGLE_TPU_LEASE_SLUG,
+  metaTitle: "Meta's Reported Google Chip Lease With Crux AI, Explained",
+  h1: "What Does Meta's Reported Google Chip Lease Mean for a Software CEO?",
+  description:
+    "Bloomberg reports Meta is nearing a deal to lease Google TPUs from Crux AI. Here is what a chip lease is and how leasing, buying and equity differ.",
+  category: "Growth capital",
+  date: META_CRUX_AI_GOOGLE_TPU_LEASE_DATE,
+  updated: META_CRUX_AI_GOOGLE_TPU_LEASE_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-meta-crux-ai-google-tpu-lease-hero.jpg",
+  ogImage: `/og/blog-${META_CRUX_AI_GOOGLE_TPU_LEASE_SLUG}.jpg`,
+  breadcrumbsTitle: "Meta Crux AI Google TPU Lease",
+};
+
+const HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_SLUG =
+  "how-to-get-to-profitability-without-a-new-round";
+
+const HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_DATE = "2026-12-04";
+
+const HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_H2_TEXTS = [
+  "The direct answer",
+  "What does it mean to get to profitability?",
+  "How is a venture style business different from a profitable, cash flow style business?",
+  "How many months do you have to get there?",
+  "What can you change to move toward break even?",
+  "Do you have to stop growing to get profitable?",
+  "Does getting profitable mean you can never raise money again?",
+  "What is the next step if you want capital to keep growing?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_HEADINGS: BlogHeading[] =
+  HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST: BlogPostMeta = {
+  slug: HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_SLUG,
+  metaTitle: "How Do You Get to Profitability Without a New Round?",
+  h1: "How Do You Get to Profitability Without a New Round?",
+  description:
+    "Your next round is not coming. Learn what profitability means, how many months you have to reach break even, and what changes along the way.",
+  category: "Growth capital",
+  date: HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_DATE,
+  updated: HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-how-to-get-to-profitability-without-a-new-round-hero.jpg",
+  ogImage: `/og/blog-${HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_SLUG}.jpg`,
+  breadcrumbsTitle: "Get to Profitability Without a New Round",
+};
+
+const OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_SLUG =
+  "options-if-you-cant-raise-next-round";
+
+const OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_DATE = "2026-12-03";
+
+const OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_H2_TEXTS = [
+  "The direct answer",
+  "What does it mean when your next round is not coming?",
+  "How long is your runway?",
+  "What are your options if you can't raise your next round?",
+  "Can you reach profitability on the cash you already have?",
+  "What is a bridge round, and what happens if existing investors say no?",
+  "What is a down round, and what happens to preferred stock?",
+  "How is growth capital different from another venture round?",
+  "What should you do first when the round is not coming?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_HEADINGS: BlogHeading[] =
+  OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST: BlogPostMeta = {
+  slug: OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_SLUG,
+  metaTitle: "What Are Your Options If You Can't Raise Your Next Round?",
+  h1: "What Are Your Options If You Can't Raise Your Next Round?",
+  description:
+    "Your next round is not coming. Here is a plain map of your options: runway, break even, a bridge, a down round, debt, growth capital, and what to do first.",
+  category: "Growth capital",
+  date: OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_DATE,
+  updated: OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-options-if-you-cant-raise-next-round-hero.jpg",
+  ogImage: `/og/blog-${OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_SLUG}.jpg`,
+  breadcrumbsTitle: "Options If You Can't Raise Your Next Round",
+};
+
+const WHAT_IS_A_BALANCE_SHEET_SLUG = "what-is-a-balance-sheet";
+
+const WHAT_IS_A_BALANCE_SHEET_DATE = "2026-12-02";
+
+const WHAT_IS_A_BALANCE_SHEET_H2_TEXTS = [
+  "The direct answer",
+  "What is a balance sheet?",
+  "Why does a balance sheet always balance?",
+  "What counts as an asset?",
+  "What counts as a liability?",
+  "What is stockholders' equity, and is it what your company is worth?",
+  "What are the lines inside the equity section?",
+  "How is a balance sheet different from an income statement?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const WHAT_IS_A_BALANCE_SHEET_HEADINGS: BlogHeading[] =
+  WHAT_IS_A_BALANCE_SHEET_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const WHAT_IS_A_BALANCE_SHEET_POST: BlogPostMeta = {
+  slug: WHAT_IS_A_BALANCE_SHEET_SLUG,
+  metaTitle: "What Is a Balance Sheet and How Does It Work?",
+  h1: "What Is a Balance Sheet and How Does It Work?",
+  description:
+    "A balance sheet shows what a company owns, what it owes, and what is left for the owners on one date. Learn assets, liabilities, and equity in plain words.",
+  category: "Growth capital",
+  date: WHAT_IS_A_BALANCE_SHEET_DATE,
+  updated: WHAT_IS_A_BALANCE_SHEET_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage: "/blog/featured-what-is-a-balance-sheet-hero.jpg",
+  ogImage: `/og/blog-${WHAT_IS_A_BALANCE_SHEET_SLUG}.jpg`,
+  breadcrumbsTitle: "What Is a Balance Sheet",
+};
+
+const WHAT_ARE_RESTRICTED_SECURITIES_SLUG = "what-are-restricted-securities";
+
+const WHAT_ARE_RESTRICTED_SECURITIES_DATE = "2026-12-01";
+
+const WHAT_ARE_RESTRICTED_SECURITIES_H2_TEXTS = [
+  "The direct answer",
+  "What are restricted securities?",
+  "What is a restrictive legend?",
+  "What is Rule 144, and how long is the holding period?",
+  "What is a transfer agent, and who can take a legend off?",
+  "Who is an affiliate, and why does that word show up with restricted securities?",
+  "Are restricted securities the same as restricted stock?",
+  "Why are private company shares often hard to sell, and why does this matter when you issue shares?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const WHAT_ARE_RESTRICTED_SECURITIES_HEADINGS: BlogHeading[] =
+  WHAT_ARE_RESTRICTED_SECURITIES_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const WHAT_ARE_RESTRICTED_SECURITIES_POST: BlogPostMeta = {
+  slug: WHAT_ARE_RESTRICTED_SECURITIES_SLUG,
+  metaTitle: "What Are Restricted Securities? A Plain Guide for Founders",
+  h1: "What Are Restricted Securities? A Plain Guide for Founders",
+  description:
+    "Restricted securities usually come from a private sale. Learn what a restrictive legend is, what Rule 144 is, and why those shares can be hard to sell.",
+  category: "Growth capital",
+  date: WHAT_ARE_RESTRICTED_SECURITIES_DATE,
+  updated: WHAT_ARE_RESTRICTED_SECURITIES_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage: "/blog/featured-what-are-restricted-securities-hero.jpg",
+  ogImage: `/og/blog-${WHAT_ARE_RESTRICTED_SECURITIES_SLUG}.jpg`,
+  breadcrumbsTitle: "What Are Restricted Securities",
+};
+
+const WHAT_IS_AN_ACCREDITED_INVESTOR_SLUG = "what-is-an-accredited-investor";
+
+const WHAT_IS_AN_ACCREDITED_INVESTOR_DATE = "2026-11-30";
+
+const WHAT_IS_AN_ACCREDITED_INVESTOR_H2_TEXTS = [
+  "The direct answer",
+  "What is an accredited investor?",
+  "Why does the accredited investor label exist?",
+  "How does a person qualify as an accredited investor?",
+  "Can your own directors and officers be accredited investors?",
+  "Can a company, trust, or fund be an accredited investor?",
+  "Why does the accredited label matter when your company raises money?",
+  "What is a Form D, and is it public?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const WHAT_IS_AN_ACCREDITED_INVESTOR_HEADINGS: BlogHeading[] =
+  WHAT_IS_AN_ACCREDITED_INVESTOR_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const WHAT_IS_AN_ACCREDITED_INVESTOR_POST: BlogPostMeta = {
+  slug: WHAT_IS_AN_ACCREDITED_INVESTOR_SLUG,
+  metaTitle: "What Is an Accredited Investor? A Plain Guide for Founders",
+  h1: "What Is an Accredited Investor? A Plain Guide for Founders",
+  description:
+    "An accredited investor meets tests in an SEC rule. Learn who qualifies, why the label exists, and why it matters when your company raises private money.",
+  category: "Growth capital",
+  date: WHAT_IS_AN_ACCREDITED_INVESTOR_DATE,
+  updated: WHAT_IS_AN_ACCREDITED_INVESTOR_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage: "/blog/featured-what-is-an-accredited-investor-hero.jpg",
+  ogImage: `/og/blog-${WHAT_IS_AN_ACCREDITED_INVESTOR_SLUG}.jpg`,
+  breadcrumbsTitle: "What Is an Accredited Investor",
+};
+
+const WHAT_IS_A_CAP_TABLE_SLUG = "what-is-a-cap-table";
+
+const WHAT_IS_A_CAP_TABLE_DATE = "2026-11-29";
+
+const WHAT_IS_A_CAP_TABLE_H2_TEXTS = [
+  "The direct answer",
+  "What is a cap table?",
+  "What is the difference between authorized, issued, and outstanding shares?",
+  "What kinds of shares show up on a cap table?",
+  "How do you read your share of the company on a cap table?",
+  "What is dilution, and how does a cap table change?",
+  "Is a cap table the same thing as market cap?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const WHAT_IS_A_CAP_TABLE_HEADINGS: BlogHeading[] =
+  WHAT_IS_A_CAP_TABLE_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const WHAT_IS_A_CAP_TABLE_POST: BlogPostMeta = {
+  slug: WHAT_IS_A_CAP_TABLE_SLUG,
+  metaTitle: "What Is a Cap Table and How Does It Work?",
+  h1: "What Is a Cap Table and How Does It Work?",
+  description:
+    "A cap table is the list of who owns a company's shares. Learn authorized shares, outstanding shares, dilution, and why a cap table is not market cap.",
+  category: "Growth capital",
+  date: WHAT_IS_A_CAP_TABLE_DATE,
+  updated: WHAT_IS_A_CAP_TABLE_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage: "/blog/featured-what-is-a-cap-table-hero.jpg",
+  ogImage: `/og/blog-${WHAT_IS_A_CAP_TABLE_SLUG}.jpg`,
+  breadcrumbsTitle: "What Is a Cap Table",
+};
+
+const OPTIONS_VS_WARRANTS_SLUG = "options-vs-warrants";
+
+const OPTIONS_VS_WARRANTS_DATE = "2026-11-28";
+
+const OPTIONS_VS_WARRANTS_H2_TEXTS = [
+  "The direct answer",
+  "What is a stock option?",
+  "What is a warrant?",
+  "What is the difference between options and warrants?",
+  "Who usually gets each, and why?",
+  "What do strike price, vesting, exercise, and expiration mean?",
+  "What are ISOs, NSOs, and 409A?",
+  "What is a cashless or net exercise, and what do dilution and fully diluted mean?",
+  "What does warrant coverage mean?",
+  "Is a stock warrant the same as a government payment warrant?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const OPTIONS_VS_WARRANTS_HEADINGS: BlogHeading[] =
+  OPTIONS_VS_WARRANTS_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const OPTIONS_VS_WARRANTS_POST: BlogPostMeta = {
+  slug: OPTIONS_VS_WARRANTS_SLUG,
+  metaTitle: "Options vs Warrants: What's the Difference?",
+  h1: "Options vs Warrants: What's the Difference?",
+  description:
+    "Options and warrants both can let someone buy shares later. They usually go to different people and follow different rules. A plain guide for founders.",
+  category: "Growth capital",
+  date: OPTIONS_VS_WARRANTS_DATE,
+  updated: OPTIONS_VS_WARRANTS_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage: "/blog/featured-options-vs-warrants-hero.jpg",
+  ogImage: `/og/blog-${OPTIONS_VS_WARRANTS_SLUG}.jpg`,
+  breadcrumbsTitle: "Options vs Warrants",
+};
+
+const SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG =
+  "self-funded-growth-government-contractors";
+
+const SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_DATE = "2026-11-27";
+
+const SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_H2_TEXTS = [
+  "The direct answer",
+  "Why does a profitable company run short of cash when it grows?",
+  "How fast can you grow on your own cash?",
+  "Can you get the government to pay you faster?",
+  "Which days can you actually cut?",
+  "Should you keep more profit in the business or pay it out?",
+  "How should you fund growth above your self funded rate?",
+  "What should you do before you set next year's growth target?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS: BlogHeading[] =
+  SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_POST: BlogPostMeta = {
+  slug: SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG,
+  metaTitle: "How Fast Can a GovTech Company Grow on Its Own Cash?",
+  h1: "How Fast Can We Grow on Our Own Cash When the Government Pays Slowly?",
+  description:
+    "Slow government pay caps how fast a profitable GovTech company can grow on its own cash. Find your self funded growth rate and fund the difference.",
+  category: "Growth capital",
+  date: SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_DATE,
+  updated: SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-self-funded-growth-government-contractors-hero.jpg",
+  ogImage: `/og/blog-${SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG}.jpg`,
+  breadcrumbsTitle: "Self Funded Growth Government Contractors",
+};
+
+const GOVERNMENT_CONTRACT_TYPE_CASH_GAP_SLUG =
+  "government-contract-type-cash-gap";
+
+const GOVERNMENT_CONTRACT_TYPE_CASH_GAP_DATE = "2026-11-26";
+
+const GOVERNMENT_CONTRACT_TYPE_CASH_GAP_H2_TEXTS = [
+  "The direct answer",
+  "Which government contract type gets you paid fastest?",
+  "Do you get to choose the contract type?",
+  "How does a fixed price contract pay you, and how can you shorten the wait?",
+  "How does a time and materials contract pay you?",
+  "Should you chase cost reimbursement work to get paid faster?",
+  "How much cash does each billing pattern tie up?",
+  "How should you fund what each billing pattern leaves?",
+  "What should you do before you sign your next government contract?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS: BlogHeading[] =
+  GOVERNMENT_CONTRACT_TYPE_CASH_GAP_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const GOVERNMENT_CONTRACT_TYPE_CASH_GAP_POST: BlogPostMeta = {
+  slug: GOVERNMENT_CONTRACT_TYPE_CASH_GAP_SLUG,
+  metaTitle: "Which Government Contract Type Pays Fastest?",
+  h1: "Which Government Contract Type Gets Us Paid Fastest?",
+  description:
+    "Fixed price, time and materials, or cost reimbursement: how each pays on a signed government contract, how much cash it ties up, and how to fund it.",
+  category: "Growth capital",
+  date: GOVERNMENT_CONTRACT_TYPE_CASH_GAP_DATE,
+  updated: GOVERNMENT_CONTRACT_TYPE_CASH_GAP_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage: "/blog/featured-government-contract-type-cash-gap-hero.jpg",
+  ogImage: `/og/blog-${GOVERNMENT_CONTRACT_TYPE_CASH_GAP_SLUG}.jpg`,
+  breadcrumbsTitle: "Government Contract Type Cash Gap",
+};
+
+const GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_SLUG =
+  "government-contract-interest-financing-costs";
+
+const GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_DATE = "2026-11-25";
+
+const GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_H2_TEXTS = [
+  "The direct answer",
+  "Can you bill the government for interest on money you borrow to deliver a contract?",
+  "Does a fixed price contract let you build the cost of waiting into your price?",
+  "Will the agency pay early if you ask?",
+  "How much does a slow government receivable cost a company with 20 percent margins?",
+  "Is the cost of slow government payment a timing problem or a growth problem?",
+  "How should you fund the cost the government will not pay?",
+  "What should you do this quarter if the government will not pay your carrying cost?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_HEADINGS: BlogHeading[] =
+  GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_POST: BlogPostMeta = {
+  slug: GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_SLUG,
+  metaTitle: "Can You Bill the Government for Financing Costs?",
+  h1: "Can We Charge the Government for the Cost of Financing Our Contract?",
+  description:
+    "Interest is unallowable and fixed prices do not move, so the cost of a slow government receivable is yours. Here is how to plan and fund it.",
+  category: "Growth capital",
+  date: GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_DATE,
+  updated: GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-government-contract-interest-financing-costs-hero.jpg",
+  ogImage: `/og/blog-${GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_SLUG}.jpg`,
+  breadcrumbsTitle: "Government Contract Interest Financing Costs",
+};
+
+const GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_SLUG =
+  "government-customer-concentration-cash-gap";
+
+const GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_DATE = "2026-11-24";
+
+const GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_H2_TEXTS = [
+  "The direct answer",
+  "Are four federal agencies four customers, or one?",
+  "Why does one big government customer make your cash gap bigger?",
+  "How much cash should you plan for a slowdown at your biggest payer?",
+  "Is customer concentration a timing problem or a growth problem?",
+  "How should you fund the gap when one government customer dominates?",
+  "What should you do this quarter if one customer is most of your revenue?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_HEADINGS: BlogHeading[] =
+  GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_POST: BlogPostMeta = {
+  slug: GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_SLUG,
+  metaTitle: "One Government Customer, Most of Revenue? Fund the Gap",
+  h1: "One Government Customer Is Most of Our Revenue. How Should We Fund the Cash Gap?",
+  description:
+    "Ten federal agencies count as one customer. Here is how concentration enlarges the cash gap on signed contracts and how to fund each part.",
+  category: "Growth capital",
+  date: GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_DATE,
+  updated: GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-government-customer-concentration-cash-gap-hero.jpg",
+  ogImage: `/og/blog-${GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_SLUG}.jpg`,
+  breadcrumbsTitle: "Government Customer Concentration Cash Gap",
+};
+
+const GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_SLUG =
+  "government-contract-bid-protest-cash-gap";
+
+const GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_DATE = "2026-11-23";
+
+const GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_H2_TEXTS = [
+  "The direct answer",
+  "Can a competitor's protest stop work on a contract you already won?",
+  "How long can a bid protest delay your first payment?",
+  "Do state contracts pause for protests too?",
+  "Should you hire your delivery team before the protest window closes?",
+  "Can you recover costs if a protest stops your work?",
+  "How should you fund the gap a protest creates?",
+  "What should you do the week you win a government contract?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_HEADINGS: BlogHeading[] =
+  GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_POST: BlogPostMeta = {
+  slug: GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_SLUG,
+  metaTitle: "Contract Award Protested? When Your Cash Really Starts",
+  h1: "We Won a Government Contract and a Competitor Protested. When Do We Get Paid?",
+  description:
+    "A timely bid protest can pause a federal award for up to 100 days. Here is how the pause works and how to fund the gap to your first payment.",
+  category: "Growth capital",
+  date: GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_DATE,
+  updated: GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-government-contract-bid-protest-cash-gap-hero.jpg",
+  ogImage: `/og/blog-${GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_SLUG}.jpg`,
+  breadcrumbsTitle: "Government Contract Bid Protest Cash Gap",
+};
+
+const IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_SLUG =
+  "idiq-contract-task-order-cash-gap";
+
+const IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_DATE = "2026-11-22";
+
+const IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_H2_TEXTS = [
+  "The direct answer",
+  "Does winning an IDIQ contract mean the government has to buy from you?",
+  "Why can months pass before the first task order arrives?",
+  "Do state and local contracts promise any minimum?",
+  "Should you hire your delivery team before the first task order?",
+  "How should you fund the gap once a task order is signed?",
+  "What should you do the week you win an IDIQ contract?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_HEADINGS: BlogHeading[] =
+  IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_POST: BlogPostMeta = {
+  slug: IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_SLUG,
+  metaTitle: "Won an IDIQ Contract? When the Money Actually Starts",
+  h1: "We Won an IDIQ Contract. When Will the Government Actually Pay Us?",
+  description:
+    "An IDIQ award only guarantees the minimum. Cash starts with signed task orders. Here is how to plan and fund the gap from award to first payment.",
+  category: "Growth capital",
+  date: IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_DATE,
+  updated: IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-idiq-contract-task-order-cash-gap-hero.jpg",
+  ogImage: `/og/blog-${IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_SLUG}.jpg`,
+  breadcrumbsTitle: "IDIQ Contract Task Order Cash Gap",
+};
+
+const GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_SLUG =
+  "government-contract-financial-capability";
+
+const GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_DATE = "2026-11-21";
+
+const GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_H2_TEXTS = [
+  "The direct answer",
+  "Will the government check whether you can afford to perform the contract?",
+  "What counts as proof that you can finance the contract?",
+  "What happens if a contracting officer decides you are not responsible?",
+  "Do state and local agencies check your finances too?",
+  "Should you take on a contract bigger than your cash can carry?",
+  "What should you do before you submit the bid?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_HEADINGS: BlogHeading[] =
+  GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_POST: BlogPostMeta = {
+  slug: GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_SLUG,
+  metaTitle: "Government Contract Financial Capability, Explained",
+  h1: "Will the Government Check Whether My Company Can Afford the Contract?",
+  description:
+    "Before award, federal contracting officers must find you have the money to perform, or the ability to get it. Here is what they check and how to fund the gap.",
+  category: "Growth capital",
+  date: GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_DATE,
+  updated: GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-government-contract-financial-capability-hero.jpg",
+  ogImage: `/og/blog-${GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_SLUG}.jpg`,
+  breadcrumbsTitle: "Government Contract Financial Capability",
+};
+
+const GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_SLUG =
+  "government-contract-performance-bond-letter-of-credit";
+
+const GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_DATE =
+  "2026-11-20";
+
+const GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_H2_TEXTS = [
+  "The direct answer",
+  "Will your government contract require a performance bond?",
+  "How much cash does the security tie up, and for how long?",
+  "Does the cost of the bond come back to you?",
+  "What should you do before you bid?",
+  "How should you fund a performance bond on a signed contract?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_HEADINGS: BlogHeading[] =
+  GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_POST: BlogPostMeta =
+  {
+    slug: GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_SLUG,
+    metaTitle: "Performance Bonds on Government Software Contracts",
+    h1: "My Government Customer Wants a Performance Bond or Letter of Credit. How Much Cash Will It Tie Up?",
+    description:
+      "A bond or letter of credit on a signed government contract can tie up cash before your first invoice. Size it with the payment lag and fund it as timing.",
+    category: "Growth capital",
+    date: GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_DATE,
+    updated: GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage:
+      "/blog/featured-government-contract-performance-bond-letter-of-credit-hero.jpg",
+    ogImage: `/og/blog-${GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_SLUG}.jpg`,
+    breadcrumbsTitle:
+      "Government Contract Performance Bond Letter of Credit",
+  };
+
+const GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_SLUG =
+  "government-termination-for-convenience-payment";
+
+const GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_DATE = "2026-11-19";
+
+const GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_H2_TEXTS = [
+  "The direct answer",
+  "What is a termination for convenience, and do you have to stop work?",
+  "When do you get paid after a termination for convenience?",
+  "Is this the same as a default, a funding cutoff, or ordinary closeout?",
+  "What should you do this week?",
+  "Should you finance invoices after a termination for convenience?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_HEADINGS: BlogHeading[] =
+  GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_POST: BlogPostMeta = {
+  slug: GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_SLUG,
+  metaTitle: "Size Cash After a Termination for Convenience",
+  h1: "The Government Terminated My Contract for Convenience. When Do I Get Paid?",
+  description:
+    "A termination for convenience ends remaining work. You may still be paid for work performed, plus demonstrated charges. Size cash to collectible amounts.",
+  category: "Growth capital",
+  date: GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_DATE,
+  updated: GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-government-termination-for-convenience-payment-hero.jpg",
+  ogImage: `/og/blog-${GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_SLUG}.jpg`,
+  breadcrumbsTitle: "Government Termination for Convenience Payment",
+};
+
+const GOVERNMENT_STOP_WORK_ORDER_PAYMENT_SLUG =
+  "government-stop-work-order-payment";
+
+const GOVERNMENT_STOP_WORK_ORDER_PAYMENT_DATE = "2026-11-18";
+
+const GOVERNMENT_STOP_WORK_ORDER_PAYMENT_H2_TEXTS = [
+  "The direct answer",
+  "What is a stop work order, and do you have to comply?",
+  "Can you still get paid for work already accepted?",
+  "Is a stop work order the same as a termination, a funding stop, or a payment dispute?",
+  "The order pauses work. It does not settle the invoices.",
+  "What should you do this week?",
+  "Should you finance invoices during a stop work order?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const GOVERNMENT_STOP_WORK_ORDER_PAYMENT_HEADINGS: BlogHeading[] =
+  GOVERNMENT_STOP_WORK_ORDER_PAYMENT_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const GOVERNMENT_STOP_WORK_ORDER_PAYMENT_POST: BlogPostMeta = {
+  slug: GOVERNMENT_STOP_WORK_ORDER_PAYMENT_SLUG,
+  metaTitle: "Size Cash When a Stop Work Order Pauses a Contract",
+  h1: "The Government Issued a Stop Work Order. Can I Still Get Paid?",
+  description:
+    "A stop work order can pause remaining work. It does not, by itself, cancel invoices already accepted. Size cash to amounts still collectible.",
+  category: "Growth capital",
+  date: GOVERNMENT_STOP_WORK_ORDER_PAYMENT_DATE,
+  updated: GOVERNMENT_STOP_WORK_ORDER_PAYMENT_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-government-stop-work-order-payment-hero.jpg",
+  ogImage: `/og/blog-${GOVERNMENT_STOP_WORK_ORDER_PAYMENT_SLUG}.jpg`,
+  breadcrumbsTitle: "Government Stop Work Order Payment",
+};
+
 const SAM_REGISTRATION_EXPIRED_GOVERNMENT_PAYMENT_SLUG =
   "sam-registration-expired-government-payment";
 
@@ -1469,6 +2203,24 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST,
+  OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST,
+  META_CRUX_AI_GOOGLE_TPU_LEASE_POST,
+  WHAT_IS_A_BALANCE_SHEET_POST,
+  WHAT_ARE_RESTRICTED_SECURITIES_POST,
+  WHAT_IS_AN_ACCREDITED_INVESTOR_POST,
+  WHAT_IS_A_CAP_TABLE_POST,
+  OPTIONS_VS_WARRANTS_POST,
+  SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_POST,
+  GOVERNMENT_CONTRACT_TYPE_CASH_GAP_POST,
+  GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_POST,
+  GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_POST,
+  GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_POST,
+  IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_POST,
+  GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_POST,
+  GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_POST,
+  GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_POST,
+  GOVERNMENT_STOP_WORK_ORDER_PAYMENT_POST,
   SAM_REGISTRATION_EXPIRED_GOVERNMENT_PAYMENT_POST,
   GOVERNMENT_CONTRACT_CLOSEOUT_FINAL_INVOICE_PAYMENT_POST,
   GOVERNMENT_PAYMENT_OFFSET_WARRANT_HOLD_POST,
@@ -1567,6 +2319,40 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_CLOSEOUT_FINAL_INVOICE_PAYMENT_HEADINGS;
   if (slug === SAM_REGISTRATION_EXPIRED_GOVERNMENT_PAYMENT_SLUG)
     return SAM_REGISTRATION_EXPIRED_GOVERNMENT_PAYMENT_HEADINGS;
+  if (slug === GOVERNMENT_STOP_WORK_ORDER_PAYMENT_SLUG)
+    return GOVERNMENT_STOP_WORK_ORDER_PAYMENT_HEADINGS;
+  if (slug === GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_SLUG)
+    return GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_HEADINGS;
+  if (slug === GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_SLUG)
+    return GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_HEADINGS;
+  if (slug === GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_SLUG)
+    return GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_HEADINGS;
+  if (slug === IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_SLUG)
+    return IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_HEADINGS;
+  if (slug === GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_SLUG)
+    return GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_HEADINGS;
+  if (slug === GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_SLUG)
+    return GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_HEADINGS;
+  if (slug === GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_SLUG)
+    return GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_HEADINGS;
+  if (slug === GOVERNMENT_CONTRACT_TYPE_CASH_GAP_SLUG)
+    return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
+  if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
+    return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (slug === HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_SLUG)
+    return HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_HEADINGS;
+  if (slug === OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_SLUG)
+    return OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_HEADINGS;
+  if (slug === META_CRUX_AI_GOOGLE_TPU_LEASE_SLUG)
+    return META_CRUX_AI_GOOGLE_TPU_LEASE_HEADINGS;
+  if (slug === WHAT_IS_A_BALANCE_SHEET_SLUG)
+    return WHAT_IS_A_BALANCE_SHEET_HEADINGS;
+  if (slug === WHAT_ARE_RESTRICTED_SECURITIES_SLUG)
+    return WHAT_ARE_RESTRICTED_SECURITIES_HEADINGS;
+  if (slug === WHAT_IS_AN_ACCREDITED_INVESTOR_SLUG)
+    return WHAT_IS_AN_ACCREDITED_INVESTOR_HEADINGS;
+  if (slug === WHAT_IS_A_CAP_TABLE_SLUG) return WHAT_IS_A_CAP_TABLE_HEADINGS;
+  if (slug === OPTIONS_VS_WARRANTS_SLUG) return OPTIONS_VS_WARRANTS_HEADINGS;
   return [];
 }
 
@@ -1637,6 +2423,40 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_CLOSEOUT_FINAL_INVOICE_PAYMENT_JSON_LD;
   if (slug === SAM_REGISTRATION_EXPIRED_GOVERNMENT_PAYMENT_SLUG)
     return SAM_REGISTRATION_EXPIRED_GOVERNMENT_PAYMENT_JSON_LD;
+  if (slug === GOVERNMENT_STOP_WORK_ORDER_PAYMENT_SLUG)
+    return GOVERNMENT_STOP_WORK_ORDER_PAYMENT_JSON_LD;
+  if (slug === GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_SLUG)
+    return GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_JSON_LD;
+  if (slug === GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_SLUG)
+    return GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_JSON_LD;
+  if (slug === GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_SLUG)
+    return GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_JSON_LD;
+  if (slug === IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_SLUG)
+    return IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_JSON_LD;
+  if (slug === GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_SLUG)
+    return GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_JSON_LD;
+  if (slug === GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_SLUG)
+    return GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_JSON_LD;
+  if (slug === GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_SLUG)
+    return GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_JSON_LD;
+  if (slug === GOVERNMENT_CONTRACT_TYPE_CASH_GAP_SLUG)
+    return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
+  if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
+    return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (slug === HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_SLUG)
+    return HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_JSON_LD;
+  if (slug === OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_SLUG)
+    return OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_JSON_LD;
+  if (slug === META_CRUX_AI_GOOGLE_TPU_LEASE_SLUG)
+    return META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD;
+  if (slug === WHAT_IS_A_BALANCE_SHEET_SLUG)
+    return WHAT_IS_A_BALANCE_SHEET_JSON_LD;
+  if (slug === WHAT_ARE_RESTRICTED_SECURITIES_SLUG)
+    return WHAT_ARE_RESTRICTED_SECURITIES_JSON_LD;
+  if (slug === WHAT_IS_AN_ACCREDITED_INVESTOR_SLUG)
+    return WHAT_IS_AN_ACCREDITED_INVESTOR_JSON_LD;
+  if (slug === WHAT_IS_A_CAP_TABLE_SLUG) return WHAT_IS_A_CAP_TABLE_JSON_LD;
+  if (slug === OPTIONS_VS_WARRANTS_SLUG) return OPTIONS_VS_WARRANTS_JSON_LD;
   return null;
 }
 
@@ -3835,6 +4655,1233 @@ export const PURCHASE_ORDER_BALANCE_JSON_LD = {
     {
       "@type": "FAQPage",
       mainEntity: PURCHASE_ORDER_BALANCE_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const META_CRUX_AI_GOOGLE_TPU_LEASE_FAQ: FaqItem[] = [
+  {
+    question:
+      "Who is nearing a deal to lease chips from the Google and Blackstone venture?",
+    answer:
+      "According to Bloomberg, Meta. The reported deal is for about 375 megawatts of Google TPUs from Crux AI, a venture backed by Blackstone and Alphabet. It is not signed, and terms could change.",
+  },
+  {
+    question: "How much is the Meta and Crux AI deal worth?",
+    answer:
+      "Bloomberg, citing people familiar with the matter, says the deal should be worth tens of billions of dollars. No exact figure was reported.",
+  },
+  {
+    question: "What is a TPU?",
+    answer:
+      "A tensor processing unit is a chip Google designed for heavy computing work. Meta is reported to be discussing a five year lease of Google's TPUs.",
+  },
+  {
+    question: "What is the difference between leasing and buying an asset?",
+    answer:
+      "Leasing means paying for the use of an asset over a set term. Buying means paying for ownership, from cash or borrowing. A lease commits you to payments. A purchase commits you to the asset and to what it is worth later.",
+  },
+  {
+    question: "Is there also a deal with Google Cloud?",
+    answer:
+      "Bloomberg reports that Meta is close to a separate Google Cloud deal that could also be worth tens of billions of dollars. Terms on both deals are still being negotiated.",
+  },
+  {
+    question: "What should a software founder take from this?",
+    answer:
+      "Start with what the money is for and when cash comes back. Then compare leasing, buying and equity against those dates.",
+  },
+];
+
+export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Meta's Reported Google Chip Lease With Crux AI, Explained",
+      description:
+        "Bloomberg reports Meta is nearing a deal to lease Google TPUs from Crux AI. Here is what a chip lease is and how leasing, buying and equity differ.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-02",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: META_CRUX_AI_GOOGLE_TPU_LEASE_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_FAQ: FaqItem[] = [
+  {
+    question: "How do you get to profitability without a new round?",
+    answer:
+      "Work out your runway and your net burn. Then count the months it takes to close the gap between cash going out and cash coming in. That is your path to break even. Growth often slows, but it does not have to stop.",
+  },
+  {
+    question: "What is the difference between profitable and cash flow positive?",
+    answer:
+      "Profitable means net income is above zero for a period. Cash flow positive means more cash comes in than goes out in a month. The two can differ.",
+  },
+  {
+    question: "What is break even?",
+    answer:
+      "The point where cash coming in each month covers cash going out.",
+  },
+  {
+    question:
+      "Can a venture backed company become a profitable, cash flow style business?",
+    answer:
+      "Yes. A company can reach break even on the cash it has, then grow on its own cash or with growth capital instead of more venture rounds.",
+  },
+  {
+    question: "Do you have to stop growing to reach break even?",
+    answer:
+      "Not always. Growth usually costs cash, so many companies grow more slowly while they close the gap.",
+  },
+  {
+    question: "Who offers growth capital to venture backed software companies?",
+    answer:
+      "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+  },
+];
+
+export const HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "How Do You Get to Profitability Without a New Round?",
+      description:
+        "Your next round is not coming. Learn what profitability means, how many months you have to reach break even, and what changes along the way.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-04",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_FAQ.map(
+        (item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        }),
+      ),
+    },
+  ],
+} as const;
+
+export const OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_FAQ: FaqItem[] = [
+  {
+    question: "What are your options if you can't raise your next round?",
+    answer:
+      "Reach break even on the cash you have, raise a bridge from existing investors, take a down round, use venture debt or revenue based financing, or raise growth capital. Some companies sell or wind down.",
+  },
+  {
+    question: "How do you work out your runway?",
+    answer:
+      "First work out net burn: cash going out each month minus cash coming in each month. Then divide your cash on hand by your net burn.",
+  },
+  {
+    question: "What is a bridge round?",
+    answer:
+      "A smaller raise, often from existing investors, meant to carry the company to a later round or milestone. It often uses a convertible note or a SAFE.",
+  },
+  {
+    question:
+      "What happens to your convertible notes or SAFEs if there is no next round?",
+    answer:
+      "They were built to convert at a later round. What happens without one depends on your company papers, so read them with your lawyer and your board.",
+  },
+  {
+    question: "What is a down round?",
+    answer:
+      "A new round priced lower per share than the last one. It usually means more dilution for existing owners.",
+  },
+  {
+    question:
+      "Can a venture backed company become a profitable, cash flow business?",
+    answer:
+      "Yes. Many reach break even and then grow on their own cash or with growth capital instead of more venture rounds.",
+  },
+];
+
+export const OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "What Are Your Options If You Can't Raise Your Next Round?",
+      description:
+        "Your next round is not coming. Here is a plain map of your options: runway, break even, a bridge, a down round, debt, growth capital, and what to do first.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-03",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const WHAT_IS_A_BALANCE_SHEET_FAQ: FaqItem[] = [
+  {
+    question: "What is a balance sheet?",
+    answer:
+      "A financial statement that shows what a company owns (assets), what it owes (liabilities), and what is left for the owners (equity), on one date.",
+  },
+  {
+    question: "Why is it called a balance sheet?",
+    answer:
+      "Because total assets must equal total liabilities plus equity, so the two sides balance.",
+  },
+  {
+    question: "What is the difference between current and long term?",
+    answer:
+      "Current items turn into cash, or come due, within about 12 months. Long term items take longer.",
+  },
+  {
+    question: "Is stockholders' equity the same as what my company is worth?",
+    answer:
+      "No. It is sometimes called book value, and it is an accounting number. What someone would pay can be very different.",
+  },
+  {
+    question: "What are retained earnings?",
+    answer:
+      "All the profit or loss the company has made since it began, added up. If the total is negative, it is called an accumulated loss.",
+  },
+  {
+    question: "Is revenue on the balance sheet?",
+    answer:
+      "No. Revenue is on the income statement, which covers a period of time. The balance sheet is a picture on one date.",
+  },
+];
+
+export const WHAT_IS_A_BALANCE_SHEET_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "What Is a Balance Sheet and How Does It Work?",
+      description:
+        "A balance sheet shows what a company owns, what it owes, and what is left for the owners on one date. Learn assets, liabilities, and equity in plain words.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-02",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: WHAT_IS_A_BALANCE_SHEET_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const WHAT_ARE_RESTRICTED_SECURITIES_FAQ: FaqItem[] = [
+  {
+    question: "What are restricted securities?",
+    answer:
+      "Shares acquired in an unregistered, private sale from the issuing company or from an affiliate of the issuer. The holder usually cannot resell them in the public marketplace unless the sale is exempt.",
+  },
+  {
+    question: "What is a restrictive legend?",
+    answer:
+      "A notice on the certificate, or on another instrument that represents the shares, saying the shares may not be resold in the public marketplace unless the sale is exempt.",
+  },
+  {
+    question: "What is Rule 144?",
+    answer:
+      "An SEC rule that can provide an exemption for a public resale of restricted securities if its conditions are met, including a holding period. It is one common rule, not the only exemption, and not a recommendation.",
+  },
+  {
+    question: "How long is the holding period for a private company?",
+    answer:
+      "Official pages say at least a year if the company does not file periodic reports with the SEC, and six months if it does. Most private companies do not file those reports. A waiting time is not a promise that you can then sell.",
+  },
+  {
+    question: "Are restricted securities the same as restricted stock?",
+    answer:
+      "No. Restricted securities is the resale law term. In official staff glossary language, restricted stock units and restricted stock awards are employee compensation. Do not mix the two phrases.",
+  },
+  {
+    question: "Can a private company share still be hard to sell after you wait?",
+    answer:
+      "Yes. Official pages say a private placement is highly illiquid, information about a private company is not typically public, and any restricted status may also transfer to your buyer.",
+  },
+];
+
+export const WHAT_ARE_RESTRICTED_SECURITIES_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "What Are Restricted Securities? A Plain Guide for Founders",
+      description:
+        "Restricted securities usually come from a private sale. Learn what a restrictive legend is, what Rule 144 is, and why those shares can be hard to sell.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-01",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: WHAT_ARE_RESTRICTED_SECURITIES_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const WHAT_IS_AN_ACCREDITED_INVESTOR_FAQ: FaqItem[] = [
+  {
+    question: "What is an accredited investor?",
+    answer:
+      "A person or entity that meets one of the tests in Rule 501(a) of Regulation D, such as income, net worth, certain licenses, or being a director or executive officer of the company selling. The test applies at the time of the sale.",
+  },
+  {
+    question: "Why do accredited investors matter to a company raising money?",
+    answer:
+      "Some common exemptions from SEC registration let a company sell to accredited investors, with limits on everyone else. The label can decide who is in your pool of potential investors.",
+  },
+  {
+    question: "Does my home count toward net worth for this test?",
+    answer:
+      "No. The value of your primary residence is not included. There are special rules for a mortgage or other debt on the home, explained in the SEC's investor bulletin.",
+  },
+  {
+    question: "Are a company's directors and officers accredited investors?",
+    answer:
+      "The rule lists directors, executive officers, and general partners of the company selling as accredited investors. Ask your counsel who counts as an executive officer.",
+  },
+  {
+    question: "Does being accredited mean an investment is safe?",
+    answer:
+      "No. The SEC's investor bulletin says these offerings involve unique risks and an investor could lose the entire investment.",
+  },
+  {
+    question: "Is a Form D public?",
+    answer:
+      "Yes. After it is filed, a company's Form D is publicly available on EDGAR, the SEC's electronic filing system.",
+  },
+];
+
+export const WHAT_IS_AN_ACCREDITED_INVESTOR_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "What Is an Accredited Investor? A Plain Guide for Founders",
+      description:
+        "An accredited investor meets tests in an SEC rule. Learn who qualifies, why the label exists, and why it matters when your company raises private money.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-11-30",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: WHAT_IS_AN_ACCREDITED_INVESTOR_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const WHAT_IS_A_CAP_TABLE_FAQ: FaqItem[] = [
+  {
+    question: "What is a cap table?",
+    answer:
+      "It is the company's list of who owns its shares, what kind, and how many. It tends to show ownership on a set date.",
+  },
+  {
+    question: "What is the difference between authorized and outstanding shares?",
+    answer:
+      "Authorized shares are the most the company may issue. Outstanding shares are the ones owners still hold. The official ownership formula uses the outstanding number.",
+  },
+  {
+    question: "How do you read your share of the company?",
+    answer:
+      "Take the shares you own. Divide by the shares outstanding. A fully diluted view also counts rights to buy shares later (our reading). Ask your counsel which view you see.",
+  },
+  {
+    question: "What is dilution?",
+    answer:
+      "Dilution happens when a company issues new shares. Each old owner then holds a smaller slice. The cap table changes when the new shares are issued.",
+  },
+  {
+    question: "Is a cap table the same as market cap?",
+    answer:
+      "No. A cap table is the ownership list. Market cap is the value of a public company's shares. It is the share price times the shares outstanding.",
+  },
+  {
+    question: "Are common stock and preferred stock the same?",
+    answer:
+      "No. They are the two main kinds of stock. In the general official picture, preferred stock usually gets dividends first. It also comes first if the company is wound up. The exact rights are in the company's papers.",
+  },
+];
+
+export const WHAT_IS_A_CAP_TABLE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "What Is a Cap Table and How Does It Work?",
+      description:
+        "A cap table is the list of who owns a company's shares. Learn authorized shares, outstanding shares, dilution, and why a cap table is not market cap.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-11-29",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: WHAT_IS_A_CAP_TABLE_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const OPTIONS_VS_WARRANTS_FAQ: FaqItem[] = [
+  {
+    question: "What is the difference between an option and a warrant?",
+    answer:
+      "Both can be a right to buy shares later at a set price. Options usually go to employees as pay for work. Warrants usually go to investors when the company raises money (likely).",
+  },
+  {
+    question: "Do options and warrants dilute founders?",
+    answer:
+      "They can, if they are exercised and the company issues new shares. That reduces an owner's share of the company. Fully diluted counts the shares as if those rights had already been used (our reading).",
+  },
+  {
+    question: "What is warrant coverage?",
+    answer:
+      "It is a phrase some financings use to describe how large a warrant is, often as a share of the money in the deal, not as a share of the company.",
+  },
+  {
+    question: "What is 409A, in one sentence?",
+    answer:
+      "For a compensatory stock option, it is a tax rule that, among other tests, looks at whether the strike is at least fair market value when the option is granted.",
+  },
+  {
+    question: "Can a consultant receive an ISO?",
+    answer:
+      "Not under the statutory employment rule. Statutory options have to go to an employee (or an employee of a related company) for the required period. A consultant may receive an NSO (likely). Talk to a tax advisor.",
+  },
+  {
+    question: "Is a government payment warrant the same as a stock warrant?",
+    answer:
+      "No. A payment warrant is a state's payment instrument. A stock warrant is a right to buy shares.",
+  },
+];
+
+export const OPTIONS_VS_WARRANTS_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Options vs Warrants: What's the Difference?",
+      description:
+        "Options and warrants both can let someone buy shares later. They usually go to different people and follow different rules. A plain guide for founders.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-11-28",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: OPTIONS_VS_WARRANTS_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_FAQ: FaqItem[] = [
+  {
+    question: "How fast can a profitable GovTech company grow on its own cash?",
+    answer:
+      "Roughly the cash profit it keeps each year divided by the cash tied up in unpaid work. That is our rule of thumb, not a formula from a source. In our example, that is about 15 percent.",
+  },
+  {
+    question: "Why are we short of cash if we are profitable?",
+    answer:
+      "New revenue ties up cash before customers pay. When customers take months to pay, growth uses cash faster than profit replaces it.",
+  },
+  {
+    question: "Will the government pay early if we ask?",
+    answer:
+      "As a rule, no. Federal payments are not made more than 7 days before the due date unless an agency head decides otherwise, and Texas state agencies do not pay before the due date unless law, contract, or another obligation requires it.",
+  },
+  {
+    question: "Which days can we cut?",
+    answer:
+      "The days before the payment clock starts and the days lost to errors: send proper invoices on day one, get acceptance on smaller pieces of work, and bill subscriptions upfront where the rules allow.",
+  },
+  {
+    question: "Do distributions slow our growth?",
+    answer:
+      "They draw on the same cash. In our example, keeping all of the profit doubles the self funded rate from about 15 to about 30 percent.",
+  },
+  {
+    question: "How much outside capital do we need to grow faster?",
+    answer:
+      "About the difference between your target and your self funded rate, times the cash tied up, each year, plus room for peaks. In our example, about $83,000 this year to grow 20 percent.",
+  },
+];
+
+export const SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "How Fast Can a GovTech Company Grow on Its Own Cash?",
+      description:
+        "Slow government pay caps how fast a profitable GovTech company can grow on its own cash. Find your self funded growth rate and fund the difference.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-11-27",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const GOVERNMENT_CONTRACT_TYPE_CASH_GAP_FAQ: FaqItem[] = [
+  {
+    question: "Which government contract type pays fastest?",
+    answer:
+      "On paper, cost reimbursement, then time and materials, then fixed price. For commercial software, the contract is usually firm fixed price, not always, so the billing pattern inside it matters most. Cost reimbursement is prohibited for commercial products and services.",
+  },
+  {
+    question: "Can we choose time and materials to get paid faster?",
+    answer:
+      "No. The agency picks the type. Time and materials may be used only when it is not possible to estimate the work or its costs with reasonable confidence. Commercial buys also need extra conditions. One of those is a ceiling price that the contractor exceeds at its own risk.",
+  },
+  {
+    question: "How often can we invoice on a commercial time and materials contract?",
+    answer:
+      "Once a month, or more often if the contracting officer approves. That clause has no percentage withhold.",
+  },
+  {
+    question: "Can the government hold back part of a time and materials payment?",
+    answer:
+      "On noncommercial contracts, the contracting officer may require a 5 percent withhold, capped at $50,000, held until the contractor signs and delivers the release, per FAR 52.232-7. The commercial time and materials clause has no percentage withhold.",
+  },
+  {
+    question: "Is cost reimbursement a faster way to get paid?",
+    answer:
+      "It bills as work progresses. It is prohibited for commercial products and services. It needs an adequate accounting system. Interim payments are contract financing payments and earn no prompt payment interest. A reserve may be held, not to exceed 15 percent of the total fixed fee or $100,000, whichever is less. Most of that reserve is released only after a final indirect cost rate proposal.",
+  },
+  {
+    question: "How should we fund the gap on a fixed price implementation?",
+    answer:
+      "Shrink it first with smaller accepted pieces. Use a timing tool for lumps on signed work, longer dated capital for the base that grows with revenue, and growth capital for real growth.",
+  },
+];
+
+export const GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Which Government Contract Type Pays Fastest?",
+      description:
+        "Fixed price, time and materials, or cost reimbursement: how each pays on a signed government contract, how much cash it ties up, and how to fund it.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-11-26",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: GOVERNMENT_CONTRACT_TYPE_CASH_GAP_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_FAQ: FaqItem[] = [
+  {
+    question: "Can we add interest to a government invoice?",
+    answer:
+      "Not under the federal cost principles. Interest on borrowings and the costs of financing capital are unallowable, so keep them off invoices and cost proposals. Those principles apply when cost analysis is performed or a contract clause requires them, including reimbursable costs on cost reimbursement contracts and the cost portion of time and materials contracts.",
+  },
+  {
+    question: "Is cost of money the same as interest?",
+    answer:
+      "No. It is an imputed charge for capital tied up in facilities, set by accounting standards. Our reading: it does not cover cash tied up in unpaid invoices.",
+  },
+  {
+    question: "Does a fixed price contract cover our financing costs?",
+    answer:
+      "Only if your price does. A firm fixed price does not change with your costs, so the cost of waiting sits inside the price you bid.",
+  },
+  {
+    question:
+      'Will an agency pay early if our invoice says "immediately upon receipt"?',
+    answer:
+      "Generally no. Texas agencies are told not to pay before the due date unless law, contract, or another obligation requires it, and a note on an invoice does not. Other governments likely have similar rules. Read your contract.",
+  },
+  {
+    question: "Does prompt payment interest cover the wait?",
+    answer:
+      "Only the late part. Federal interest starts only after the due date and when the clause's conditions are met, so the normal days before the due date are unpaid.",
+  },
+  {
+    question: "How should we fund the cost of slow government payment?",
+    answer:
+      "Shrink the gap first. Use a timing tool for swings on signed work, longer dated capital for the base that grows with revenue, and growth capital for real growth.",
+  },
+];
+
+export const GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Can You Bill the Government for Financing Costs?",
+      description:
+        "Interest is unallowable and fixed prices do not move, so the cost of a slow government receivable is yours. Here is how to plan and fund it.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-11-25",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: GOVERNMENT_CONTRACT_INTEREST_FINANCING_COSTS_FAQ.map(
+        (item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        }),
+      ),
+    },
+  ],
+} as const;
+
+export const GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_FAQ: FaqItem[] = [
+  {
+    question: "Are different federal agencies separate customers?",
+    answer:
+      "Not under the accounting standard. The federal government counts as a single customer, and so does each state government and each local government (a county or municipality). Count them as one.",
+  },
+  {
+    question: "What counts as a major customer?",
+    answer:
+      "For public company disclosure, any customer that brings in 10 percent or more of revenue. It is a disclosure line, not a safety limit.",
+  },
+  {
+    question: "Why does concentration make the cash gap bigger?",
+    answer:
+      "Every contract with one government shares one budget process. When it slows, all of those payments slow together, so the gap is set by your biggest customer. The average payer is the wrong base.",
+  },
+  {
+    question: "Can a state contract end because the legislature does not fund it?",
+    answer:
+      "In Texas, a funding out clause must be included in a state agency contract if the contract term will cross a fiscal year. Texas agencies may not incur obligations in excess of amounts lawfully appropriated over the course of a biennium. They cannot promise more than the funds they have for that span. Other states and local governments likely have similar terms. Read your contract.",
+  },
+  {
+    question: "How much cash should you plan for a slowdown?",
+    answer:
+      "Take your biggest customer's monthly billing and multiply by the months its payments could slip. Arrange a timing tool for that amount before you need it. Plan that cash now.",
+  },
+  {
+    question: "Is customer concentration a timing problem or a growth problem?",
+    answer:
+      "Both. The cash tied up in a slowdown is timing. The concentration is growth, fixed by winning customers on other budget calendars with growth capital. Use different money for each.",
+  },
+];
+
+export const GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "One Government Customer, Most of Revenue? Fund the Gap",
+      description:
+        "Ten federal agencies count as one customer. Here is how concentration enlarges the cash gap on signed contracts and how to fund each part.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-11-24",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: GOVERNMENT_CUSTOMER_CONCENTRATION_CASH_GAP_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_FAQ: FaqItem[] = [
+  {
+    question: "Can a bid protest stop work on a federal contract?",
+    answer:
+      "Yes, if GAO gets it to the agency within 10 days after award or 5 days after a required debriefing, whichever is later. The contracting officer must then suspend performance or terminate the award unless the agency overrides in writing.",
+  },
+  {
+    question: "How long does a GAO bid protest take?",
+    answer:
+      "GAO must decide within 100 days of filing, or 65 days under the express option. Many end sooner. 100 days is the limit, not the norm.",
+  },
+  {
+    question: "Can you keep working while a protest is pending?",
+    answer:
+      "Only if the agency overrides in writing on a best interests or urgent and compelling finding, or the protest came too late to require a pause.",
+  },
+  {
+    question: "Do state contracts pause for protests?",
+    answer:
+      "Often. California holds state IT awards while a timely protest is pending. Texas agencies follow their own protest rules. Local governments vary. Read the solicitation.",
+  },
+  {
+    question: "Can you recover costs from the pause?",
+    answer:
+      "Possibly, in part. If the contract has the Protest after Award clause and a stop work order issues under it, you can seek an equitable adjustment for properly allocable costs, asserted within 30 days after the stoppage ends.",
+  },
+  {
+    question: "How should you fund the gap?",
+    answer:
+      "Fund the ramp after the pause as a timing problem. Treat pause payroll as a bet you choose. Use growth capital for the capacity to win more awards.",
+  },
+];
+
+export const GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Contract Award Protested? When Your Cash Really Starts",
+      description:
+        "A timely bid protest can pause a federal award for up to 100 days. Here is how the pause works and how to fund the gap to your first payment.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-11-23",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: GOVERNMENT_CONTRACT_BID_PROTEST_CASH_GAP_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_FAQ: FaqItem[] = [
+  {
+    question: "Does an IDIQ contract guarantee revenue?",
+    answer:
+      "Only the minimum. The FAR requires the contract to bind the government to order at least a stated minimum that is more than a nominal quantity. Schedule quantities above it are estimates only.",
+  },
+  {
+    question: "Is the ceiling the contract's value?",
+    answer:
+      "No. The ceiling is the most the government may order. Revenue comes from task orders actually issued and paid.",
+  },
+  {
+    question: "When do you get paid on an IDIQ contract?",
+    answer:
+      "After a task order is issued, the work is performed and accepted, and the invoice is paid. Nothing is performed without an order.",
+  },
+  {
+    question: "Do you compete again after winning a multiple award IDIQ?",
+    answer:
+      "Usually. Contracting officers generally must give each awardee a fair opportunity to be considered for each order above a small threshold, with some exceptions.",
+  },
+  {
+    question: "Do state contracts guarantee a minimum?",
+    answer:
+      "Often not. Texas guidance recommends a clause stating the agency guarantees no minimum compensation or quantity. Other states and local governments vary. Read the contract.",
+  },
+  {
+    question: "How should you fund the gap?",
+    answer:
+      "Fund the gap between a signed order and its first payment as a timing problem. Use growth capital for the team and capacity to compete for orders.",
+  },
+];
+
+export const IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Won an IDIQ Contract? When the Money Actually Starts",
+      description:
+        "An IDIQ award only guarantees the minimum. Cash starts with signed task orders. Here is how to plan and fund the gap from award to first payment.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-11-22",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: IDIQ_CONTRACT_TASK_ORDER_CASH_GAP_FAQ.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
+} as const;
+
+export const GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_FAQ: FaqItem[] = [
+  {
+    question:
+      "Does the government check a contractor's finances before a federal award?",
+    answer:
+      "Yes. The contracting officer must make an affirmative determination of responsibility before award. The first standard is adequate financial resources to perform, or the ability to obtain them.",
+  },
+  {
+    question: "Do you need all the cash in the bank before you win?",
+    answer:
+      "No. FAR accepts the ability to obtain resources. When you do not already have them, acceptable proof is normally a commitment or an explicit arrangement that exists at the time of award.",
+  },
+  {
+    question: "Will every federal software award get a preaward survey?",
+    answer:
+      "No. A preaward survey is normally required only when the information on hand is not enough. For commercial services, it should not be requested unless circumstances justify its cost.",
+  },
+  {
+    question:
+      "What if a contracting officer finds your small business nonresponsible?",
+    answer:
+      "The officer must refer the matter to the SBA for a possible certificate. Award is withheld for 15 business days, or longer if agreed, after a complete referral is received.",
+  },
+  {
+    question: "Do state agencies ask for financial statements?",
+    answer:
+      "Many do on large projects. Texas guidance describes requesting audited statements, or CPA attested statements when audited ones are unavailable, on high risk or high dollar buys. Read each bid request.",
+  },
+  {
+    question: "How should you fund the gap before the first payment?",
+    answer:
+      "As a timing problem, sized to the months before the first payment and arranged before award. Use growth capital when the real need is building capacity for more and larger contracts.",
+  },
+];
+
+export const GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Government Contract Financial Capability, Explained",
+      description:
+        "Before award, federal contracting officers must find you have the money to perform, or the ability to get it. Here is what they check and how to fund the gap.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-11-21",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: GOVERNMENT_CONTRACT_FINANCIAL_CAPABILITY_FAQ.map(
+        (item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        }),
+      ),
+    },
+  ],
+} as const;
+
+export const GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_FAQ: FaqItem[] =
+  [
+    {
+      question: "Do federal software contracts require a performance bond?",
+      answer:
+        "Generally not. Federal agencies generally do not require performance bonds on non construction contracts. One may still be required above the simplified acquisition threshold when needed to protect the government's interest.",
+    },
+    {
+      question:
+        "Can you post a letter of credit or a cashier's check instead of a surety bond?",
+      answer:
+        "On a federal contract, yes. You may post a certified or cashier's check, money order, or currency equal to the penal sum, or a bond secured by an irrevocable letter of credit. State solicitations list the forms they accept.",
+    },
+    {
+      question: "When do you get the security back?",
+      answer:
+        "When the bond obligation has ceased. For a federal letter of credit on a non construction contract, coverage runs to the later of 90 days after final payment or the end of any warranty period.",
+    },
+    {
+      question: "Does California require a bond on every IT contract?",
+      answer:
+        "No. California's IT risk analysis determines the need for financial protection. The menu includes a performance bond, a surety, a letter of credit, contract terms, or other security.",
+    },
+    {
+      question: "Does Texas require performance bonds?",
+      answer:
+        "Texas guidance says the solicitation must give notice if a bond is required. The Statewide Procurement Division discourages performance bonds unless there is a compelling need or statutory requirement.",
+    },
+    {
+      question: "Should you raise growth capital to post a performance bond?",
+      answer:
+        "Usually not on its own. The security comes back when the bond ends. Size it with the payment lag and fund it as a timing problem. Use growth capital when the real need is building or selling more.",
+    },
+  ];
+
+export const GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Performance Bonds on Government Software Contracts",
+      description:
+        "A bond or letter of credit on a signed government contract can tie up cash before your first invoice. Size it with the payment lag and fund it as timing.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-11-20",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity:
+        GOVERNMENT_CONTRACT_PERFORMANCE_BOND_LETTER_OF_CREDIT_FAQ.map((item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        })),
+    },
+  ],
+} as const;
+
+export const GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_FAQ: FaqItem[] = [
+  {
+    question: "Do you have to stop work after a termination for convenience?",
+    answer:
+      "Yes, if the clause is in your contract and the written notice covers that work. You must stop at once and cause suppliers and subcontractors to cease the covered work.",
+  },
+  {
+    question: "When do you get paid after a termination for convenience?",
+    answer:
+      "On a federal commercial contract, you are to be paid a share of the contract price for work done before the notice, plus reasonable charges you can show, and not for costs you could have avoided. That is not the same thing as a scheduled invoice date.",
+  },
+  {
+    question: "Is a termination for convenience the same as a default?",
+    answer:
+      "No. It is the government's choice to end the work, not a finding that you failed to perform. A non appropriation exit, a funded limit, and ordinary closeout after completed work are also different paths. So is a contract that lapsed before renewal.",
+  },
+  {
+    question: "Do federal and state rules use the same clocks?",
+    answer:
+      "No. The federal commercial rule does not set a single proposal deadline. Part 49 does not apply to those commercial endings. California's standard information technology cloud terms, where they apply, use a notice of at least 15 days. They also use a proposal due no later than 30 days after the ending date unless the notice says otherwise. Texas settlement follows the contract. Read the clause.",
+  },
+  {
+    question: "Are invoices for work already performed automatically canceled?",
+    answer:
+      "No. They are not, by themselves, canceled. They are also not, by themselves, guaranteed on the old date. Ask the payment office, and size cash to amounts that are still collectible.",
+  },
+  {
+    question: "Should you finance invoices after a termination for convenience?",
+    answer:
+      "If amounts for work already done, plus allowable charges you can show, are still collectible, size a timing tool to those amounts and the lag. Do not raise growth capital against leftover work that will not be performed.",
+  },
+];
+
+export const GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Size Cash After a Termination for Convenience",
+      description:
+        "A termination for convenience ends remaining work. You may still be paid for work performed, plus demonstrated charges. Size cash to collectible amounts.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-11-19",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: GOVERNMENT_TERMINATION_FOR_CONVENIENCE_PAYMENT_FAQ.map(
+        (item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        }),
+      ),
+    },
+  ],
+} as const;
+
+export const GOVERNMENT_STOP_WORK_ORDER_PAYMENT_FAQ: FaqItem[] = [
+  {
+    question: "Do you have to comply with a government stop work order?",
+    answer:
+      "Yes, if your contract includes the clause and the written order is issued under it. You must comply at once and take reasonable steps to minimize costs allocable to the covered work. Read the order to see what work is covered.",
+  },
+  {
+    question: "Can you still get paid after a stop work order?",
+    answer:
+      "You may still be paid for work already accepted, under the payment terms in the contract. The order does not, by itself, cancel those invoices. It also does not, by itself, set a new payment date. Ask the payment office.",
+  },
+  {
+    question: "Is a stop work order the same as a termination?",
+    answer:
+      "No. It shall not be used in place of a termination notice after a decision to terminate has been made. If the order is canceled or expires, you resume work. If the covered work is later terminated, settlement is a different path.",
+  },
+  {
+    question: "Do federal and California rules use the same day counts?",
+    answer:
+      "No. The federal clause uses a 90 day stop period, which may be shorter. It also uses a 30 day window after the stoppage ends to assert an adjustment. California's standard information technology cloud terms, where they apply, use a period up to 60 days. They also use a 45 day window to cancel or terminate, and a 60 day assertion window. Read the contract.",
+  },
+  {
+    question:
+      "Is this the same as pausing work because the agency has not paid you?",
+    answer:
+      "No. Some prompt payment laws give a vendor a right to suspend work for nonpayment after notice. That is the opposite direction from a government issued stop work order.",
+  },
+  {
+    question: "Should you finance invoices during a stop work order?",
+    answer:
+      "If amounts for work already accepted are still collectible, size a timing tool to those invoices and the lag. Do not raise growth capital against remaining work that is stopped.",
+  },
+];
+
+export const GOVERNMENT_STOP_WORK_ORDER_PAYMENT_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Size Cash When a Stop Work Order Pauses a Contract",
+      description:
+        "A stop work order can pause remaining work. It does not, by itself, cancel invoices already accepted. Size cash to amounts still collectible.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-11-18",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+      mainEntityOfPage:
+        "https://www.lambdavp.com/blog/government-stop-work-order-payment",
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: GOVERNMENT_STOP_WORK_ORDER_PAYMENT_FAQ.map((item) => ({
         "@type": "Question",
         name: item.question,
         acceptedAnswer: {

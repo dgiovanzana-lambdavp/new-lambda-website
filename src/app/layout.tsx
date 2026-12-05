@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
 import { Inter, Roboto_Condensed } from "next/font/google";
 import "./globals.css";
 import "./blog/blog.css";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import AnalyticsProvider from "@/components/AnalyticsProvider";
+import { AGENT_META } from "@/lib/agent/constants";
 
 /**
  * The site's two typefaces.
@@ -71,6 +71,11 @@ export const metadata: Metadata = {
     description:
       "A permanent capital holding company investing in vertical market technology that strengthens national security and core sectors of the economy.",
   },
+  other: {
+    "agent:instructions": AGENT_META.instructions,
+    "agent:endpoint": AGENT_META.endpoint,
+    "agent:method": AGENT_META.method,
+  },
   robots: {
     index: true,
     follow: true,
@@ -107,18 +112,16 @@ export default function RootLayout({
       className={`${inter.variable} ${robotoCondensed.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
-        <Suspense fallback={null}>
-          <AnalyticsProvider>
-            <a href="#main-content" className="skip-to-content">
-              Skip to content
-            </a>
-            <Navigation />
-            <div id="main-content" className="flex-1" tabIndex={-1}>
-              {children}
-            </div>
-            <Footer />
-          </AnalyticsProvider>
-        </Suspense>
+        <AnalyticsProvider>
+          <a href="#main-content" className="skip-to-content">
+            Skip to content
+          </a>
+          <Navigation />
+          <div id="main-content" className="flex-1" tabIndex={-1}>
+            {children}
+          </div>
+          <Footer />
+        </AnalyticsProvider>
       </body>
     </html>
   );
