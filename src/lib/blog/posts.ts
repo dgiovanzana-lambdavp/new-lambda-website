@@ -1171,6 +1171,52 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_POST: BlogPostMeta = {
   breadcrumbsTitle: "Meta Crux AI Google TPU Lease",
 };
 
+const WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_SLUG =
+  "what-happens-to-a-safe-if-you-never-raise-another-round";
+
+const WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_DATE =
+  "2026-12-06";
+
+const WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_H2_TEXTS = [
+  "The direct answer",
+  "What is a SAFE, and how is it different from stock?",
+  "How does a SAFE turn into shares?",
+  "What happens to a SAFE if you never raise another round?",
+  "What happens to a convertible note if there is no next round?",
+  "Does raising money another way change what happens to a SAFE?",
+  "What should you do first if you hold SAFEs or notes and the round is not coming?",
+  "What is the next step if you want capital to keep growing?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_HEADINGS: BlogHeading[] =
+  WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_H2_TEXTS.map(
+    (text) => ({
+      id: slugifyHeading(text),
+      text,
+    }),
+  );
+
+export const WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_POST: BlogPostMeta =
+  {
+    slug: WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_SLUG,
+    metaTitle:
+      "What Happens to a SAFE If You Never Raise Another Round?",
+    h1: "What Happens to a SAFE If You Never Raise Another Round?",
+    description:
+      "A SAFE turns into shares only if an event in its papers happens. Learn how a SAFE and a convertible note work when no later round comes.",
+    category: "Growth capital",
+    date: WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_DATE,
+    updated: WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage:
+      "/blog/featured-what-happens-to-a-safe-if-you-never-raise-another-round-hero.jpg",
+    ogImage: `/og/blog-${WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_SLUG}.jpg`,
+    breadcrumbsTitle: "SAFE If You Never Raise Another Round",
+  };
+
 const WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_SLUG =
   "what-happens-to-preferred-stock-if-you-stop-raising";
 
@@ -2244,6 +2290,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_POST,
   WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST,
   HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST,
   OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST,
@@ -2381,6 +2428,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (slug === WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_SLUG)
+    return WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_HEADINGS;
   if (slug === WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_SLUG)
     return WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_HEADINGS;
   if (slug === HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_SLUG)
@@ -2487,6 +2536,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (slug === WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_SLUG)
+    return WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_JSON_LD;
   if (slug === WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_SLUG)
     return WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_JSON_LD;
   if (slug === HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_SLUG)
@@ -4776,6 +4827,80 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
           text: item.answer,
         },
       })),
+    },
+  ],
+} as const;
+
+export const WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_FAQ: FaqItem[] =
+  [
+    {
+      question:
+        "What happens to a SAFE if you never raise another round?",
+      answer:
+        "It depends on the SAFE's papers. If the event written there never happens, the SAFE may never turn into shares.",
+    },
+    {
+      question: "What is a SAFE?",
+      answer:
+        "A promise to give an investor shares later, if certain events happen. It is not stock today.",
+    },
+    {
+      question: "What is a convertible note?",
+      answer:
+        "A note from an investor that can turn into shares later. It is a current legal obligation.",
+    },
+    {
+      question:
+        "Is a convertible note still owed if there is no next round?",
+      answer:
+        "Yes, it is a current legal obligation (our reading). Read its papers with your lawyer and your board for the due date and what happens at it.",
+    },
+    {
+      question: "Does raising money another way change a SAFE?",
+      answer:
+        "It can, depending on the papers. A SAFE waits for the events its papers name.",
+    },
+    {
+      question:
+        "Who offers growth capital to venture backed software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "What Happens to a SAFE If You Never Raise Another Round?",
+      description:
+        "A SAFE turns into shares only if an event in its papers happens. Learn how a SAFE and a convertible note work when no later round comes.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-06",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity:
+        WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_FAQ.map(
+          (item) => ({
+            "@type": "Question",
+            name: item.question,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: item.answer,
+            },
+          }),
+        ),
     },
   ],
 } as const;
