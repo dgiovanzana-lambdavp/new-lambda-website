@@ -47,7 +47,6 @@ export type FunnelEvent =
 /** Marketing / blog events outside the contact funnel. */
 export type MarketingEvent =
   | "blog_cta_click"
-  | "blog_cta_clicked"
   | "jump_link_click"
   | "blog_scroll_depth";
 

@@ -334,6 +334,7 @@ export function Funnel({ persona }: FunnelProps) {
       return;
     }
     setValidation(EMPTY_VALIDATION);
+    markFunnelStart();
 
     let nextState = state;
     // All-optional contact steps need a sentinel so resume does not
@@ -350,7 +351,7 @@ export function Funnel({ persona }: FunnelProps) {
     const nextId = nextPath[nextPath.indexOf(current.id) + 1];
     if (nextId) setCurrentId(nextId);
     else void submit(nextState);
-  }, [current, persona, questions, state, submit, utmSource]);
+  }, [current, markFunnelStart, persona, questions, state, submit, utmSource]);
 
   /**
    * Single-select: record the answer and advance without a Next click.
