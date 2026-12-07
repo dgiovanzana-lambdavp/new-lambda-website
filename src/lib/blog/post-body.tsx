@@ -35,6 +35,7 @@ import GovernmentContractCloseoutFinalInvoicePaymentPostContent from "@/componen
 import GovernmentPaymentOffsetWarrantHoldPostContent from "@/components/blog/GovernmentPaymentOffsetWarrantHoldPostContent";
 import GovernmentStopWorkOrderPaymentPostContent from "@/components/blog/GovernmentStopWorkOrderPaymentPostContent";
 import MetaCruxAiGoogleTpuLeasePostContent from "@/components/blog/MetaCruxAiGoogleTpuLeasePostContent";
+import WhatDoesADownRoundDoToYourOwnershipPostContent from "@/components/blog/WhatDoesADownRoundDoToYourOwnershipPostContent";
 import WhatHappensToASafeIfYouNeverRaiseAnotherRoundPostContent from "@/components/blog/WhatHappensToASafeIfYouNeverRaiseAnotherRoundPostContent";
 import WhatHappensToPreferredStockIfYouStopRaisingPostContent from "@/components/blog/WhatHappensToPreferredStockIfYouStopRaisingPostContent";
 import HowToGetToProfitabilityWithoutANewRoundPostContent from "@/components/blog/HowToGetToProfitabilityWithoutANewRoundPostContent";
@@ -61,6 +62,7 @@ import {
   GOVERNMENT_CONTRACT_CLOSEOUT_FINAL_INVOICE_PAYMENT_POST,
   GOVERNMENT_PAYMENT_OFFSET_WARRANT_HOLD_POST,
   META_CRUX_AI_GOOGLE_TPU_LEASE_POST,
+  WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_POST,
   WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_POST,
   WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST,
   HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST,
@@ -115,6 +117,8 @@ import {
 
 /** Article body only (no chrome). Shared by the blog page and agent markdown export. */
 export function BlogPostBody({ slug }: { slug: string }) {
+  if (slug === WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_POST.slug)
+    return <WhatDoesADownRoundDoToYourOwnershipPostContent />;
   if (slug === WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_POST.slug)
     return <WhatHappensToASafeIfYouNeverRaiseAnotherRoundPostContent />;
   if (slug === WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST.slug)
