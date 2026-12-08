@@ -1260,6 +1260,49 @@ export const AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_POST: Bl
     breadcrumbsTitle: "Amazon Blackstone Data Center Sale Leaseback",
   };
 
+const COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_SLUG =
+  "coreweave-gpu-loan-spv-lower-rate-than-bonds";
+
+const COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_DATE = "2026-12-08";
+
+const COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_H2_TEXTS = [
+  "What did CoreWeave disclose about the new loan?",
+  "What do Fitch and Bloomberg add?",
+  "Why is the loan rated so far above CoreWeave?",
+  "How does the escrow work?",
+  "How does the rate compare with CoreWeave's earlier loans?",
+  "What does this setup give up?",
+  "What do the filings and reports not tell us?",
+  "How does this connect to deals we have covered?",
+  "What can a software CEO take from this?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_HEADINGS: BlogHeading[] =
+  COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_POST: BlogPostMeta = {
+  slug: COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_SLUG,
+  metaTitle: "CoreWeave's New GPU Loan and Its Ratings, Explained",
+  h1: "Why Does CoreWeave's New GPU Loan Carry a Lower Rate Than Its Bonds?",
+  description:
+    "CoreWeave plans a GPU loan of about $4.3 billion. Fitch expects to rate it well above CoreWeave itself. Here is what backs it, in plain words.",
+  category: "Growth capital",
+  date: COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_DATE,
+  updated: COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-coreweave-gpu-loan-spv-lower-rate-than-bonds-hero.jpg",
+  ogImage: `/og/blog-${COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_SLUG}.jpg`,
+  breadcrumbsTitle: "CoreWeave GPU Loan SPV",
+};
+
 const WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_SLUG =
   "what-does-a-down-round-do-to-your-ownership";
 
@@ -2422,6 +2465,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 export const ALL_POSTS: BlogPostMeta[] = [
   WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST,
   AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_POST,
+  COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_POST,
   WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_POST,
   WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_POST,
   WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST,
@@ -2565,6 +2609,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_HEADINGS;
   if (slug === AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_SLUG)
     return AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_HEADINGS;
+  if (slug === COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_SLUG)
+    return COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_HEADINGS;
   if (slug === WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_SLUG)
     return WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_HEADINGS;
   if (slug === WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_SLUG)
@@ -2679,6 +2725,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_JSON_LD;
   if (slug === AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_SLUG)
     return AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_JSON_LD;
+  if (slug === COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_SLUG)
+    return COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_JSON_LD;
   if (slug === WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_SLUG)
     return WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_JSON_LD;
   if (slug === WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_SLUG)
@@ -5119,6 +5167,75 @@ export const AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_JSON_LD 
             },
           }),
         ),
+    },
+  ],
+} as const;
+
+export const COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_FAQ: FaqItem[] = [
+  {
+    question: "What is DDTL 4.5?",
+    answer:
+      "It is a new delayed draw loan CoreWeave is in the process of entering into. Its December 7 filing says up to about $4.3 billion. Fitch lists about $4.33 billion on its entity page. Bloomberg says $4.4 billion.",
+  },
+  {
+    question: "Who is the customer?",
+    answer:
+      "CoreWeave's filing does not name the customer. Fitch and Bloomberg say it is Meta.",
+  },
+  {
+    question: "Has the loan reached closing?",
+    answer:
+      "CoreWeave's filings do not show that as of December 8, 2026. The loan is priced, per Bloomberg. The December 7 filing says CoreWeave is still entering into it.",
+  },
+  {
+    question: "What ratings did it get?",
+    answer:
+      "Fitch gives it an expected rating of A minus. Bloomberg, citing a Moody's report, said it got Baa1. Fitch's rating is expected, not final. Bloomberg did not say if Baa1 is final.",
+  },
+  {
+    question: "Why is the rate lower than CoreWeave's bond yield?",
+    answer:
+      "CoreWeave's filing does not say why investors set that price. Fitch cites the customer contract, the fixed paydown, and the separate company. Bloomberg reported, citing people familiar with the deal, a yield near 7.4 percent. Bloomberg put the yield on CoreWeave's unsecured bonds near 15 percent.",
+  },
+  {
+    question: "What period does this post cover?",
+    answer: "Filings and reports through December 8, 2026.",
+  },
+];
+
+export const COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "CoreWeave's New GPU Loan and Its Ratings, Explained",
+      description:
+        "CoreWeave plans a GPU loan of about $4.3 billion. Fitch expects to rate it well above CoreWeave itself. Here is what backs it, in plain words.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-08",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      datePublished: "2026-12-08",
+      mainEntity: COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_FAQ.map(
+        (item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        }),
+      ),
     },
   ],
 } as const;
