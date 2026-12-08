@@ -1171,6 +1171,51 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_POST: BlogPostMeta = {
   breadcrumbsTitle: "Meta Crux AI Google TPU Lease",
 };
 
+const AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_SLUG =
+  "amazon-blackstone-data-center-sale-leaseback-joint-venture";
+
+const AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_DATE =
+  "2026-12-08";
+
+const AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_H2_TEXTS = [
+  "What did Amazon and Blackstone agree to?",
+  "How does the joint venture work, step by step?",
+  "What is a sale leaseback, and why do companies do it?",
+  "Who owns what, and who pays for what?",
+  "What are the risks and open questions?",
+  "How is this different from Meta's Hyperion deal?",
+  "What can a software CEO take from this?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_HEADINGS: BlogHeading[] =
+  AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_H2_TEXTS.map(
+    (text) => ({
+      id: slugifyHeading(text),
+      text,
+    }),
+  );
+
+export const AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_POST: BlogPostMeta =
+  {
+    slug: AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_SLUG,
+    metaTitle: "Amazon's $5 Billion Data Center Sale Leaseback, Explained",
+    h1: "How Does Amazon's $5 Billion Data Center Sale Leaseback With Blackstone Work?",
+    description:
+      "Amazon agreed to sell 75.1 percent of two data center campuses to Blackstone's trust and lease them back. Here is how the deal works, step by step.",
+    category: "Growth capital",
+    date: AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_DATE,
+    updated: AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage:
+      "/blog/featured-amazon-blackstone-data-center-sale-leaseback-joint-venture-hero.jpg",
+    ogImage: `/og/blog-${AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_SLUG}.jpg`,
+    breadcrumbsTitle: "Amazon Blackstone Data Center Sale Leaseback",
+  };
+
 const WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_SLUG =
   "what-does-a-down-round-do-to-your-ownership";
 
@@ -2331,6 +2376,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_POST,
   WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_POST,
   WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_POST,
   WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST,
@@ -2470,6 +2516,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (slug === AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_SLUG)
+    return AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_HEADINGS;
   if (slug === WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_SLUG)
     return WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_HEADINGS;
   if (slug === WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_SLUG)
@@ -2580,6 +2628,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (slug === AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_SLUG)
+    return AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_JSON_LD;
   if (slug === WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_SLUG)
     return WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_JSON_LD;
   if (slug === WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_SLUG)
@@ -4873,6 +4923,82 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
           text: item.answer,
         },
       })),
+    },
+  ],
+} as const;
+
+export const AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_FAQ: FaqItem[] =
+  [
+    {
+      question: "Who is buying the Amazon data centers?",
+      answer:
+        "BXDC, short for Blackstone Digital Infrastructure Trust, through two subsidiaries. It agreed to buy 75.1 percent of two joint ventures. They will own two Amazon data center campuses. It is the trust's first investment.",
+    },
+    {
+      question: "How much is the Amazon and Blackstone deal worth?",
+      answer:
+        "The Form 8K gives the two campuses an aggregate gross value of $5.0 billion. They hold 13 newly built data centers with 647 megawatts of power capacity.",
+    },
+    {
+      question: "What is a sale leaseback?",
+      answer:
+        "A firm sells a building it owns to an investor, then rents it back. The firm gets cash and keeps using the building.",
+    },
+    {
+      question: "Does Amazon still use the data centers?",
+      answer:
+        "Under the deal, yes. Amazon will lease all of the campuses back. The weighted average first lease term is 12 years. It is 32 years if every extension is used. Amazon also keeps 24.9 percent.",
+    },
+    {
+      question: "What is a powered shell?",
+      answer:
+        "It is the building and its power hookup, without the computers, racks, or cooling equipment inside.",
+    },
+    {
+      question: "Has the deal closed?",
+      answer:
+        "As of the filings dated November 16, 2026, the deal had not closed. On December 7, 2026, we found no closing announcement. Check the later filings.",
+    },
+    {
+      question: "Is the deal off Amazon's balance sheet?",
+      answer:
+        "The filings we read do not say, and we do not know. A balance sheet lists what a firm owns and owes. They do not say how Amazon or the trust will account for the joint ventures or the loans.",
+    },
+  ];
+
+export const AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Amazon's $5 Billion Data Center Sale Leaseback, Explained",
+      description:
+        "Amazon agreed to sell 75.1 percent of two data center campuses to Blackstone's trust and lease them back. Here is how the deal works, step by step.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-08",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity:
+        AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_FAQ.map(
+          (item) => ({
+            "@type": "Question",
+            name: item.question,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: item.answer,
+            },
+          }),
+        ),
     },
   ],
 } as const;
