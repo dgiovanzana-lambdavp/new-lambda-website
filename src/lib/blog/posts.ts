@@ -1171,6 +1171,50 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_POST: BlogPostMeta = {
   breadcrumbsTitle: "Meta Crux AI Google TPU Lease",
 };
 
+const WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_SLUG =
+  "who-can-invest-in-your-company-if-venture-funds-wont";
+
+const WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_DATE =
+  "2026-12-08";
+
+const WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_H2_TEXTS = [
+  "The direct answer",
+  "Who can invest in your company if venture funds won't?",
+  "What is an angel investor?",
+  "What is a venture capital fund, and how is it built?",
+  "What is a private equity fund?",
+  "Do rules limit who can invest in your company?",
+  "What should you work out first before you look at a new kind of investor?",
+  "What is the next step if you want capital to keep growing?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_HEADINGS: BlogHeading[] =
+  WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST: BlogPostMeta =
+  {
+    slug: WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_SLUG,
+    metaTitle:
+      "Who Can Invest in Your Company If Venture Funds Won't?",
+    h1: "Who Can Invest in Your Company If Venture Funds Won't?",
+    description:
+      "Venture funds are one kind of investor. Learn who angel investors and private equity funds are, what rules apply, and what to work out first.",
+    category: "Growth capital",
+    date: WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_DATE,
+    updated: WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage:
+      "/blog/featured-who-can-invest-in-your-company-if-venture-funds-wont-hero.jpg",
+    ogImage: `/og/blog-${WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_SLUG}.jpg`,
+    breadcrumbsTitle: "Investors If Venture Funds Won't",
+  };
+
 const AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_SLUG =
   "amazon-blackstone-data-center-sale-leaseback-joint-venture";
 
@@ -2376,6 +2420,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST,
   AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_POST,
   WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_POST,
   WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_POST,
@@ -2516,6 +2561,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (slug === WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_SLUG)
+    return WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_HEADINGS;
   if (slug === AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_SLUG)
     return AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_HEADINGS;
   if (slug === WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_SLUG)
@@ -2628,6 +2675,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (slug === WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_SLUG)
+    return WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_JSON_LD;
   if (slug === AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_SLUG)
     return AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_JSON_LD;
   if (slug === WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_SLUG)
@@ -4923,6 +4972,77 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
           text: item.answer,
         },
       })),
+    },
+  ],
+} as const;
+
+export const WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_FAQ: FaqItem[] =
+  [
+    {
+      question:
+        "Who can invest in your company if venture funds won't?",
+      answer:
+        "Angel investors can invest in a private company. So can private equity funds and other outside capital. Some companies fund growth with their own cash. Each kind of investor is built for a different job (our reading).",
+    },
+    {
+      question: "What is an angel investor?",
+      answer:
+        "A person who puts their own money into a young or small company (our plain words).",
+    },
+    {
+      question: "What is a venture capital fund?",
+      answer:
+        "A fund run by a venture firm. It typically invests in businesses in exchange for equity (SEC staff glossary, paraphrased).",
+    },
+    {
+      question: "What is a private equity fund?",
+      answer:
+        "A type of private fund managed by a private equity firm (SEC staff glossary, paraphrased).",
+    },
+    {
+      question: "Can any investor buy shares in a private company?",
+      answer:
+        "Not always. There are generally two ways to sell shares. You register the sale with the SEC, or you use an exemption. Some exemptions are limited to accredited investors. Which one fits is a question for your lawyer.",
+    },
+    {
+      question:
+        "Who offers growth capital to venture backed software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Who Can Invest in Your Company If Venture Funds Won't?",
+      description:
+        "Venture funds are one kind of investor. Learn who angel investors and private equity funds are, what rules apply, and what to work out first.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-08",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity:
+        WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_FAQ.map((item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        })),
     },
   ],
 } as const;

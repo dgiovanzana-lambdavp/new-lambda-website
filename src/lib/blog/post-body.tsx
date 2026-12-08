@@ -35,6 +35,7 @@ import GovernmentContractCloseoutFinalInvoicePaymentPostContent from "@/componen
 import GovernmentPaymentOffsetWarrantHoldPostContent from "@/components/blog/GovernmentPaymentOffsetWarrantHoldPostContent";
 import GovernmentStopWorkOrderPaymentPostContent from "@/components/blog/GovernmentStopWorkOrderPaymentPostContent";
 import MetaCruxAiGoogleTpuLeasePostContent from "@/components/blog/MetaCruxAiGoogleTpuLeasePostContent";
+import WhoCanInvestInYourCompanyIfVentureFundsWontPostContent from "@/components/blog/WhoCanInvestInYourCompanyIfVentureFundsWontPostContent";
 import AmazonBlackstoneDataCenterSaleLeasebackJointVenturePostContent from "@/components/blog/AmazonBlackstoneDataCenterSaleLeasebackJointVenturePostContent";
 import WhatDoesADownRoundDoToYourOwnershipPostContent from "@/components/blog/WhatDoesADownRoundDoToYourOwnershipPostContent";
 import WhatHappensToASafeIfYouNeverRaiseAnotherRoundPostContent from "@/components/blog/WhatHappensToASafeIfYouNeverRaiseAnotherRoundPostContent";
@@ -63,6 +64,7 @@ import {
   GOVERNMENT_CONTRACT_CLOSEOUT_FINAL_INVOICE_PAYMENT_POST,
   GOVERNMENT_PAYMENT_OFFSET_WARRANT_HOLD_POST,
   META_CRUX_AI_GOOGLE_TPU_LEASE_POST,
+  WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST,
   AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_POST,
   WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_POST,
   WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_POST,
@@ -119,6 +121,8 @@ import {
 
 /** Article body only (no chrome). Shared by the blog page and agent markdown export. */
 export function BlogPostBody({ slug }: { slug: string }) {
+  if (slug === WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST.slug)
+    return <WhoCanInvestInYourCompanyIfVentureFundsWontPostContent />;
   if (
     slug ===
     AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_POST.slug
