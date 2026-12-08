@@ -1225,6 +1225,7 @@ const AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_H2_TEXTS = [
   "What did Amazon and Blackstone agree to?",
   "How does the joint venture work, step by step?",
   "What is a sale leaseback, and why do companies do it?",
+  "Why would Amazon sell its own data centers?",
   "Who owns what, and who pays for what?",
   "What are the risks and open questions?",
   "How is this different from Meta's Hyperion deal?",
@@ -5052,7 +5053,7 @@ export const AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_FAQ: Faq
     {
       question: "Who is buying the Amazon data centers?",
       answer:
-        "BXDC, short for Blackstone Digital Infrastructure Trust, through two subsidiaries. It agreed to buy 75.1 percent of two joint ventures. They will own two Amazon data center campuses. It is the trust's first investment.",
+        "BXDC, short for Blackstone Digital Infrastructure Trust, through two subsidiaries. It agreed to buy 75.1 percent of two joint ventures that will own two Amazon data center campuses. It is the trust's first investment.",
     },
     {
       question: "How much is the Amazon and Blackstone deal worth?",
@@ -5067,7 +5068,7 @@ export const AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_FAQ: Faq
     {
       question: "Does Amazon still use the data centers?",
       answer:
-        "Under the deal, yes. Amazon will lease all of the campuses back. The weighted average first lease term is 12 years. It is 32 years if every extension is used. Amazon also keeps 24.9 percent.",
+        "Under the deal, yes. Amazon will lease all of the campuses back. The weighted average first lease term will be 12 years, or 32 years if every extension is used. Amazon would also keep 24.9 percent.",
     },
     {
       question: "What is a powered shell?",
@@ -5080,9 +5081,14 @@ export const AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_FAQ: Faq
         "As of the filings dated November 16, 2026, the deal had not closed. On December 7, 2026, we found no closing announcement. Check the later filings.",
     },
     {
+      question: "Why is Amazon doing this deal?",
+      answer:
+        "The filings we read give no clear reason. We think recycling capital into new builds is the likelier reason. Cash is part of the picture, since Amazon's own free cash flow measure was an outflow of $42.4 billion over the 12 months ended September 30, 2026, but $5.0 billion is about 6.6 percent of its $75.9 billion of cash capital expenditures in the third quarter alone.",
+    },
+    {
       question: "Is the deal off Amazon's balance sheet?",
       answer:
-        "The filings we read do not say, and we do not know. A balance sheet lists what a firm owns and owes. They do not say how Amazon or the trust will account for the joint ventures or the loans.",
+        "The filings we read do not say how Amazon or the trust will account for the joint ventures or the loans, so we do not know. A balance sheet lists what a firm owns and owes.",
     },
   ];
 

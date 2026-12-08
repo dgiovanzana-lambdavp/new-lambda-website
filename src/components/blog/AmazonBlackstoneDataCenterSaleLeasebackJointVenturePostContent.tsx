@@ -32,11 +32,11 @@ export default function AmazonBlackstoneDataCenterSaleLeasebackJointVenturePostC
         <strong>Bottom line for founders</strong>
       </p>
       <p>
-        Amazon agreed to sell 75.1 percent of two data center campuses. The buyer
-        is a trust managed by an affiliate of Blackstone. Amazon will rent all of
-        them back. It keeps the rest and keeps using the buildings. The deal is
-        worth $5.0 billion. As of the filings dated November 16, 2026, the deal had
-        not closed.
+        Amazon agreed to sell 75.1 percent of two data center campuses to a trust
+        managed by an affiliate of Blackstone. Amazon will rent the buildings back
+        and keep using them, and it will keep the other 24.9 percent. The deal is
+        worth $5.0 billion. As of the filings dated November 16, 2026, it had not
+        closed.
       </p>
       <p>
         <em>By Domenic Giovanzana, Founder and General Partner</em>
@@ -47,63 +47,50 @@ export default function AmazonBlackstoneDataCenterSaleLeasebackJointVenturePostC
         </p>
         <ul>
           <li>
-            Two joint ventures will own two Amazon campuses. They hold 13 newly
-            built data centers.
+            Two joint ventures would own two Amazon campuses with 13 newly built
+            data centers.
           </li>
           <li>
-            If the deal closes, the buyer gets 75.1 percent. Amazon keeps 24.9
-            percent and leases back all of it.
-          </li>
-          <li>
-            The buyer plans to pay with $1.9 billion of cash and about $2.5 billion
+            The trust plans to pay with $1.9 billion of cash and about $2.5 billion
             of new mortgage loans.
           </li>
           <li>
-            If the deal closes, the buyer owns the land and the powered shell.
-            Amazon runs what is inside.
+            The trust would own the land and the powered shell. Amazon would run what
+            is inside.
           </li>
           <li>
-            The deal is not final until it closes. The buyer lists its own risks.
+            The filings we read give no clear reason for the deal. We think recycling
+            capital is the likelier reason, though cash is part of the picture.
+          </li>
+          <li>
+            The deal is not final until it closes, and the trust lists its own risks.
           </li>
         </ul>
       </blockquote>
-      <p>
-        <em>
-          This post is general education, not financial, legal, or tax advice.
-        </em>
-      </p>
       <h2 id={H["What did Amazon and Blackstone agree to?"]}>
         What did Amazon and Blackstone agree to?
       </h2>
       <p>
-        On November 11, 2026, two Amazon affiliates signed a deal. In this post,
-        Amazon means those affiliates. The other side was two subsidiaries of
-        Blackstone Digital Infrastructure Trust, or BXDC. The trust agreed to buy
-        75.1 percent of two joint ventures. They will own two Amazon data center
-        campuses. Amazon keeps 24.9 percent.
+        It starts with a trust that has money to put to work and a cloud giant with
+        newly built data centers. On November 11, 2026, two Amazon affiliates signed
+        a deal with two subsidiaries of Blackstone Digital Infrastructure Trust, or
+        BXDC. We just call them Amazon from here on. The trust will buy 75.1 percent
+        of two joint ventures that will own two Amazon data center campuses. Amazon
+        will keep 24.9 percent.
       </p>
       <p>
-        A joint venture is a business owned together by two or more owners for one
-        project. BXDC is a recently listed trust. It says it plans to own data
-        centers rented to big cloud firms. This is its first investment.
-      </p>
-      <p>
-        The trust filed a{" "}
+        BXDC is a recently listed trust that says it plans to own data centers rented
+        to big cloud companies, and this is its first investment. It laid out the deal
+        in a{" "}
         <ExtLink href="https://www.sec.gov/Archives/edgar/data/2100161/000119312526461954/d115778d8k.htm">
           Form 8K
         </ExtLink>{" "}
-        on November 16, 2026. That is a report a listed firm files to share major
-        news.
+        on November 16, 2026.
       </p>
       <p>
-        The deal covers 13 newly built data centers. One campus has nine buildings
-        in northern Indiana. The other has four buildings in Mississippi. Together
-        they have 647 megawatts of power capacity. A megawatt measures electric
-        power. More megawatts means a bigger data center.
-      </p>
-      <p>
-        AWS is Amazon Web Services, Amazon&apos;s cloud arm. The trust&apos;s press
-        release says this about the joint ventures:
+        The campuses hold 13 newly built data centers, nine buildings in northern
+        Indiana and four in Mississippi, with 647 megawatts of power capacity between
+        them. The trust&apos;s press release says what it is getting:
       </p>
       <p>
         <em>
@@ -113,57 +100,40 @@ export default function AmazonBlackstoneDataCenterSaleLeasebackJointVenturePostC
         (company press release).
       </p>
       <p>
-        A powered shell is the building and its power hookup. It has no computers,
-        racks, or cooling equipment inside. So the trust is buying the buildings,
-        not the computers inside them.
+        So the joint ventures would own the buildings and their power hookups, not
+        the computers, racks, or cooling equipment that fill them. The press release
+        rounds the stakes to 75 and 25 percent, and we use the Form 8K&apos;s 75.1
+        and 24.9.
       </p>
       <p>
-        The press release rounds the stakes to 75 and 25 percent. The Form 8K says
-        75.1 and 24.9. We use the Form 8K numbers.
-      </p>
-      <p>
-        The press release says the trust expects to close in the fourth quarter of
-        2026. As of the filings dated November 16, 2026, it had not closed. On
-        December 7, 2026, we found no closing news in its SEC filings or on its
-        investor site. Check the later filings.
+        The trust expects to close in the fourth quarter of 2026. As of the filings
+        dated November 16, 2026, it had not. On December 7, 2026, we found no
+        closing news in its SEC filings or on its investor site, so check the later
+        filings.
       </p>
       <h2 id={H["How does the joint venture work, step by step?"]}>
         How does the joint venture work, step by step?
       </h2>
       <p>
-        If the deal closes, Amazon puts the sites into two new joint ventures. The
-        trust adds cash. New mortgage loans are added. Amazon gets a cash payment
-        and keeps 24.9 percent.
+        At closing, Amazon puts the two campuses into two new joint ventures, the
+        trust pays in cash, and the ventures borrow about $2.5 billion more. Amazon
+        gets a cash payment out of that money and keeps 24.9 percent.
       </p>
-      <p>Here are the steps the Form 8K expects at closing:</p>
-      <ol>
-        <li>Amazon puts the two sites into two new joint ventures.</li>
-        <li>
-          The trust puts in $1.9 billion of cash it raised in its stock offering.
-        </li>
-        <li>
-          The joint ventures&apos; subsidiaries take about $2.5 billion of new
-          loans. They are nonrecourse mortgage loans secured by the sites.
-        </li>
-        <li>
-          Amazon gets a cash payment. The trust&apos;s cash and the loan money fund
-          it.
-        </li>
-        <li>
-          Amazon keeps 24.9 percent, which the filing values at $0.6 billion.
-        </li>
-        <li>Amazon leases all of it back.</li>
-      </ol>
+      <p>The Form 8K expects these steps at closing.</p>
       <p>
-        A mortgage loan is a loan backed by a building. A nonrecourse loan is tied
-        to that property. The parties providing it can look to the property. They
-        generally cannot look to the borrower&apos;s other assets.
+        Amazon contributes the two sites to the new joint ventures. The trust puts
+        in $1.9 billion of cash it raised in its stock offering. Subsidiaries of the
+        joint ventures take on about $2.5 billion of new mortgage loans secured by
+        the sites. The loans are nonrecourse, so the parties providing them can look
+        to the property and generally not to the borrower&apos;s other assets. The
+        trust&apos;s cash and the loan money then fund Amazon&apos;s cash payment.
+        Amazon keeps its 24.9 percent, which the filing values at $0.6 billion, and
+        leases everything back.
       </p>
-      <TableWrap caption="Where the $5.0 billion comes from (our picture, from the filing)">
+      <p>Side by side, the pieces add up to the price tag:</p>
+      <TableWrap caption="Table 1: Where the $5.0 billion comes from">
         <table>
-          <caption>
-            Where the $5.0 billion comes from (our picture, from the filing)
-          </caption>
+          <caption>Table 1: Where the $5.0 billion comes from</caption>
           <thead>
             <tr>
               <th>Piece</th>
@@ -176,45 +146,40 @@ export default function AmazonBlackstoneDataCenterSaleLeasebackJointVenturePostC
               <td data-label="Piece">Buyer&apos;s cash</td>
               <td data-label="Amount">$1.9 billion</td>
               <td data-label="What it is">
-                Cash from the trust&apos;s stock offering (SEC filing)
+                Cash from the trust&apos;s stock offering
               </td>
             </tr>
             <tr>
-              <td data-label="Piece">Amazon&apos;s stake kept</td>
+              <td data-label="Piece">Amazon&apos;s stake</td>
               <td data-label="Amount">$0.6 billion</td>
               <td data-label="What it is">
-                The 24.9 percent Amazon keeps (SEC filing)
+                The 24.9 percent Amazon would keep
               </td>
             </tr>
             <tr>
               <td data-label="Piece">New mortgage loans</td>
               <td data-label="Amount">About $2.5 billion</td>
               <td data-label="What it is">
-                Nonrecourse loans secured by the sites (SEC filing)
+                Nonrecourse loans secured by the sites
               </td>
             </tr>
             <tr>
               <td data-label="Piece">Total</td>
               <td data-label="Amount">About $5.0 billion</td>
-              <td data-label="What it is">
-                Matches the $5.0 billion gross value
-              </td>
+              <td data-label="What it is">Matches the $5.0 billion gross value</td>
             </tr>
           </tbody>
         </table>
       </TableWrap>
       <p>
-        The adding up is ours. The filing has no such table. In our picture, 1.9
-        plus 0.6 plus 2.5 is 5.0, in billions. The filing says the loans fund the
-        rest, costs included. It does not say how much cash Amazon gets.
+        The adding up is ours, since the filing has no such table. 1.9 plus 0.6 plus
+        2.5 is 5.0, in billions. The filing says the loans fund the rest, costs
+        included, and it does not say how much cash Amazon receives.
       </p>
       <p>
-        Our reading: each joint venture is a project firm. A firm made for one
-        project is often called an SPV.
-      </p>
-      <p>
-        The filing also cites an initial cap rate of 7.0 percent. A cap rate is
-        the first year of rent compared with the price, shown as a percent.
+        Each joint venture will be an SPV that owns one campus. The filing also cites
+        an initial cap rate of 7.0 percent, the first year of rent as a share of the
+        price.
       </p>
       <h2
         id={H["What is a sale leaseback, and why do companies do it?"]}
@@ -222,13 +187,14 @@ export default function AmazonBlackstoneDataCenterSaleLeasebackJointVenturePostC
         What is a sale leaseback, and why do companies do it?
       </h2>
       <p>
-        A sale leaseback is when a company sells a building and rents it back. The
-        company gets cash and keeps using the building. The filings we read do not
-        say why Amazon chose this deal.
+        Behind those mechanics is a simple trade. A company sells a building it owns
+        and rents it right back, so it gets cash and keeps using the building under
+        the lease.
       </p>
       <p>
-        BXDC&apos;s CEO called this deal a sale leaseback. He spoke about the market
-        on the company&apos;s November 16 call:
+        BXDC&apos;s CEO described what he sees in the market on the company&apos;s
+        November 16 call. He was talking about the big cloud companies that own data
+        centers, and he compared them with developers:
       </p>
       <p>
         <em>
@@ -238,26 +204,54 @@ export default function AmazonBlackstoneDataCenterSaleLeasebackJointVenturePostC
         </em>{" "}
         (company call).
       </p>
+      <h2 id={H["Why would Amazon sell its own data centers?"]}>
+        Why would Amazon sell its own data centers?
+      </h2>
       <p>
-        Here, counterparties are big cloud firms. Developers are builders. In plain
-        words: big cloud firms are willing to sell buildings and reuse the money, as
-        builders do. Those are the buyer&apos;s views, not Amazon&apos;s.
+        The filings we read give no clear reason for the deal beyond an AWS executive
+        saying the partnership lets Amazon continue expanding responsibly, so the rest
+        of this section is our read. Start with the cash numbers. Over the 12 months
+        ended September 30, 2026, Amazon&apos;s operating cash flow was $168.3
+        billion, and its net purchases of property and equipment were $210.7 billion.
+        Its own free cash flow measure, which is the first number less the second,
+        was an outflow of $42.4 billion, against an inflow of $14.8 billion a year
+        earlier. Amazon expects about $220 billion of cash capital expenditures in
+        2026 and meaningfully more in 2027.
       </p>
       <p>
-        Our reading: a company that sells a finished building may free up money for
-        its next project. It still uses the building through the lease.
+        Set against that, the full $5.0 billion is about 6.6 percent of the $75.9
+        billion of cash capital expenditures Amazon reported for the third quarter
+        alone, or roughly six days of that spending. Amazon would receive less than
+        $5.0 billion, because it keeps a 24.9 percent stake. Amazon also raised
+        $115.1 billion of long term debt in the first nine months of 2026 and held
+        $114.2 billion of cash and marketable securities on September 30. Asked on
+        its October 29 call about the capital spending behind its growth plans,
+        Amazon&apos;s CEO said:
+      </p>
+      <p>
+        <em>&quot;We can fund this plan.&quot;</em> (Amazon earnings call).
+      </p>
+      <p>
+        That call came before the deal was signed on November 11, 2026, and his answer
+        was about Amazon&apos;s spending plan. We think recycling is the likelier
+        explanation, because the deal is small next to Amazon&apos;s spending, though
+        cash is part of the picture. A sale leaseback turns finished buildings Amazon
+        built itself into money for the next ones, while it keeps using them.
+        BXDC&apos;s CEO, whose trust is the buyer, called sale leasebacks another
+        important source of capital for hyperscalers. If Amazon repeats the deal at a
+        much larger scale, we would put more weight on the cash motive.
       </p>
       <h2 id={H["Who owns what, and who pays for what?"]}>
         Who owns what, and who pays for what?
       </h2>
       <p>
-        If the deal closes, the joint ventures own the land and the powered shell.
-        Amazon runs what is inside and pays the running costs. The trust controls the
-        joint ventures. Amazon must approve some big decisions.
+        If the deal closes, the joint ventures will own the land and the powered
+        shell. Amazon will run what is inside and pay the running costs. The trust
+        controls the joint ventures, and Amazon must approve some big decisions.
       </p>
       <p>
-        On the same call, BXDC&apos;s CEO described who owns what. Data halls are the
-        rooms where the computers sit.
+        On BXDC&apos;s November 16 call, its CEO drew the line between the building
+        and the data halls, the rooms where the computers sit:
       </p>
       <p>
         <em>
@@ -268,13 +262,9 @@ export default function AmazonBlackstoneDataCenterSaleLeasebackJointVenturePostC
         (company call).
       </p>
       <p>
-        In plain words, the trust owns the building. Amazon decides how the rooms
-        inside are set up.
-      </p>
-      <p>
-        The leases will be triple net leases. The tenant pays the running costs of
-        the building, such as upkeep, taxes, and insurance. The CEO described the
-        lease this way:
+        The leases will be triple net, so the tenant pays the building&apos;s running
+        costs, such as upkeep, taxes, and insurance. The CEO described the setup this
+        way:
       </p>
       <p>
         <em>
@@ -284,33 +274,18 @@ export default function AmazonBlackstoneDataCenterSaleLeasebackJointVenturePostC
         (company call).
       </p>
       <p>
-        So Amazon keeps the job of running and fixing the buildings.
-      </p>
-      <p>Here are the lease facts the Form 8K expects at closing:</p>
-      <ul>
-        <li>All of the sites are leased to Amazon.</li>
-        <li>
-          The weighted average first lease term is 12 years. It is 32 years if every
-          extension is used.
-        </li>
-        <li>Rent goes up 2.75 percent a year.</li>
-        <li>Amazon&apos;s parent guarantees its subsidiary&apos;s payments.</li>
-        <li>The trust&apos;s subsidiary manages each joint venture.</li>
-        <li>Amazon must approve some major decisions.</li>
-      </ul>
-      <p>
-        A guarantee is a promise by a parent to pay if its subsidiary does not.
+        The Form 8K fills in the rest of the lease. Amazon will lease all of the
+        sites, with a weighted average first term of 12 years, or 32 years if every
+        extension is used, and annual rent increases of 2.75 percent. Amazon&apos;s
+        parent will guarantee its subsidiary&apos;s payments, and the trust&apos;s
+        subsidiary will manage each joint venture.
       </p>
       <h2 id={H["What are the risks and open questions?"]}>
         What are the risks and open questions?
       </h2>
       <p>
-        The deal is signed but not final. The buyer lists its own risks. Some
-        questions stay open.
-      </p>
-      <p>
-        Here, Transactions means the whole deal. Loans means the new mortgage loans.
-        The Form 8K says:
+        The deal is signed but not final, and the trust says so itself. The Form 8K
+        warns:
       </p>
       <p>
         <em>
@@ -320,32 +295,22 @@ export default function AmazonBlackstoneDataCenterSaleLeasebackJointVenturePostC
         </em>{" "}
         (SEC filing).
       </p>
-      <p>
-        In plain words, the deal may not close as written. It may not close at all.
-      </p>
-      <p>
-        The filing also sets an end date. There, the Company Parties are the
-        trust&apos;s subsidiaries. The Tenant Parties are the Amazon affiliates.
-      </p>
+      <p>Either side can also walk away if the closing slips past a set date:</p>
       <p>
         <em>
           &quot;The Contribution Agreement may be terminated by either the Company
-          Parties or the Tenant Parties if the Closing does not occur by December
-          31, 2026&quot;
+          Parties or the Tenant Parties if the Closing does not occur by December 31,
+          2026&quot;
         </em>{" "}
         (SEC filing), or a later date they agree to.
       </p>
       <p>
-        So after December 31, 2026, either side may end the deal, unless they agree
-        to a later date. A $150.0 million termination fee is the only remedy. It
-        applies to a side that fails to close when required. The trust&apos;s
-        quarterly report adds one case. If the trust cannot get the loans, Amazon
-        may end the deal. The trust may then owe that fee.
+        A $150.0 million termination fee is the only remedy for a side that fails to
+        close when required. The trust&apos;s quarterly report adds one case: if the
+        trust cannot get the loans, Amazon may end the deal and the trust may owe that
+        fee.
       </p>
-      <p>
-        The report also looks past closing. It says this about life after the deal
-        closes:
-      </p>
+      <p>The quarterly report also looks past closing:</p>
       <p>
         <em>
           &quot;we will depend on one tenant with two leased properties for
@@ -354,72 +319,57 @@ export default function AmazonBlackstoneDataCenterSaleLeasebackJointVenturePostC
         (company quarterly report).
       </p>
       <p>
-        In plain words, if the deal closes, nearly all of the trust&apos;s revenue
-        would come from Amazon. If Amazon stopped paying rent, the trust would feel
-        it. The report also names local rules, zoning, and community pushback as
-        risks.
+        If the deal closes, nearly all of the trust&apos;s revenue would come from
+        Amazon, and if Amazon stopped paying rent the trust would feel it. The report
+        also names local rules, zoning, and community pushback as risks.
       </p>
-      <p>The filings we read do not answer some questions:</p>
-      <ul>
-        <li>Why Amazon chose this deal.</li>
-        <li>
-          How either company will account for the joint ventures or the loans.
-        </li>
-        <li>How much cash Amazon will receive.</li>
-      </ul>
+      <p>Some things we cannot tell you.</p>
       <p>
-        The Form 8K does not give the loan terms or name the parties providing the
-        loans. We do not guess.
+        The filings we read do not say how either company will account for the joint
+        ventures or the loans. The Form 8K gives no loan terms and does not name the
+        parties providing them.
       </p>
       <h2 id={H["How is this different from Meta's Hyperion deal?"]}>
         How is this different from Meta&apos;s Hyperion deal?
       </h2>
       <p>
-        Both deals use a joint venture and a lease back. Hyperion was a build paid
-        for with bonds. This deal is a sale of newly built sites, with mortgage
-        loans.
+        Both deals pair a joint venture with a lease back. Hyperion was a build paid
+        for with bonds, while this deal would be a sale of newly built sites paid for
+        with cash and mortgage loans.
       </p>
       <p>
         We covered Hyperion in{" "}
         <Link href={`/blog/${META_HYPERION_POST.slug}`}>
           our Meta Hyperion data center financing post
         </Link>
-        . A bond is an IOU sold to investors. Here are the facts:
+        . The ownership differs. Funds managed by Blue Owl Capital own 80 percent of
+        that venture and Meta owns 20 percent. Here the trust&apos;s subsidiaries
+        will own 75.1 percent and Amazon will keep 24.9 percent.
       </p>
-      <ul>
-        <li>
-          <strong>Ownership.</strong> At Hyperion, funds managed by Blue Owl Capital
-          own 80 percent of the venture. Meta owns 20 percent. Here, the
-          trust&apos;s subsidiaries will own 75.1 percent. Amazon will keep 24.9
-          percent.
-        </li>
-        <li>
-          <strong>Money.</strong> In that deal, Beignet Investor sold $27.3 billion
-          of bonds due May 2049. Here, the plan is $1.9 billion of cash and about
-          $2.5 billion of mortgage loans.
-        </li>
-        <li>
-          <strong>The lease.</strong> In that deal, Meta will lease the campus
-          starting in 2029. It guarantees part of its value. Here, Amazon will lease
-          all of it back. Amazon&apos;s parent will guarantee the payments.
-        </li>
-      </ul>
+      <p>
+        The money differs too. Beignet Investor sold $27.3 billion of bonds due May
+        2049 for Hyperion. Here the plan is $1.9 billion of cash and about $2.5
+        billion of mortgage loans.
+      </p>
+      <p>
+        So does the lease. Meta will lease the Hyperion campus starting in 2029 and
+        guarantees part of its value. Amazon will lease all of its sites back, and its
+        parent will guarantee the payments.
+      </p>
       <h2 id={H["What can a software CEO take from this?"]}>
         What can a software CEO take from this?
       </h2>
       <p>
-        You will not sell a data center campus. But the questions in this deal work
-        at any size. Who signs the lease? Who stands behind it? What could stop the
-        deal?
+        You will not sell a data center campus. The questions in this deal still work
+        at any size: who signs the lease, who stands behind it, and what could stop
+        the deal. Here Amazon would sign the leases and its parent would stand behind
+        them, and the trust&apos;s own risk list shows what the other side worries
+        about.
       </p>
       <p>
-        Here, Amazon would sign the leases. Amazon&apos;s parent would stand behind
-        them. A risk list from the other side shows what that side worries about.
-      </p>
-      <p>
-        Our view: In a deal this big, the key question is who signs the lease and
-        who stands behind it. The same question is worth asking about your own
-        biggest customer.
+        Our view: In a deal this big, the key question is who signs the lease and who
+        stands behind it. The same question is worth asking about your own biggest
+        customer.
       </p>
       <p>
         If you want to talk through the capital you need to grow,{" "}
@@ -450,8 +400,8 @@ export default function AmazonBlackstoneDataCenterSaleLeasebackJointVenturePostC
       <h2 id={H["About Lambda Capital"]}>About Lambda Capital</h2>
       <p>
         Lambda Capital provides growth capital to profitable software companies in
-        GovTech and other vertical markets. We take a patient approach and invest
-        for the long term.
+        GovTech and other vertical markets. We take a patient approach and invest for
+        the long term.
       </p>
       <p>
         <Link href="/contact">Contact Lambda Capital</Link>
