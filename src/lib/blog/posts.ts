@@ -1292,7 +1292,7 @@ export const COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_POST: BlogPostMeta = {
   metaTitle: "CoreWeave's New GPU Loan and Its Ratings, Explained",
   h1: "Why Does CoreWeave's New GPU Loan Carry a Lower Rate Than Its Bonds?",
   description:
-    "CoreWeave plans a GPU loan of about $4.3 billion. Fitch expects to rate it well above CoreWeave itself. Here is what backs it, in plain words.",
+    "CoreWeave plans a GPU loan of about $4.3 billion. Fitch expects to rate it well above CoreWeave itself. Here is what backs it.",
   category: "Growth capital",
   date: COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_DATE,
   updated: COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_DATE,
@@ -5181,7 +5181,7 @@ export const COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_FAQ: FaqItem[] = [
   {
     question: "What is DDTL 4.5?",
     answer:
-      "It is a new delayed draw loan CoreWeave is in the process of entering into. Its December 7 filing says up to about $4.3 billion. Fitch lists about $4.33 billion on its entity page. Bloomberg says $4.4 billion.",
+      "It is the name CoreWeave's December 7 filing gives a new loan it is in the process of entering into. The filing says up to about $4.3 billion. Fitch lists about $4.33 billion on its entity page. Bloomberg says $4.4 billion.",
   },
   {
     question: "Who is the customer?",
@@ -5196,12 +5196,12 @@ export const COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_FAQ: FaqItem[] = [
   {
     question: "What ratings did it get?",
     answer:
-      "Fitch gives it an expected rating of A minus. Bloomberg, citing a Moody's report, said it got Baa1. Fitch's rating is expected, not final. Bloomberg did not say if Baa1 is final.",
+      "Fitch gives it an expected rating of A minus, which is not final. Bloomberg, citing a Moody's report, said it got Baa1 and did not say if that is final.",
   },
   {
     question: "Why is the rate lower than CoreWeave's bond yield?",
     answer:
-      "CoreWeave's filing does not say why investors set that price. Fitch cites the customer contract, the fixed paydown, and the separate company. Bloomberg reported, citing people familiar with the deal, a yield near 7.4 percent. Bloomberg put the yield on CoreWeave's unsecured bonds near 15 percent.",
+      "CoreWeave's filing does not say why investors set that price. Fitch cites the customer contract, the fixed paydown, the escrow, and the separate SPV. Bloomberg reported, citing people familiar with the deal, a yield near 7.4 percent, and put the yield on CoreWeave's unsecured bonds near 15 percent.",
   },
   {
     question: "What period does this post cover?",
@@ -5216,7 +5216,7 @@ export const COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_JSON_LD = {
       "@type": "Article",
       headline: "CoreWeave's New GPU Loan and Its Ratings, Explained",
       description:
-        "CoreWeave plans a GPU loan of about $4.3 billion. Fitch expects to rate it well above CoreWeave itself. Here is what backs it, in plain words.",
+        "CoreWeave plans a GPU loan of about $4.3 billion. Fitch expects to rate it well above CoreWeave itself. Here is what backs it.",
       author: {
         "@type": "Person",
         name: "Domenic Giovanzana",
