@@ -1171,6 +1171,53 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_POST: BlogPostMeta = {
   breadcrumbsTitle: "Meta Crux AI Google TPU Lease",
 };
 
+const WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_SLUG =
+  "who-owns-abilene-ai-data-center-crusoe-blue-owl-joint-venture";
+
+const WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_DATE =
+  "2026-12-09";
+
+const WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_H2_TEXTS = [
+  "Who owns the Abilene data center?",
+  "Who is who in the Abilene deal?",
+  "Why are the buildings held in separate companies?",
+  "How were the first two buildings paid for?",
+  "What does the lease say?",
+  "How is this different from Meta's Hyperion deal?",
+  "What do the public filings not tell us?",
+  "What can a software CEO take from this?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_HEADINGS: BlogHeading[] =
+  WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_H2_TEXTS.map(
+    (text) => ({
+      id: slugifyHeading(text),
+      text,
+    }),
+  );
+
+export const WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_POST: BlogPostMeta =
+  {
+    slug: WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_SLUG,
+    metaTitle:
+      "Who Owns the Abilene AI Data Center? The Joint Venture, Explained",
+    h1: "Who Owns the Abilene AI Data Center? How the Crusoe and Blue Owl Joint Venture Works",
+    description:
+      "Crusoe, Blue Owl and Primary Digital announced a $15 billion joint venture for Abilene, with Oracle as tenant. See who owns what and how it was paid for.",
+    category: "Growth capital",
+    date: WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_DATE,
+    updated: WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage:
+      "/blog/featured-who-owns-abilene-ai-data-center-crusoe-blue-owl-joint-venture-hero.jpg",
+    ogImage: `/og/blog-${WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_SLUG}.jpg`,
+    breadcrumbsTitle: "Abilene AI Data Center Joint Venture",
+  };
+
 const WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_SLUG =
   "who-can-invest-in-your-company-if-venture-funds-wont";
 
@@ -2464,6 +2511,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_POST,
   WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST,
   AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_POST,
   COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_POST,
@@ -2606,6 +2654,10 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (
+    slug === WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_SLUG
+  )
+    return WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_HEADINGS;
   if (slug === WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_SLUG)
     return WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_HEADINGS;
   if (slug === AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_SLUG)
@@ -2722,6 +2774,10 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (
+    slug === WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_SLUG
+  )
+    return WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_JSON_LD;
   if (slug === WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_SLUG)
     return WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_JSON_LD;
   if (slug === AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_SLUG)
@@ -5095,6 +5151,84 @@ export const WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_JSON_LD = {
     },
   ],
 } as const;
+
+export const WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_FAQ: FaqItem[] =
+  [
+    {
+      question: "Who owns the Abilene data center?",
+      answer:
+        "Funds managed by Blue Owl own most of each group of buildings. The filings we read do not show Oracle or OpenAI owning part of these ventures.",
+    },
+    {
+      question: "How much is the Abilene joint venture worth?",
+      answer:
+        "The sponsors announced a $15 billion joint venture for eight buildings. The filings we read do not show how it splits between loan money and owner money.",
+    },
+    {
+      question: "Who is the tenant at Abilene?",
+      answer:
+        "A Blue Owl trust's filing names Oracle America, Inc. as the tenant. The audited statements for buildings 1 and 2 call it a hyperscale tenant.",
+    },
+    {
+      question: "What is a single project company?",
+      answer:
+        "It is a company set up to own one project and carry its own debts. The filing for buildings 1 and 2 reads that way. We do not apply it to every company in the deal.",
+    },
+    {
+      question: "How were the first two buildings paid for?",
+      answer:
+        "With owner money and a construction loan, per the audited statements for buildings 1 and 2. The filings we read do not show the same for the other six.",
+    },
+    {
+      question: "Is Abilene the Stargate data center?",
+      answer:
+        "OpenAI calls the Abilene campus the flagship Stargate campus. The sponsors' press release does not use that name.",
+    },
+    {
+      question: "Does the post show how Oracle accounts for the lease?",
+      answer:
+        "No. The filings we read do not say how Oracle accounts for the leases.",
+    },
+  ];
+
+export const WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_JSON_LD =
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline:
+          "Who Owns the Abilene AI Data Center? The Joint Venture, Explained",
+        description:
+          "Crusoe, Blue Owl and Primary Digital announced a $15 billion joint venture for Abilene, with Oracle as tenant. See who owns what and how it was paid for.",
+        author: {
+          "@type": "Person",
+          name: "Domenic Giovanzana",
+          jobTitle: "Founder and General Partner",
+        },
+        datePublished: "2026-12-09",
+        publisher: {
+          "@type": "Organization",
+          name: "Lambda Capital",
+          url: "https://www.lambdavp.com",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity:
+          WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_FAQ.map(
+            (item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: item.answer,
+              },
+            }),
+          ),
+      },
+    ],
+  } as const;
 
 export const AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_FAQ: FaqItem[] =
   [

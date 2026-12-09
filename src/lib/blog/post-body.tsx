@@ -38,6 +38,7 @@ import MetaCruxAiGoogleTpuLeasePostContent from "@/components/blog/MetaCruxAiGoo
 import WhoCanInvestInYourCompanyIfVentureFundsWontPostContent from "@/components/blog/WhoCanInvestInYourCompanyIfVentureFundsWontPostContent";
 import AmazonBlackstoneDataCenterSaleLeasebackJointVenturePostContent from "@/components/blog/AmazonBlackstoneDataCenterSaleLeasebackJointVenturePostContent";
 import CoreWeaveGpuLoanSpvLowerRateThanBondsPostContent from "@/components/blog/CoreWeaveGpuLoanSpvLowerRateThanBondsPostContent";
+import WhoOwnsAbileneAiDataCenterCrusoeBlueOwlJointVenturePostContent from "@/components/blog/WhoOwnsAbileneAiDataCenterCrusoeBlueOwlJointVenturePostContent";
 import WhatDoesADownRoundDoToYourOwnershipPostContent from "@/components/blog/WhatDoesADownRoundDoToYourOwnershipPostContent";
 import WhatHappensToASafeIfYouNeverRaiseAnotherRoundPostContent from "@/components/blog/WhatHappensToASafeIfYouNeverRaiseAnotherRoundPostContent";
 import WhatHappensToPreferredStockIfYouStopRaisingPostContent from "@/components/blog/WhatHappensToPreferredStockIfYouStopRaisingPostContent";
@@ -68,6 +69,7 @@ import {
   WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST,
   AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_POST,
   COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_POST,
+  WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_POST,
   WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_POST,
   WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_POST,
   WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST,
@@ -123,6 +125,11 @@ import {
 
 /** Article body only (no chrome). Shared by the blog page and agent markdown export. */
 export function BlogPostBody({ slug }: { slug: string }) {
+  if (
+    slug ===
+    WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_POST.slug
+  )
+    return <WhoOwnsAbileneAiDataCenterCrusoeBlueOwlJointVenturePostContent />;
   if (slug === WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST.slug)
     return <WhoCanInvestInYourCompanyIfVentureFundsWontPostContent />;
   if (
