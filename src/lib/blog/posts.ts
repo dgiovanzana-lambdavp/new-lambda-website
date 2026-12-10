@@ -1171,6 +1171,50 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_POST: BlogPostMeta = {
   breadcrumbsTitle: "Meta Crux AI Google TPU Lease",
 };
 
+const CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_SLUG =
+  "can-a-venture-backed-software-company-get-sbir-funding";
+
+const CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_DATE =
+  "2026-12-10";
+
+const CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_H2_TEXTS = [
+  "The direct answer",
+  "Can a venture backed software company get SBIR funding?",
+  "What is SBIR, and who pays for it?",
+  "Can a venture fund own part of a company that gets SBIR funding?",
+  "What if venture funds own most of your company?",
+  "What does SBIR pay for, and what changed in 2026?",
+  "What should you work out first before you look at SBIR?",
+  "What is the next step if you want capital to keep growing?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_HEADINGS: BlogHeading[] =
+  CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_POST: BlogPostMeta =
+  {
+    slug: CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_SLUG,
+    metaTitle:
+      "Can a Venture Backed Software Company Get SBIR Funding?",
+    h1: "Can a Venture Backed Software Company Get SBIR Funding?",
+    description:
+      "Maybe. SBIR funds research at small businesses, and ownership, size, and agency all matter. See what the federal rules say, in plain words.",
+    category: "Growth capital",
+    date: CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_DATE,
+    updated: CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage:
+      "/blog/featured-can-a-venture-backed-software-company-get-sbir-funding-hero.jpg",
+    ogImage: `/og/blog-${CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_SLUG}.jpg`,
+    breadcrumbsTitle: "SBIR Funding for Venture Backed Companies",
+  };
+
 const WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_SLUG =
   "who-owns-abilene-ai-data-center-crusoe-blue-owl-joint-venture";
 
@@ -2511,6 +2555,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_POST,
   WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_POST,
   WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST,
   AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_POST,
@@ -2654,6 +2699,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (slug === CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_SLUG)
+    return CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_HEADINGS;
   if (
     slug === WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_SLUG
   )
@@ -2774,6 +2821,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (slug === CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_SLUG)
+    return CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_JSON_LD;
   if (
     slug === WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_SLUG
   )
@@ -5077,6 +5126,79 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
           text: item.answer,
         },
       })),
+    },
+  ],
+} as const;
+
+export const CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_FAQ: FaqItem[] =
+  [
+    {
+      question: "Can a venture backed company get SBIR funding?",
+      answer:
+        "Maybe. It depends on who owns how much of the company, company size, and the agency. Read the rule and a current solicitation with your lawyer.",
+    },
+    {
+      question: "What is SBIR?",
+      answer:
+        "SBIR is the Small Business Innovation Research program. In it, federal agencies fund research and development at small businesses (CRS Insight and SBIR.gov, in our plain words).",
+    },
+    {
+      question:
+        "Can venture funds own part of a company that gets SBIR funding?",
+      answer:
+        "SBIR.gov says venture capital operating companies, hedge funds, and private equity firms can hold minority shares so long as they do not control the company. Size limits also apply.",
+    },
+    {
+      question: "Does SBIR funding take shares in your company?",
+      answer:
+        "SBIR.gov calls it equity free funding, which means it does not take shares in your company.",
+    },
+    {
+      question: "Is SBIR still running?",
+      answer:
+        "Congress reauthorized it through September 30, 2031, after a six month lapse (CRS Insight). Each agency sets its own schedule. Read a current solicitation.",
+    },
+    {
+      question:
+        "Who offers growth capital to venture backed software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Can a Venture Backed Software Company Get SBIR Funding?",
+      description:
+        "Maybe. SBIR funds research at small businesses, and ownership, size, and agency all matter. See what the federal rules say, in plain words.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-10",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity:
+        CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_FAQ.map(
+          (item) => ({
+            "@type": "Question",
+            name: item.question,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: item.answer,
+            },
+          }),
+        ),
     },
   ],
 } as const;
