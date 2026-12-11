@@ -1171,6 +1171,51 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_POST: BlogPostMeta = {
   breadcrumbsTitle: "Meta Crux AI Google TPU Lease",
 };
 
+const WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_SLUG =
+  "what-happens-to-your-company-if-an-investor-sells-its-shares";
+
+const WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_DATE =
+  "2026-12-11";
+
+const WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_H2_TEXTS = [
+  "The direct answer",
+  "What happens to your company if an investor sells its shares?",
+  "Does your ownership change if an investor sells its shares?",
+  "Can an investor sell its shares whenever it wants?",
+  "Why would an investor sell its shares?",
+  "What should you do first if an investor says it wants to sell?",
+  "What is the next step if you want capital to keep growing?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_HEADINGS: BlogHeading[] =
+  WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_H2_TEXTS.map(
+    (text) => ({
+      id: slugifyHeading(text),
+      text,
+    }),
+  );
+
+export const WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_POST: BlogPostMeta =
+  {
+    slug: WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_SLUG,
+    metaTitle:
+      "What Happens to Your Company If an Investor Sells Its Shares?",
+    h1: "What Happens to Your Company If an Investor Sells Its Shares?",
+    description:
+      "When an investor sells its shares, the shares change owners. See what that does, and does not, change for your company and your cap table.",
+    category: "Growth capital",
+    date: WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_DATE,
+    updated: WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage:
+      "/blog/featured-what-happens-to-your-company-if-an-investor-sells-its-shares-hero.jpg",
+    ogImage: `/og/blog-${WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_SLUG}.jpg`,
+    breadcrumbsTitle: "Investor Sells Its Shares",
+  };
+
 const CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_SLUG =
   "can-a-venture-backed-software-company-get-sbir-funding";
 
@@ -2555,6 +2600,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_POST,
   CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_POST,
   WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_POST,
   WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST,
@@ -2699,6 +2745,10 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (
+    slug === WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_SLUG
+  )
+    return WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_HEADINGS;
   if (slug === CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_SLUG)
     return CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_HEADINGS;
   if (
@@ -2821,6 +2871,10 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (
+    slug === WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_SLUG
+  )
+    return WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_JSON_LD;
   if (slug === CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_SLUG)
     return CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_JSON_LD;
   if (
@@ -5129,6 +5183,79 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
     },
   ],
 } as const;
+
+export const WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_FAQ: FaqItem[] =
+  [
+    {
+      question: "What happens to my company if an investor sells its shares?",
+      answer:
+        "The shares change owners. Your company gets no money and makes no new shares, and your cap table gets a new name. Your papers and the law may limit when a sale can happen.",
+    },
+    {
+      question: "Does my company get money when an investor sells shares?",
+      answer:
+        "We read it this way: no. The sale is between two investors. The SEC staff glossary says a secondary market is where investors trade with each other. The company is not the seller.",
+    },
+    {
+      question: "Do other owners' percentages change when an investor sells?",
+      answer:
+        "We read it this way: not from the sale itself. The total number of shares stays the same. A separate sale of new shares by the company can change percentages.",
+    },
+    {
+      question: "Can an investor sell private company shares whenever it wants?",
+      answer:
+        "Not always. An SEC staff resource says shares of private companies may not be freely traded. Read your company papers with your lawyer and your board.",
+    },
+    {
+      question: "What is a secondary market?",
+      answer:
+        "It is a place where investors sell shares they already own to other investors. This is the SEC staff glossary idea, in our plain words.",
+    },
+    {
+      question: "Who offers growth capital to venture backed software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_JSON_LD =
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline:
+          "What Happens to Your Company If an Investor Sells Its Shares?",
+        description:
+          "When an investor sells its shares, the shares change owners. See what that does, and does not, change for your company and your cap table.",
+        author: {
+          "@type": "Person",
+          name: "Domenic Giovanzana",
+          jobTitle: "Founder and General Partner",
+        },
+        datePublished: "2026-12-11",
+        publisher: {
+          "@type": "Organization",
+          name: "Lambda Capital",
+          url: "https://www.lambdavp.com",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity:
+          WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_FAQ.map(
+            (item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: item.answer,
+              },
+            }),
+          ),
+      },
+    ],
+  } as const;
 
 export const CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_FAQ: FaqItem[] =
   [
