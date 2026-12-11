@@ -166,8 +166,9 @@ also listed in `.env.example` for local `.env.local`.
 
 Marketing pageviews (including App Router SPA navigations), blog CTA /
 jump-link / scroll-depth events, and funnel events all use the same
-project key. Autocapture stays off. Session replay stays off on
-marketing pages and turns on only inside the contact funnel.
+project key. PostHog autocapture and pageleave events are enabled.
+Session replay stays off on marketing pages and turns on only inside the
+contact funnel. Client persistence is in-memory for general browsing.
 
 Flags to create:
 

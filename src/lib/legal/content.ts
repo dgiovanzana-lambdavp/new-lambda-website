@@ -29,7 +29,7 @@ export const privacySections: LegalSection[] = [
     title: "Site analytics (PostHog)",
     paragraphs: [
       "When configured in our hosting environment, the site loads PostHog analytics (posthog-js). PostHog may use cookies or similar browser storage and collect information such as pages viewed, referring URLs, device and browser characteristics, and general location inferred from IP address.",
-      "We send custom pageview events on each navigation, including path, full page URL, and blog section tags where applicable. Automatic PostHog autocapture is disabled.",
+      "We send custom pageview events on each navigation, including path, full page URL, and blog section tags where applicable. PostHog autocapture is enabled for standard interactions (such as clicks on links and buttons), and the site records pageleave events so session duration reflects time spent on a page.",
       "On marketing pages, session replay stays off. When you start the contact funnel, the site identifies your funnel session in PostHog and may enable session replay for that funnel visit only.",
       "PostHog may also receive first-touch marketing attribution stored in your browser session (UTM parameters, referrer, and landing path) when events are sent.",
       "Server-side code may query PostHog feature flags when scoring founder contact submissions. That uses our PostHog project credentials on the server; it does not add new browser tracking beyond what PostHog already receives from the site.",

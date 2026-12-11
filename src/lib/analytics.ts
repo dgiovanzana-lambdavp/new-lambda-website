@@ -72,10 +72,10 @@ function isConfigured(): boolean {
 /**
  * Initialise PostHog once for the whole site.
  *
- * Autocapture stays off — we own the event names. Automatic pageviews
- * stay off too; `AnalyticsProvider` fires `$pageview` on App Router
- * navigations so SPA transitions are counted without double-firing on
- * the first load.
+ * Automatic pageviews stay off; `AnalyticsProvider` fires `$pageview` on
+ * App Router navigations so SPA transitions are counted without
+ * double-firing on the first load. `$pageleave` and autocapture stay on
+ * so session duration and bounce rate reflect real engagement.
  *
  * Session replay stays disabled here. The funnel turns it on after
  * identify (see `initAnalytics`) so marketing pages do not record
@@ -88,7 +88,8 @@ export function ensureAnalytics(): void {
   posthog.init(process.env.NEXT_PUBLIC_POSTHOG_KEY!, {
     api_host: process.env.NEXT_PUBLIC_POSTHOG_HOST ?? "https://us.i.posthog.com",
     capture_pageview: false,
-    autocapture: false,
+    capture_pageleave: true,
+    autocapture: true,
     capture_exceptions: true,
     disable_session_recording: true,
     persistence: "memory",
