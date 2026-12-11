@@ -37,7 +37,7 @@ export const teamMembers: TeamMember[] = [
     name: 'Domenic Giovanzana',
     title: 'Founding Partner',
     subtitle: 'Investment Team',
-    bio: 'Domenic is the founder and general partner of Lambda Capital, where he invests in technology companies building for the long term. He focuses on mission-critical infrastructure, backing companies like Databento, which serves quantitative hedge funds with essential financial markets data, and SafeTraces, which advances biosecurity through indoor air quality solutions.\n\nBeyond investing, Domenic is passionate about technologies that strengthen both financial systems and US national security.\n\nWhen he\'s not working, you\'ll find him making pizza for friends and family, training Brazilian Jiu-Jitsu at Caio Terra Academy, or spending time with his girlfriend.',
+    bio: 'Domenic is the founder and general partner of Lambda Capital, where he invests in technology companies building for the long term. He focuses on mission-critical infrastructure, backing companies like Databento, which serves quantitative hedge funds with essential financial markets data, and SafeTraces, which advances biosecurity through indoor air quality solutions.\n\nBeyond investing, Domenic is passionate about technologies that strengthen both financial systems and US national security.\n\nWhen he\'s not working, you\'ll find him making pizza for friends and family, training Brazilian Jiu-Jitsu at Caio Terra Academy, or spending time with his fiancée.',
     image: '/Headshot - Domenic.png',
     email: 'domenic@lambdavp.com',
     linkedin: 'https://www.linkedin.com/in/dgiovanzana',
