@@ -38,6 +38,7 @@ import MetaCruxAiGoogleTpuLeasePostContent from "@/components/blog/MetaCruxAiGoo
 import WhoCanInvestInYourCompanyIfVentureFundsWontPostContent from "@/components/blog/WhoCanInvestInYourCompanyIfVentureFundsWontPostContent";
 import AmazonBlackstoneDataCenterSaleLeasebackJointVenturePostContent from "@/components/blog/AmazonBlackstoneDataCenterSaleLeasebackJointVenturePostContent";
 import CoreWeaveGpuLoanSpvLowerRateThanBondsPostContent from "@/components/blog/CoreWeaveGpuLoanSpvLowerRateThanBondsPostContent";
+import WhyIsItTakingLongerToRaiseAVentureRoundPostContent from "@/components/blog/WhyIsItTakingLongerToRaiseAVentureRoundPostContent";
 import WhatHappensToYourCompanyIfAnInvestorSellsItsSharesPostContent from "@/components/blog/WhatHappensToYourCompanyIfAnInvestorSellsItsSharesPostContent";
 import CanAVentureBackedSoftwareCompanyGetSbirFundingPostContent from "@/components/blog/CanAVentureBackedSoftwareCompanyGetSbirFundingPostContent";
 import WhoOwnsAbileneAiDataCenterCrusoeBlueOwlJointVenturePostContent from "@/components/blog/WhoOwnsAbileneAiDataCenterCrusoeBlueOwlJointVenturePostContent";
@@ -71,6 +72,7 @@ import {
   WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST,
   AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_POST,
   COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_POST,
+  WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_POST,
   WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_POST,
   CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_POST,
   WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_POST,
@@ -129,6 +131,8 @@ import {
 
 /** Article body only (no chrome). Shared by the blog page and agent markdown export. */
 export function BlogPostBody({ slug }: { slug: string }) {
+  if (slug === WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_POST.slug)
+    return <WhyIsItTakingLongerToRaiseAVentureRoundPostContent />;
   if (
     slug === WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_POST.slug
   )

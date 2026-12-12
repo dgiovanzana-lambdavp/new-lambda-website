@@ -1171,6 +1171,47 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_POST: BlogPostMeta = {
   breadcrumbsTitle: "Meta Crux AI Google TPU Lease",
 };
 
+const WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_SLUG =
+  "why-is-it-taking-longer-to-raise-a-venture-round";
+
+const WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_DATE = "2026-12-12";
+
+const WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_H2_TEXTS = [
+  "The direct answer",
+  "Why is it taking longer to raise a venture round?",
+  "What does the SEC data show about venture deals?",
+  "Why do venture funds need to raise money too?",
+  "Why does it matter if limited partners are not getting their money back?",
+  "Does a slow venture market mean your company is the problem?",
+  "What should you work out first when venture rounds are taking longer?",
+  "What is the next step if you want capital to keep growing?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_HEADINGS: BlogHeading[] =
+  WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_POST: BlogPostMeta = {
+  slug: WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_SLUG,
+  metaTitle: "Why Is It Taking Longer to Raise a Venture Round?",
+  h1: "Why Is It Taking Longer to Raise a Venture Round?",
+  description:
+    "SEC staff data shows more time between venture rounds and slower fund raising. See what the numbers say and what to work out first.",
+  category: "Growth capital",
+  date: WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_DATE,
+  updated: WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-why-is-it-taking-longer-to-raise-a-venture-round-hero.jpg",
+  ogImage: `/og/blog-${WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_SLUG}.jpg`,
+  breadcrumbsTitle: "Why Venture Rounds Take Longer",
+};
+
 const WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_SLUG =
   "what-happens-to-your-company-if-an-investor-sells-its-shares";
 
@@ -2600,6 +2641,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_POST,
   WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_POST,
   CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_POST,
   WHO_OWNS_ABILENE_AI_DATA_CENTER_CRUSOE_BLUE_OWL_JOINT_VENTURE_POST,
@@ -2745,6 +2787,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (slug === WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_SLUG)
+    return WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_HEADINGS;
   if (
     slug === WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_SLUG
   )
@@ -2871,6 +2915,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (slug === WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_SLUG)
+    return WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_JSON_LD;
   if (
     slug === WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_SLUG
   )
@@ -5180,6 +5226,75 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
           text: item.answer,
         },
       })),
+    },
+  ],
+} as const;
+
+export const WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_FAQ: FaqItem[] = [
+  {
+    question: "Why is it taking longer to raise a venture round?",
+    answer:
+      "An SEC staff report shows more time between financing rounds, and more time for venture funds to raise their own money, through the first half of 2025. This is about the whole market (our reading).",
+  },
+  {
+    question: "How much longer are venture rounds taking?",
+    answer:
+      "The report says the median time between financing rounds continued to increase. It gives no number for that line. It does say fund managers took 17.4 months on average to raise a new fund in the first half of 2025, up from 15.9 months in 2024.",
+  },
+  {
+    question: "What is a limited partner?",
+    answer:
+      "An investor who puts money into a private fund (SEC staff glossary, paraphrased).",
+  },
+  {
+    question: "What is liquidity?",
+    answer:
+      "How easily or quickly an investment can be turned into cash (SEC staff glossary, paraphrased).",
+  },
+  {
+    question: "Does a slow venture market mean your company is the problem?",
+    answer:
+      "The data makes no such claim. It describes the whole venture market, not any one company.",
+  },
+  {
+    question: "Who offers growth capital to venture backed software companies?",
+    answer:
+      "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+  },
+];
+
+export const WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Why Is It Taking Longer to Raise a Venture Round?",
+      description:
+        "SEC staff data shows more time between venture rounds and slower fund raising. See what the numbers say and what to work out first.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-12",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_FAQ.map(
+        (item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        }),
+      ),
     },
   ],
 } as const;
