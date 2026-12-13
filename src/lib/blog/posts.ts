@@ -1171,6 +1171,49 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_POST: BlogPostMeta = {
   breadcrumbsTitle: "Meta Crux AI Google TPU Lease",
 };
 
+const HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_SLUG =
+  "how-do-you-fund-growth-without-another-venture-round";
+
+const HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_DATE =
+  "2026-12-13";
+
+const HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_H2_TEXTS = [
+  "The direct answer",
+  "How do you fund growth without another venture round?",
+  "Is paying for growth the same as keeping the company running?",
+  "Can profit fund your growth?",
+  "What if companies stay private longer?",
+  "What should you work out first if you want to grow without another venture round?",
+  "What is the next step if you want capital to keep growing?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_HEADINGS: BlogHeading[] =
+  HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_POST: BlogPostMeta =
+  {
+    slug: HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_SLUG,
+    metaTitle:
+      "How Do You Fund Growth Without Another Venture Round?",
+    h1: "How Do You Fund Growth Without Another Venture Round?",
+    description:
+      "Growth money can come from profit you keep, from customers, or from outside capital. See the places it can come from and what to work out first.",
+    category: "Growth capital",
+    date: HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_DATE,
+    updated: HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage:
+      "/blog/featured-how-do-you-fund-growth-without-another-venture-round-hero.jpg",
+    ogImage: `/og/blog-${HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_SLUG}.jpg`,
+    breadcrumbsTitle: "Fund Growth Without Another Venture Round",
+  };
+
 const WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_SLUG =
   "why-is-it-taking-longer-to-raise-a-venture-round";
 
@@ -2641,6 +2684,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_POST,
   WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_POST,
   WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_POST,
   CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_POST,
@@ -2787,6 +2831,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (slug === HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_SLUG)
+    return HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_HEADINGS;
   if (slug === WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_SLUG)
     return WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_HEADINGS;
   if (
@@ -2915,6 +2961,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (slug === HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_SLUG)
+    return HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_JSON_LD;
   if (slug === WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_SLUG)
     return WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_JSON_LD;
   if (
@@ -5226,6 +5274,79 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
           text: item.answer,
         },
       })),
+    },
+  ],
+} as const;
+
+export const HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_FAQ: FaqItem[] =
+  [
+    {
+      question:
+        "How do you fund growth without another venture round?",
+      answer:
+        "Growth money can come from profit you keep in the business. It can come from money customers pay you. It can come from outside capital that is not a venture round. Or it can come from a mix. None of these is ranked here.",
+    },
+    {
+      question: "Can profit fund growth?",
+      answer:
+        "We read it this way: it can. That is if your company makes a profit and keeps some of it in the business.",
+    },
+    {
+      question:
+        "Is paying for growth the same as keeping the company running?",
+      answer:
+        "We read it this way: no. Keeping the company running pays for today's business. Paying for growth pays for the next step.",
+    },
+    {
+      question: "Are companies staying private longer?",
+      answer:
+        "The SEC staff report says companies are remaining private longer. From 2014 to 2024, more companies stayed private for eight years or more after their first venture round. The number grew four times over.",
+    },
+    {
+      question: "What should you work out first?",
+      answer:
+        "Write down the growth you want to fund. See how much profit you keep in the business. Then read your company papers with your lawyer and your board.",
+    },
+    {
+      question:
+        "Who offers growth capital to venture backed software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "How Do You Fund Growth Without Another Venture Round?",
+      description:
+        "Growth money can come from profit you keep, from customers, or from outside capital. See the places it can come from and what to work out first.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-13",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_FAQ.map(
+        (item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        }),
+      ),
     },
   ],
 } as const;
