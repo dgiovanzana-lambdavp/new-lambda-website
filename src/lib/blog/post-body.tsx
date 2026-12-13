@@ -45,6 +45,7 @@ import WhoOwnsAbileneAiDataCenterCrusoeBlueOwlJointVenturePostContent from "@/co
 import WhatDoesADownRoundDoToYourOwnershipPostContent from "@/components/blog/WhatDoesADownRoundDoToYourOwnershipPostContent";
 import WhatHappensToASafeIfYouNeverRaiseAnotherRoundPostContent from "@/components/blog/WhatHappensToASafeIfYouNeverRaiseAnotherRoundPostContent";
 import WhatHappensToPreferredStockIfYouStopRaisingPostContent from "@/components/blog/WhatHappensToPreferredStockIfYouStopRaisingPostContent";
+import HowDoYouFundGrowthWithoutAnotherVentureRoundPostContent from "@/components/blog/HowDoYouFundGrowthWithoutAnotherVentureRoundPostContent";
 import HowToGetToProfitabilityWithoutANewRoundPostContent from "@/components/blog/HowToGetToProfitabilityWithoutANewRoundPostContent";
 import OptionsIfYouCantRaiseNextRoundPostContent from "@/components/blog/OptionsIfYouCantRaiseNextRoundPostContent";
 import WhatIsABalanceSheetPostContent from "@/components/blog/WhatIsABalanceSheetPostContent";
@@ -79,6 +80,7 @@ import {
   WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_POST,
   WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_POST,
   WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST,
+  HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_POST,
   HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST,
   OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST,
   WHAT_IS_A_BALANCE_SHEET_POST,
@@ -131,6 +133,10 @@ import {
 
 /** Article body only (no chrome). Shared by the blog page and agent markdown export. */
 export function BlogPostBody({ slug }: { slug: string }) {
+  if (
+    slug === HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_POST.slug
+  )
+    return <HowDoYouFundGrowthWithoutAnotherVentureRoundPostContent />;
   if (slug === WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_POST.slug)
     return <WhyIsItTakingLongerToRaiseAVentureRoundPostContent />;
   if (
