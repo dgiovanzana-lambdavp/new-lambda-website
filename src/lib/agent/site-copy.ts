@@ -1,4 +1,18 @@
 import { focusAreas, portfolioCompanies, teamMembers } from "@/lib/data";
+import {
+  aboutPageTitle,
+  aboutTaglines,
+  aboutWhatWeDo,
+  aboutWhatWeLookFor,
+} from "@/lib/agent/about-copy";
+
+export {
+  aboutMetaDescription,
+  aboutPageTitle,
+  aboutTaglines,
+  aboutWhatWeDo,
+  aboutWhatWeLookFor,
+} from "@/lib/agent/about-copy";
 
 /** Shared prose for HTML and agent markdown (single source). */
 
@@ -14,25 +28,6 @@ export const homeFocusIntro =
 
 export const homeCta =
   "If you're building vertical software in our focus areas, Lambda Capital would love to hear from you.";
-
-export const aboutTaglines = [
-  "We buy and build profitable niche software businesses.",
-  "We provide flexible capital and operator-first execution.",
-  "We move quickly. We prefer clarity over noise.",
-] as const;
-
-export const aboutWhatWeDo = [
-  "We deploy patient, pragmatic capital across companies and situations where others overcomplicate the deal.",
-  "We work with companies that want an honest buyer and with teams who need a partner that can operate and scale revenue.",
-  "We invest across structures and stages. The details depend on the opportunity.",
-] as const;
-
-export const aboutWhatWeLookFor = [
-  "Vertical software and recurring-revenue businesses.",
-  "Clear product-market fit in a definable niche.",
-  "Predictable cash flow or a visible path to it.",
-  "Teams willing to hand off day-to-day or partner on growth.",
-] as const;
 
 export const whatWeFundSummary =
   "Lambda Capital is a permanent capital holding company investing in vertical market technology that strengthens national security and core sectors of the economy. Lines of business include growth capital for profitable bootstrapped B2B software companies, and GovTech/SLED contract funding as one line among others.";
@@ -94,7 +89,7 @@ export function homeMarkdown(): string {
 
 export function aboutMarkdown(): string {
   const lines = [
-    "# We Buy and Build Profitable Businesses",
+    `# ${aboutPageTitle}`,
     "",
     ...aboutTaglines.map((t) => `- ${t}`),
     "",

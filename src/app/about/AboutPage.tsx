@@ -3,20 +3,40 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import Button from '@/components/Button';
+import {
+  aboutTaglines,
+  aboutWhatWeDo,
+  aboutWhatWeLookFor,
+} from '@/lib/agent/about-copy';
+
+const whatWeDoIcons = [
+  (
+    <path
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth={2}
+      d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+    />
+  ),
+  (
+    <path
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth={2}
+      d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+    />
+  ),
+  (
+    <path
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth={2}
+      d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
+    />
+  ),
+] as const;
 
 export default function AboutPage() {
-  const taglines = [
-    'We buy and build profitable niche software businesses.',
-    'We provide flexible capital and operator-first execution.',
-    'We move quickly. We prefer clarity over noise.',
-  ];
-
-  const whatWeLookFor = [
-    'Vertical software and recurring-revenue businesses.',
-    'Clear product-market fit in a definable niche.',
-    'Predictable cash flow or a visible path to it.',
-    'Teams willing to hand off day-to-day or partner on growth.',
-  ];
 
   return (
     <div className="min-h-screen pt-20 bg-background">
@@ -42,15 +62,15 @@ export default function AboutPage() {
             </motion.div>
             
             <h1 className="text-5xl md:text-7xl font-bold mb-12 text-foreground">
-              We Buy & Build
+              Growth Capital for
               <br />
               <span className="text-gradient bg-gradient-to-r from-accent to-accent/70 bg-clip-text text-transparent">
-                Profitable Businesses
+                Profitable Software Businesses
               </span>
             </h1>
 
             <div className="space-y-6 text-lg md:text-xl text-muted leading-relaxed">
-              {taglines.map((tagline, index) => (
+              {aboutTaglines.map((tagline, index) => (
                 <motion.div
                   key={index}
                   initial={{ opacity: 0, x: -20 }}
@@ -95,56 +115,23 @@ export default function AboutPage() {
             </div>
 
             <div className="grid md:grid-cols-3 gap-6">
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.1 }}
-                viewport={{ once: true }}
-                className="card card-hover group"
-              >
-                <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center mb-4 group-hover:bg-accent/20 transition-colors">
-                  <svg className="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                  </svg>
-                </div>
-                <p className="text-muted leading-relaxed">
-                  We deploy patient, pragmatic capital across companies and situations where others overcomplicate the deal.
-                </p>
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                viewport={{ once: true }}
-                className="card card-hover group"
-              >
-                <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center mb-4 group-hover:bg-accent/20 transition-colors">
-                  <svg className="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
-                  </svg>
-                </div>
-                <p className="text-muted leading-relaxed">
-                  We work with companies that want an honest buyer and with teams who need a partner that can operate and scale revenue.
-                </p>
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.3 }}
-                viewport={{ once: true }}
-                className="card card-hover group"
-              >
-                <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center mb-4 group-hover:bg-accent/20 transition-colors">
-                  <svg className="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-                  </svg>
-                </div>
-                <p className="text-muted leading-relaxed">
-                  We invest across structures and stages. The details depend on the opportunity.
-                </p>
-              </motion.div>
+              {aboutWhatWeDo.map((paragraph, index) => (
+                <motion.div
+                  key={paragraph}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.6, delay: 0.1 + index * 0.1 }}
+                  viewport={{ once: true }}
+                  className="card card-hover group"
+                >
+                  <div className="w-12 h-12 rounded-lg bg-accent/10 flex items-center justify-center mb-4 group-hover:bg-accent/20 transition-colors">
+                    <svg className="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      {whatWeDoIcons[index]}
+                    </svg>
+                  </div>
+                  <p className="text-muted leading-relaxed">{paragraph}</p>
+                </motion.div>
+              ))}
             </div>
           </motion.div>
         </div>
@@ -178,7 +165,7 @@ export default function AboutPage() {
             </div>
 
             <div className="grid md:grid-cols-2 gap-4">
-              {whatWeLookFor.map((item, index) => (
+              {aboutWhatWeLookFor.map((item, index) => (
                 <motion.div
                   key={index}
                   initial={{ opacity: 0, x: -20 }}
@@ -375,7 +362,7 @@ export default function AboutPage() {
                 viewport={{ once: true }}
                 className="card p-8 border-l-4 border-accent"
               >
-                <h3 className="text-2xl font-bold text-foreground mb-4">We buy to operate</h3>
+                <h3 className="text-2xl font-bold text-foreground mb-4">We invest with operators</h3>
                 <p className="text-lg text-muted leading-relaxed">
                   We focus on profitable outcomes and repeatable operational improvements.
                 </p>
