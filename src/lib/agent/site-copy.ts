@@ -34,7 +34,8 @@ export const aboutWhatWeLookFor = [
   "Teams willing to hand off day-to-day or partner on growth.",
 ] as const;
 
-export const whatWeFundSummary = `Lambda Capital is a permanent capital holding company that invests in and acquires profitable software companies serving niche industries. Lines of business include growth capital for profitable bootstrapped B2B software companies, and GovTech/SLED contract funding as one line among others.`;
+export const whatWeFundSummary =
+  "Lambda Capital is a permanent capital holding company investing in vertical market technology that strengthens national security and core sectors of the economy. Lines of business include growth capital for profitable bootstrapped B2B software companies, and GovTech/SLED contract funding as one line among others.";
 
 export function teamMarkdown(): string {
   const lines = [
@@ -120,9 +121,11 @@ export function whatWeFundMarkdown(): string {
     "",
     "We back profitable bootstrapped B2B software companies in vertical niches where the product is mission-critical and cash flows are real.",
     "",
-    "## Acquisitions and buy-and-build",
+    "## Patient growth partnerships",
     "",
-    ...aboutTaglines.map((t) => `- ${t}`),
+    "- We provide growth capital to profitable vertical software companies.",
+    "- We take a patient approach and invest for the long term.",
+    "- We deploy flexible capital with operator-first execution.",
     "",
     "## GovTech and SLED contract funding",
     "",
@@ -130,7 +133,10 @@ export function whatWeFundMarkdown(): string {
     "",
     "## What we look for",
     "",
-    ...aboutWhatWeLookFor.map((t) => `- ${t}`),
+    "- Vertical software and recurring-revenue businesses.",
+    "- Clear product-market fit in a definable niche.",
+    "- Predictable cash flow or a visible path to it.",
+    "- Teams building durable businesses in their niche.",
     "",
     "[Start an application](https://www.lambdavp.com/contact)",
   ]

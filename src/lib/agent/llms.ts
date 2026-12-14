@@ -17,7 +17,7 @@ export function renderLlmsTxt(): string {
   const lines = [
     "# Lambda Capital",
     "",
-    "> Lambda Capital is a permanent capital holding company that invests in and acquires profitable software companies serving niche industries. Growth capital for profitable bootstrapped B2B software and GovTech/SLED contract funding are lines of business among others.",
+    "> Lambda Capital is a permanent capital holding company investing in vertical market technology that strengthens national security and core sectors of the economy. We take a patient approach and invest for the long term. Growth capital for profitable bootstrapped B2B software and GovTech/SLED contract funding are lines of business among others.",
     "",
     AGENT_META.instructions,
     "",
