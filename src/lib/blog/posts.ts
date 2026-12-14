@@ -1171,6 +1171,47 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_POST: BlogPostMeta = {
   breadcrumbsTitle: "Meta Crux AI Google TPU Lease",
 };
 
+const WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_SLUG =
+  "what-if-your-existing-investors-dont-follow-on";
+
+const WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_DATE = "2026-12-14";
+
+const WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_H2_TEXTS = [
+  "The direct answer",
+  "What is a follow on?",
+  "Do venture funds invest again in companies they already back?",
+  "What if your existing investors don't follow on?",
+  "Does that mean your company is the problem?",
+  "What does the SEC data show about money for existing portfolio companies?",
+  "What should you work out first if your existing investors are not following on?",
+  "What is the next step if you want capital to keep growing?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_HEADINGS: BlogHeading[] =
+  WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_POST: BlogPostMeta = {
+  slug: WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_SLUG,
+  metaTitle: "What If Your Existing Investors Don't Follow On?",
+  h1: "What If Your Existing Investors Don't Follow On?",
+  description:
+    "A follow on is when investors who already back you put in more money. See what does and does not change if your investors do not follow on.",
+  category: "Growth capital",
+  date: WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_DATE,
+  updated: WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_DATE,
+  author: BLOG_AUTHOR.name,
+  authorRole: BLOG_AUTHOR.role,
+  featuredImage:
+    "/blog/featured-what-if-your-existing-investors-dont-follow-on-hero.jpg",
+  ogImage: `/og/blog-${WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_SLUG}.jpg`,
+  breadcrumbsTitle: "Existing Investors Don't Follow On",
+};
+
 const HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_SLUG =
   "how-do-you-fund-growth-without-another-venture-round";
 
@@ -2684,6 +2725,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_POST,
   HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_POST,
   WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_POST,
   WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_POST,
@@ -2831,6 +2873,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (slug === WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_SLUG)
+    return WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_HEADINGS;
   if (slug === HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_SLUG)
     return HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_HEADINGS;
   if (slug === WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_SLUG)
@@ -2961,6 +3005,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (slug === WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_SLUG)
+    return WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_JSON_LD;
   if (slug === HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_SLUG)
     return HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_JSON_LD;
   if (slug === WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_SLUG)
@@ -5274,6 +5320,77 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
           text: item.answer,
         },
       })),
+    },
+  ],
+} as const;
+
+export const WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_FAQ: FaqItem[] = [
+  {
+    question: "What is a follow on?",
+    answer:
+      "A follow on is when an investor who already invested in your company puts in more money. That happens in a later round. These are our plain words.",
+  },
+  {
+    question: "What if my existing investors don't follow on?",
+    answer:
+      "Your company keeps running. It still has its customers, staff, product, and owners. The investor may have its own reasons, such as its fund's plans.",
+  },
+  {
+    question: "Do venture funds invest again in companies they already back?",
+    answer:
+      "Many do. An SEC staff resource says many venture funds invest again in companies they back.",
+  },
+  {
+    question:
+      "Does it mean my company is the problem if investors don't follow on?",
+    answer:
+      "Not by itself. We read it this way: that choice is about the investor. It is not a verdict on your company.",
+  },
+  {
+    question:
+      "What does the SEC data show about money for existing portfolio companies?",
+    answer:
+      "The SEC staff report covers the first quarter of 2025. More venture money went to companies that funds backed. New investments fell. That is the market.",
+  },
+  {
+    question: "Who offers growth capital to venture backed software companies?",
+    answer:
+      "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+  },
+];
+
+export const WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "What If Your Existing Investors Don't Follow On?",
+      description:
+        "A follow on is when investors who already back you put in more money. See what does and does not change if your investors do not follow on.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-14",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_FAQ.map(
+        (item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        }),
+      ),
     },
   ],
 } as const;
