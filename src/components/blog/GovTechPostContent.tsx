@@ -4,7 +4,14 @@ import Link from "next/link";
 import InlineCta from "./InlineCta";
 import TableWrap from "./TableWrap";
 import Faq from "./Faq";
-import { GOVTECH_FAQ, GOVTECH_POST, POST_HEADINGS } from "@/lib/blog/posts";
+import {
+  FINANCING_STRATEGY_POST,
+  GOVTECH_FAQ,
+  GOVTECH_POST,
+  IMPLEMENTATION_MILESTONES_POST,
+  POST_HEADINGS,
+  PROMPT_PAYMENT_POST,
+} from "@/lib/blog/posts";
 
 const H = Object.fromEntries(POST_HEADINGS.map((h) => [h.text, h.id])) as Record<
   string,
@@ -619,6 +626,25 @@ export default function GovTechPostContent() {
       <h2 id={H["Frequently asked questions"]}>Frequently asked questions</h2>
       <Faq items={GOVTECH_FAQ} />
 
+
+      <h2 id={H["Related reading"]}>Related reading</h2>
+      <ul>
+        <li>
+          <Link href={`/blog/${PROMPT_PAYMENT_POST.slug}`}>
+            Prompt Payment Laws for GovTech Vendors
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${IMPLEMENTATION_MILESTONES_POST.slug}`}>
+            Implementation milestones and holdbacks
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${FINANCING_STRATEGY_POST.slug}`}>
+            Software company financing strategy
+          </Link>
+        </li>
+      </ul>
       
       <FounderCtaBlock position="bottom" postSlug={GOVTECH_POST.slug} />
 

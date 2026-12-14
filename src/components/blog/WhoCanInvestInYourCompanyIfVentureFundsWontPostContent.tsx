@@ -3,6 +3,9 @@ import Link from "next/link";
 import TableWrap from "./TableWrap";
 import Faq from "./Faq";
 import {
+  COMMON_STOCK_FINANCING_POST,
+  OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST,
+  WHAT_IS_AN_ACCREDITED_INVESTOR_POST,
   WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_FAQ,
   WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_HEADINGS,
   WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST,
@@ -301,6 +304,24 @@ export default function WhoCanInvestInYourCompanyIfVentureFundsWontPostContent()
       </p>
       <h2 id={H["Frequently asked questions"]}>Frequently asked questions</h2>
       <Faq items={WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_FAQ} />
+      <h2 id={H["Related reading"]}>Related reading</h2>
+      <ul>
+        <li>
+          <Link href={`/blog/${WHAT_IS_AN_ACCREDITED_INVESTOR_POST.slug}`}>
+            What is an accredited investor
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${COMMON_STOCK_FINANCING_POST.slug}`}>
+            Common stock financing for GovTech software
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST.slug}`}>
+            Options if you can't raise your next round
+          </Link>
+        </li>
+      </ul>
       <p>
         <em>
           This post is general education, not financial, legal, accounting, or tax advice.

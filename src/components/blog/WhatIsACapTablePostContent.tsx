@@ -3,6 +3,9 @@ import Link from "next/link";
 import TableWrap from "./TableWrap";
 import Faq from "./Faq";
 import {
+  COMMON_STOCK_FINANCING_POST,
+  OPTIONS_VS_WARRANTS_POST,
+  WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_POST,
   WHAT_IS_A_CAP_TABLE_FAQ,
   WHAT_IS_A_CAP_TABLE_HEADINGS,
   WHAT_IS_A_CAP_TABLE_POST,
@@ -492,6 +495,24 @@ export default function WhatIsACapTablePostContent() {
       </p>
       <h2 id={H["Frequently asked questions"]}>Frequently asked questions</h2>
       <Faq items={WHAT_IS_A_CAP_TABLE_FAQ} />
+      <h2 id={H["Related reading"]}>Related reading</h2>
+      <ul>
+        <li>
+          <Link href={`/blog/${WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_POST.slug}`}>
+            Down round and your ownership
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${COMMON_STOCK_FINANCING_POST.slug}`}>
+            Common stock financing for GovTech software
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${OPTIONS_VS_WARRANTS_POST.slug}`}>
+            Options vs warrants
+          </Link>
+        </li>
+      </ul>
       <p>
         <em>
           This post is general education, not financial, legal, accounting, or tax

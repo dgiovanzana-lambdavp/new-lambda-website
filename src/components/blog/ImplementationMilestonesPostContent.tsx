@@ -3,11 +3,15 @@ import FounderCtaBlock from "./FounderCtaBlock";
 import Link from "next/link";
 import TableWrap from "./TableWrap";
 import Faq from "./Faq";
-import {GOVTECH_POST,
+import {
+  CASH_FLOW_GAP_POST,
+  GOVTECH_POST,
+  IMPLEMENTATION_MILESTONES_FAQ,
+  IMPLEMENTATION_MILESTONES_HEADINGS,
+  IMPLEMENTATION_MILESTONES_POST,
   PROMPT_PAYMENT_POST,
   UPFRONT_PAYMENT_POST,
-  IMPLEMENTATION_MILESTONES_FAQ,
-  IMPLEMENTATION_MILESTONES_HEADINGS, IMPLEMENTATION_MILESTONES_POST} from "@/lib/blog/posts";
+} from "@/lib/blog/posts";
 
 const H = Object.fromEntries(
   IMPLEMENTATION_MILESTONES_HEADINGS.map((h) => [h.text, h.id]),
@@ -467,6 +471,25 @@ export default function ImplementationMilestonesPostContent() {
 
       <h2 id={H["Frequently asked questions"]}>Frequently asked questions</h2>
       <Faq items={IMPLEMENTATION_MILESTONES_FAQ} />
+
+      <h2 id={H["Related reading"]}>Related reading</h2>
+      <ul>
+        <li>
+          <Link href={`/blog/${GOVTECH_POST.slug}`}>
+            Government contract financing for software companies
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${UPFRONT_PAYMENT_POST.slug}`}>
+            Government SaaS upfront payment
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${CASH_FLOW_GAP_POST.slug}`}>
+            Government contractor cash flow gap
+          </Link>
+        </li>
+      </ul>
       <FounderCtaBlock position="bottom" postSlug={IMPLEMENTATION_MILESTONES_POST.slug} />
 
     </div>
