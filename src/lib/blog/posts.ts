@@ -1171,6 +1171,48 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_POST: BlogPostMeta = {
   breadcrumbsTitle: "Meta Crux AI Google TPU Lease",
 };
 
+const WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_SLUG =
+  "what-happens-to-your-valuation-if-you-stop-raising";
+
+const WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_DATE =
+  "2026-12-15";
+
+const WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_H2_TEXTS = [
+  "The direct answer",
+  "What is a valuation?",
+  "How is a valuation tied to a funding round?",
+  "What happens to your valuation if you stop raising?",
+  "Is stopping raising the same as a down round?",
+  "What should you work out first if you stop raising?",
+  "What is the next step if you want capital to keep growing?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_HEADINGS: BlogHeading[] =
+  WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_POST: BlogPostMeta =
+  {
+    slug: WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_SLUG,
+    metaTitle: "What Happens to Your Valuation If You Stop Raising?",
+    h1: "What Happens to Your Valuation If You Stop Raising?",
+    description:
+      "A valuation is the worth of a company. See what happens to your valuation if you stop raising, and why that is not a down round.",
+    category: "Growth capital",
+    date: WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_DATE,
+    updated: WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage:
+      "/blog/featured-what-happens-to-your-valuation-if-you-stop-raising-hero.jpg",
+    ogImage: `/og/blog-${WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_SLUG}.jpg`,
+    breadcrumbsTitle: "Valuation If You Stop Raising",
+  };
+
 const WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_SLUG =
   "what-if-your-existing-investors-dont-follow-on";
 
@@ -2725,6 +2767,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_POST,
   WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_POST,
   HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_POST,
   WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_POST,
@@ -2873,6 +2916,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (slug === WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_SLUG)
+    return WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_HEADINGS;
   if (slug === WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_SLUG)
     return WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_HEADINGS;
   if (slug === HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_SLUG)
@@ -3005,6 +3050,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (slug === WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_SLUG)
+    return WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_JSON_LD;
   if (slug === WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_SLUG)
     return WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_JSON_LD;
   if (slug === HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_SLUG)
@@ -5320,6 +5367,76 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
           text: item.answer,
         },
       })),
+    },
+  ],
+} as const;
+
+export const WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_FAQ: FaqItem[] =
+  [
+    {
+      question: "What is a valuation?",
+      answer:
+        "A valuation is the worth of a company. It can be set by an analyst or agreed by the company and its investors (SEC staff glossary).",
+    },
+    {
+      question: "What happens to your valuation if you stop raising?",
+      answer:
+        "No new round happens. So stopping raising does not, by itself, set a new round valuation.",
+    },
+    {
+      question: "How is a valuation tied to a funding round?",
+      answer:
+        "In a funding round, the company and its investors agree on a valuation. It sets how much equity the investor gets for its investment (SEC staff glossary).",
+    },
+    {
+      question: "Is stopping raising the same as a down round?",
+      answer:
+        "No. A down round is a new round priced lower per share than the last one. If you stop raising, there is no new round.",
+    },
+    {
+      question: "What should you work out first if you stop raising?",
+      answer:
+        "Write down when your last round closed. Read your company papers with your lawyer and your board. List the places money for growth can come from.",
+    },
+    {
+      question: "Who offers growth capital to venture backed software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "What Happens to Your Valuation If You Stop Raising?",
+      description:
+        "A valuation is the worth of a company. See what happens to your valuation if you stop raising, and why that is not a down round.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-15",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_FAQ.map(
+        (item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        }),
+      ),
     },
   ],
 } as const;
