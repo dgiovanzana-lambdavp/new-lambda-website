@@ -45,6 +45,7 @@ import WhoOwnsAbileneAiDataCenterCrusoeBlueOwlJointVenturePostContent from "@/co
 import WhatDoesADownRoundDoToYourOwnershipPostContent from "@/components/blog/WhatDoesADownRoundDoToYourOwnershipPostContent";
 import WhatHappensToASafeIfYouNeverRaiseAnotherRoundPostContent from "@/components/blog/WhatHappensToASafeIfYouNeverRaiseAnotherRoundPostContent";
 import WhatHappensToPreferredStockIfYouStopRaisingPostContent from "@/components/blog/WhatHappensToPreferredStockIfYouStopRaisingPostContent";
+import HowCoreweaveFinancesGpusOneContractOneLoanCompanyPostContent from "@/components/blog/HowCoreweaveFinancesGpusOneContractOneLoanCompanyPostContent";
 import WhatHappensToYourValuationIfYouStopRaisingPostContent from "@/components/blog/WhatHappensToYourValuationIfYouStopRaisingPostContent";
 import WhatIfYourExistingInvestorsDontFollowOnPostContent from "@/components/blog/WhatIfYourExistingInvestorsDontFollowOnPostContent";
 import HowDoYouFundGrowthWithoutAnotherVentureRoundPostContent from "@/components/blog/HowDoYouFundGrowthWithoutAnotherVentureRoundPostContent";
@@ -82,6 +83,7 @@ import {
   WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_POST,
   WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_POST,
   WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST,
+  HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_POST,
   WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_POST,
   WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_POST,
   HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_POST,
@@ -137,6 +139,10 @@ import {
 
 /** Article body only (no chrome). Shared by the blog page and agent markdown export. */
 export function BlogPostBody({ slug }: { slug: string }) {
+  if (
+    slug === HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_POST.slug
+  )
+    return <HowCoreweaveFinancesGpusOneContractOneLoanCompanyPostContent />;
   if (slug === WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_POST.slug)
     return <WhatHappensToYourValuationIfYouStopRaisingPostContent />;
   if (slug === WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_POST.slug)
