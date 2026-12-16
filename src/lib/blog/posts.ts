@@ -1171,6 +1171,53 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_POST: BlogPostMeta = {
   breadcrumbsTitle: "Meta Crux AI Google TPU Lease",
 };
 
+const HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_SLUG =
+  "how-coreweave-finances-gpus-one-contract-one-loan-company";
+
+const HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_DATE =
+  "2026-12-16";
+
+const HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_H2_TEXTS = [
+  "What changed between CoreWeave's first loan and its latest?",
+  "Is the low rate about CoreWeave or about the loan?",
+  "What does a loan lean on, if not on CoreWeave?",
+  "Does the parent stand behind each loan?",
+  "Who is the payer behind each loan?",
+  "What does a lower credit spread give up?",
+  "Where does DDTL 4.5 stand today?",
+  "How does this differ from the deals we have covered?",
+  "What can a software CEO take from this?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_HEADINGS: BlogHeading[] =
+  HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_H2_TEXTS.map(
+    (text) => ({
+      id: slugifyHeading(text),
+      text,
+    }),
+  );
+
+export const HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_POST: BlogPostMeta =
+  {
+    slug: HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_SLUG,
+    metaTitle: "Why CoreWeave's GPU Loan Rates Vary, Explained",
+    h1: "Why Does CoreWeave Pay So Differently on Its GPU Loans?",
+    description:
+      "CoreWeave paid 962 basis points over SOFR in 2023 and 225 in 2026. See why we think the payer behind a loan sets its rate.",
+    category: "Growth capital",
+    date: HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_DATE,
+    updated: HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage:
+      "/blog/featured-how-coreweave-finances-gpus-one-contract-one-loan-company-hero.jpg",
+    ogImage: `/og/blog-${HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_SLUG}.jpg`,
+    breadcrumbsTitle: "CoreWeave GPU Loan Rates",
+  };
+
 const WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_SLUG =
   "what-happens-to-your-valuation-if-you-stop-raising";
 
@@ -2767,6 +2814,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_POST,
   WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_POST,
   WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_POST,
   HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_POST,
@@ -2916,6 +2964,10 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_HEADINGS;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_HEADINGS;
+  if (
+    slug === HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_SLUG
+  )
+    return HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_HEADINGS;
   if (slug === WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_SLUG)
     return WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_HEADINGS;
   if (slug === WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_SLUG)
@@ -3050,6 +3102,10 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return GOVERNMENT_CONTRACT_TYPE_CASH_GAP_JSON_LD;
   if (slug === SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_SLUG)
     return SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_JSON_LD;
+  if (
+    slug === HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_SLUG
+  )
+    return HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_JSON_LD;
   if (slug === WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_SLUG)
     return WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_JSON_LD;
   if (slug === WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_SLUG)
@@ -6029,6 +6085,78 @@ export const AMAZON_BLACKSTONE_DATA_CENTER_SALE_LEASEBACK_JOINT_VENTURE_JSON_LD 
     },
   ],
 } as const;
+
+export const HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_FAQ: FaqItem[] =
+  [
+    {
+      question: "What did CoreWeave pay on its first numbered GPU loan?",
+      answer:
+        "CoreWeave's December slide puts DDTL 1.0, signed in 2023, at SOFR + 962 bps. That is a credit spread over SOFR, not a full interest rate.",
+    },
+    {
+      question: "Why do the rates differ across loans?",
+      answer:
+        "CoreWeave's filings do not say. Its slide labels some loans investment grade and says the DDTL 5.5 collateral pool includes customers below investment grade. Bloomberg reported that the May and July loans paid more because their customers were unrated or rated below Meta.",
+    },
+    {
+      question: "Does CoreWeave guarantee these loans?",
+      answer:
+        "For most, yes. On DDTL 3.0 the guarantee covers one of its two borrowers, and on DDTL 4.0 and DDTL 4.5 it covers only specified bad acts.",
+    },
+    {
+      question: "Who is the customer?",
+      answer:
+        "CoreWeave's filings do not say which customer stands behind these loans. Fitch says DDTL 4.0 is backed by cash flow payable by Meta, and Fitch and Bloomberg say Meta is also the customer behind DDTL 4.5.",
+    },
+    {
+      question: "Has DDTL 4.5 reached closing?",
+      answer:
+        "Yes. A CoreWeave subsidiary entered into the DDTL 4.5 credit agreement on December 11, 2026, and CoreWeave reported it in a filing on December 14, 2026. The loan is priced at SOFR + 300 bps, draws are available until September 30, 2027, and it matures on December 11, 2032.",
+    },
+    {
+      question: "What period does this post cover?",
+      answer: "Filings, releases and reports through December 14, 2026.",
+    },
+  ];
+
+export const HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_JSON_LD =
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline: "Why CoreWeave's GPU Loan Rates Vary, Explained",
+        description:
+          "CoreWeave paid 962 basis points over SOFR in 2023 and 225 in 2026. See why we think the payer behind a loan sets its rate.",
+        author: {
+          "@type": "Person",
+          name: "Domenic Giovanzana",
+          jobTitle: "Founder and General Partner",
+        },
+        datePublished: "2026-12-16",
+        publisher: {
+          "@type": "Organization",
+          name: "Lambda Capital",
+          url: "https://www.lambdavp.com",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        datePublished: "2026-12-16",
+        mainEntity:
+          HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_FAQ.map(
+            (item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: item.answer,
+              },
+            }),
+          ),
+      },
+    ],
+  } as const;
 
 export const COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_FAQ: FaqItem[] = [
   {
