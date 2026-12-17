@@ -1,16 +1,20 @@
 import type { Metadata } from "next";
 import AboutPage from "./AboutPage";
+import { aboutMetaDescription } from "@/lib/agent/about-copy";
 
 export const metadata: Metadata = {
   title: "About | Lambda Capital",
-  description:
-    "Lambda Capital is a permanent capital holding company. We buy and build profitable niche software businesses with patient capital and operator-first execution.",
+  description: aboutMetaDescription,
   alternates: { canonical: "/about" },
   openGraph: {
     title: "About | Lambda Capital",
-    description:
-      "Lambda Capital is a permanent capital holding company. We buy and build profitable niche software businesses with patient capital and operator-first execution.",
+    description: aboutMetaDescription,
     url: "/about",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About | Lambda Capital",
+    description: aboutMetaDescription,
   },
 };
 

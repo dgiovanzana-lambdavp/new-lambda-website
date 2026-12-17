@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   description:
     "Lambda Capital is a permanent capital holding company investing in vertical market technology that strengthens national security and core sectors of the economy.",
   keywords:
-    "permanent capital, vertical SaaS, govtech, compliance technology, financial services technology, national security, investment",
+    "permanent capital, growth capital, vertical SaaS, govtech, compliance technology, financial services technology, national security, investment",
   authors: [{ name: "Lambda Capital" }],
   creator: "Lambda Capital",
   publisher: "Lambda Capital",
