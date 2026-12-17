@@ -4,9 +4,12 @@ import Link from "next/link";
 import TableWrap from "./TableWrap";
 import Faq from "./Faq";
 import {
+  OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST,
   WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_FAQ,
   WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_HEADINGS,
   WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_POST,
+  WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST,
+  WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_POST,
 } from "@/lib/blog/posts";
 
 const H = Object.fromEntries(
@@ -258,6 +261,24 @@ export default function WhatIfYourExistingInvestorsDontFollowOnPostContent() {
       </p>
       <h2 id={H["Frequently asked questions"]}>Frequently asked questions</h2>
       <Faq items={WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_FAQ} />
+      <h2 id={H["Related reading"]}>Related reading</h2>
+      <ul>
+        <li>
+          <Link href={`/blog/${WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_POST.slug}`}>
+            Why venture rounds take longer
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST.slug}`}>
+            Investors if venture funds won't
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST.slug}`}>
+            Options if you can't raise your next round
+          </Link>
+        </li>
+      </ul>
       <p>
         <em>
           This post is general education, not financial, legal, accounting, or tax advice.

@@ -3,9 +3,14 @@ import FounderCtaBlock from "./FounderCtaBlock";
 import Link from "next/link";
 import TableWrap from "./TableWrap";
 import Faq from "./Faq";
-import {GOVTECH_POST,
+import {
+  GOVTECH_POST,
+  INVOICE_ACCEPTANCE_POST,
   PROMPT_PAYMENT_FAQ,
-  PROMPT_PAYMENT_HEADINGS, PROMPT_PAYMENT_POST} from "@/lib/blog/posts";
+  PROMPT_PAYMENT_HEADINGS,
+  PROMPT_PAYMENT_POST,
+  UPFRONT_PAYMENT_POST,
+} from "@/lib/blog/posts";
 
 const H = Object.fromEntries(
   PROMPT_PAYMENT_HEADINGS.map((h) => [h.text, h.id]),
@@ -545,6 +550,25 @@ export default function PromptPaymentPostContent() {
       <h2 id={H["Frequently asked questions"]}>Frequently asked questions</h2>
       <Faq items={PROMPT_PAYMENT_FAQ} />
 
+
+      <h2 id={H["Related reading"]}>Related reading</h2>
+      <ul>
+        <li>
+          <Link href={`/blog/${GOVTECH_POST.slug}`}>
+            Government contract financing for software companies
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${UPFRONT_PAYMENT_POST.slug}`}>
+            Government SaaS upfront payment
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${INVOICE_ACCEPTANCE_POST.slug}`}>
+            Government invoice acceptance and payment
+          </Link>
+        </li>
+      </ul>
       
       <FounderCtaBlock position="bottom" postSlug={PROMPT_PAYMENT_POST.slug} />
 
