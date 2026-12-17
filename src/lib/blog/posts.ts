@@ -1218,6 +1218,51 @@ export const HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_POST: Blo
     breadcrumbsTitle: "CoreWeave GPU Loan Rates",
   };
 
+const WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_SLUG =
+  "what-happens-if-you-dont-get-all-the-funding-you-asked-for";
+
+const WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_DATE =
+  "2026-12-17";
+
+const WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_H2_TEXTS = [
+  "The direct answer",
+  "What does it mean if you don't get all the funding you asked for?",
+  "Is it common not to get all the funding you asked for?",
+  "Is not getting all the funding you asked for a verdict on your company?",
+  "What can you still choose if the funding you asked for is not all coming?",
+  "What should you work out first if you don't get all the funding you asked for?",
+  "What is the next step if you want capital to keep growing?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_HEADINGS: BlogHeading[] =
+  WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_H2_TEXTS.map(
+    (text) => ({
+      id: slugifyHeading(text),
+      text,
+    }),
+  );
+
+export const WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_POST: BlogPostMeta =
+  {
+    slug: WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_SLUG,
+    metaTitle:
+      "What Happens If You Don't Get All the Funding You Asked For?",
+    h1: "What Happens If You Don't Get All the Funding You Asked For?",
+    description:
+      "Many small businesses did not get all the funding they asked for. See what that does and does not mean for your company.",
+    category: "Growth capital",
+    date: WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_DATE,
+    updated: WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage:
+      "/blog/featured-what-happens-if-you-dont-get-all-the-funding-you-asked-for-hero.jpg",
+    ogImage: `/og/blog-${WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_SLUG}.jpg`,
+    breadcrumbsTitle: "Don't Get All the Funding You Asked For",
+  };
+
 const WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_SLUG =
   "what-happens-to-your-valuation-if-you-stop-raising";
 
@@ -2814,6 +2859,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_POST,
   HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_POST,
   WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_POST,
   WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_POST,
@@ -2968,6 +3014,10 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     slug === HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_SLUG
   )
     return HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_HEADINGS;
+  if (
+    slug === WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_SLUG
+  )
+    return WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_HEADINGS;
   if (slug === WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_SLUG)
     return WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_HEADINGS;
   if (slug === WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_SLUG)
@@ -3106,6 +3156,10 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     slug === HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_SLUG
   )
     return HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_JSON_LD;
+  if (
+    slug === WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_SLUG
+  )
+    return WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_JSON_LD;
   if (slug === WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_SLUG)
     return WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_JSON_LD;
   if (slug === WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_SLUG)
@@ -5426,6 +5480,83 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
     },
   ],
 } as const;
+
+export const WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_FAQ: FaqItem[] =
+  [
+    {
+      question:
+        "What does it mean if you don't get all the funding you asked for?",
+      answer:
+        "It means the money you set out to raise did not all come in. That can be part of it, or none of it.",
+    },
+    {
+      question: "Is it common not to get all the funding you asked for?",
+      answer:
+        "An SEC staff report looks at small businesses that sought funding in 2024. It says many did not receive all of the funding they requested. That is about small businesses in general.",
+    },
+    {
+      question:
+        "Is not getting all the funding you asked for a verdict on your company?",
+      answer:
+        "No. The report describes many small businesses. It says nothing about why any one company fell short.",
+    },
+    {
+      question:
+        "What can you still choose if the funding you asked for is not all coming?",
+      answer:
+        "You can still choose how to fund the company and its growth.",
+    },
+    {
+      question:
+        "What should you work out first if you don't get all the funding you asked for?",
+      answer:
+        "Write down how much funding you asked for and how much came in. Read your company papers with your lawyer and your board. List the places money for the company can come from.",
+    },
+    {
+      question: "Who offers growth capital to venture backed software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_JSON_LD =
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline:
+          "What Happens If You Don't Get All the Funding You Asked For?",
+        description:
+          "Many small businesses did not get all the funding they asked for. See what that does and does not mean for your company.",
+        author: {
+          "@type": "Person",
+          name: "Domenic Giovanzana",
+          jobTitle: "Founder and General Partner",
+        },
+        datePublished: "2026-12-17",
+        publisher: {
+          "@type": "Organization",
+          name: "Lambda Capital",
+          url: "https://www.lambdavp.com",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity:
+          WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_FAQ.map(
+            (item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: item.answer,
+              },
+            }),
+          ),
+      },
+    ],
+  } as const;
 
 export const WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_FAQ: FaqItem[] =
   [
