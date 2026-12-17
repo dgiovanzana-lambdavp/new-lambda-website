@@ -1642,7 +1642,7 @@ export const COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_POST: BlogPostMeta = {
   metaTitle: "CoreWeave's New GPU Loan and Its Ratings, Explained",
   h1: "Why Does CoreWeave's New GPU Loan Carry a Lower Rate Than Its Bonds?",
   description:
-    "CoreWeave plans a GPU loan of about $4.3 billion. Fitch expects to rate it well above CoreWeave itself. Here is what backs it.",
+    "CoreWeave's GPU loan of $4.347 billion has reached closing. Fitch rated it A minus, well above CoreWeave itself. Here is what backs it.",
   category: "Growth capital",
   date: COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_DATE,
   updated: COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_DATE,
@@ -6162,7 +6162,7 @@ export const COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_FAQ: FaqItem[] = [
   {
     question: "What is DDTL 4.5?",
     answer:
-      "It is the name CoreWeave's December 7 filing gives a new loan it is in the process of entering into. The filing says up to about $4.3 billion. Fitch lists about $4.33 billion on its entity page. Bloomberg says $4.4 billion.",
+      "It is the name CoreWeave gives a loan that a CoreWeave subsidiary entered into on December 11, 2026. CoreWeave's December 14 filing puts the facility at $4.347 billion, and its December 14 release puts it at $4.3 billion.",
   },
   {
     question: "Who is the customer?",
@@ -6172,12 +6172,12 @@ export const COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_FAQ: FaqItem[] = [
   {
     question: "Has the loan reached closing?",
     answer:
-      "CoreWeave's filings do not show that as of December 8, 2026. The loan is priced, per Bloomberg. The December 7 filing says CoreWeave is still entering into it.",
+      "Yes. A CoreWeave subsidiary entered into the DDTL 4.5 credit agreement on December 11, 2026, and CoreWeave reported it in a filing on December 14, 2026. The loan is priced at SOFR + 300 bps, draws are available until September 30, 2027, and it matures on December 11, 2032.",
   },
   {
     question: "What ratings did it get?",
     answer:
-      "Fitch gives it an expected rating of A minus, which is not final. Bloomberg, citing a Moody's report, said it got Baa1 and did not say if that is final.",
+      "CoreWeave's December 14 release says the loan received ratings of A minus by Fitch and Baa1 by Moody's.",
   },
   {
     question: "Why is the rate lower than CoreWeave's bond yield?",
@@ -6186,7 +6186,7 @@ export const COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_FAQ: FaqItem[] = [
   },
   {
     question: "What period does this post cover?",
-    answer: "Filings and reports through December 8, 2026.",
+    answer: "Filings and reports through December 14, 2026.",
   },
 ];
 
@@ -6197,7 +6197,7 @@ export const COREWEAVE_GPU_LOAN_SPV_LOWER_RATE_THAN_BONDS_JSON_LD = {
       "@type": "Article",
       headline: "CoreWeave's New GPU Loan and Its Ratings, Explained",
       description:
-        "CoreWeave plans a GPU loan of about $4.3 billion. Fitch expects to rate it well above CoreWeave itself. Here is what backs it.",
+        "CoreWeave's GPU loan of $4.347 billion has reached closing. Fitch rated it A minus, well above CoreWeave itself. Here is what backs it.",
       author: {
         "@type": "Person",
         name: "Domenic Giovanzana",

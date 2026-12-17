@@ -26,10 +26,11 @@ export default function CoreWeaveGpuLoanSpvLowerRateThanBondsPostContent() {
         <strong>Bottom line for founders</strong>
       </p>
       <p>
-        CoreWeave plans a new loan through one or more companies it owns in full.
-        Its December 7 filing says the loan is up to about $4.3 billion. Fitch
-        and Bloomberg say the customer is Meta. Fitch expects to rate the loan six
-        notches above CoreWeave itself.
+        CoreWeave&apos;s new loan through a company it owns has reached closing.
+        CoreWeave&apos;s December 14 filing puts the loan at $4.347 billion.
+        Fitch and Bloomberg say the customer is Meta. CoreWeave&apos;s December 14
+        release says Fitch rated the loan A minus. The Fitch rating is six notches
+        above Fitch&apos;s grade for CoreWeave itself.
       </p>
       <p>
         <em>By Domenic Giovanzana, Founder and General Partner</em>
@@ -40,8 +41,9 @@ export default function CoreWeaveGpuLoanSpvLowerRateThanBondsPostContent() {
         </p>
         <ul>
           <li>
-            CoreWeave&apos;s December 7 filing says it is in the process of
-            entering into a new loan called DDTL 4.5, up to about $4.3 billion.
+            A CoreWeave subsidiary entered into a new loan called DDTL 4.5 on
+            December 11, 2026, and CoreWeave&apos;s December 14 filing puts it at
+            $4.347 billion.
           </li>
           <li>
             Fitch and Bloomberg say the customer is Meta and that about 60,000
@@ -94,10 +96,11 @@ export default function CoreWeaveGpuLoanSpvLowerRateThanBondsPostContent() {
         rate or a rating, or name the loan providers or the GPUs.
       </p>
       <p>
-        On timing, Bloomberg says the loan is priced, while the filing says
-        CoreWeave is still entering into it. CoreWeave&apos;s filings do not show
-        that it has reached closing, and the plan for the money depends on final
-        papers.
+        The loan has since reached closing. On December 11, 2026, a CoreWeave
+        subsidiary entered into the credit agreement for the DDTL 4.5 Facility,
+        and CoreWeave reported it in a current report filed on December 14, 2026.
+        The borrower can take the money in one or more draws until September 30,
+        2027, and the loan matures on December 11, 2032.
       </p>
       <h2 id={H["What do Fitch and Bloomberg add?"]}>
         What do Fitch and Bloomberg add?
@@ -117,10 +120,14 @@ export default function CoreWeaveGpuLoanSpvLowerRateThanBondsPostContent() {
         double the loan and it went to more than 200 buyers.
       </p>
       <p>
-        The sources do not agree on size, and we do not pick one. The filing says
-        up to about $4.3 billion. Fitch says up to $4.5 billion in its summary
-        and about $4.33 billion on its entity page. Bloomberg says $4.4 billion
-        and also gives $4.35 billion in its text.
+        The current report puts the facility at $4.347 billion, and the credit
+        agreement sets the same amount as the total commitments. CoreWeave&apos;s
+        December 14 release puts it at $4.3 billion. Before signing, the filing
+        said up to about $4.3 billion, Fitch said up to $4.5 billion in its
+        summary and about $4.33 billion on its entity page, and Bloomberg said
+        $4.4 billion and also gave $4.35 billion in its text. The facility is
+        named DDTL 4.5, and the filings we read do not say why the name and the
+        size differ.
       </p>
       <h2 id={H["Why is the loan rated so far above CoreWeave?"]}>
         Why is the loan rated so far above CoreWeave?
@@ -168,20 +175,20 @@ export default function CoreWeaveGpuLoanSpvLowerRateThanBondsPostContent() {
             <tr>
               <td data-label="">New DDTL 4.5 loan</td>
               <td data-label="S&P">None found</td>
-              <td data-label="Moody's">Baa1, per Bloomberg</td>
-              <td data-label="Fitch">A minus, expected</td>
+              <td data-label="Moody's">Baa1, per CoreWeave&apos;s release</td>
+              <td data-label="Fitch">A minus</td>
             </tr>
           </tbody>
         </table>
       </TableWrap>
       <p>None found means we found no rating, not that none exists.</p>
       <p>
-        Fitch expects to rate the new loan A minus. That is six notches above
-        Fitch&apos;s BB minus for CoreWeave itself. Bloomberg, citing a
-        Moody&apos;s report, said the loan got Baa1, five steps above
-        Moody&apos;s grade for CoreWeave, and did not say if that is final.
-        Bloomberg puts the yield on CoreWeave&apos;s unsecured bonds near 15
-        percent, against the loan&apos;s yield near 7.4 percent.
+        CoreWeave&apos;s December 14 release says the new loan received ratings of
+        A minus by Fitch and Baa1 by Moody&apos;s. The Fitch rating is six notches
+        above Fitch&apos;s BB minus for CoreWeave itself. Bloomberg, citing a
+        Moody&apos;s report, had put the Baa1 five steps above Moody&apos;s grade
+        for CoreWeave. Bloomberg puts the yield on CoreWeave&apos;s unsecured bonds
+        near 15 percent, against the loan&apos;s yield near 7.4 percent.
       </p>
       <p>
         Four features of the loan stand out in Fitch&apos;s analysis. The customer
@@ -277,13 +284,13 @@ export default function CoreWeaveGpuLoanSpvLowerRateThanBondsPostContent() {
               <td data-label="Source">Quarterly report</td>
             </tr>
             <tr>
-              <td data-label="Loan">DDTL 4.5, planned</td>
+              <td data-label="Loan">DDTL 4.5</td>
               <td data-label="Rate">SOFR + 300 bps</td>
               <td data-label="Kind of rate">Floating rate</td>
               <td data-label="Source">Fitch</td>
             </tr>
             <tr>
-              <td data-label="Loan">DDTL 4.5, planned</td>
+              <td data-label="Loan">DDTL 4.5</td>
               <td data-label="Rate">Yield near 7.4 percent</td>
               <td data-label="Kind of rate">Yield based on current levels</td>
               <td data-label="Source">Bloomberg</td>
@@ -325,7 +332,16 @@ export default function CoreWeaveGpuLoanSpvLowerRateThanBondsPostContent() {
       <h2 id={H["What do the filings and reports not tell us?"]}>
         What do the filings and reports not tell us?
       </h2>
-      <p>A lot. We did not find the final signed terms, whether the loan has reached closing, or final ratings. We also did not find the contract&apos;s value, the price per GPU, the loan providers, or the report Bloomberg cited for Baa1. The filing is silent on any parent guarantee for this loan. We cover filings and reports through December 8, 2026.</p>
+      <p>
+        We did not find the contract&apos;s value, the price per GPU, or the
+        report Bloomberg cited for Baa1. On the parent&apos;s role, CoreWeave&apos;s
+        December 14 current report says the loan&apos;s obligations are{" "}
+        <em>
+          &quot;guaranteed by the Parent on a limited recourse basis for specified
+          &ldquo;bad acts&rdquo;&quot;
+        </em>
+        . We cover filings and reports through December 14, 2026.
+      </p>
       <h2 id={H["How does this connect to deals we have covered?"]}>
         How does this connect to deals we have covered?
       </h2>
