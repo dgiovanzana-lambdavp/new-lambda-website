@@ -46,6 +46,7 @@ import WhatDoesADownRoundDoToYourOwnershipPostContent from "@/components/blog/Wh
 import WhatHappensToASafeIfYouNeverRaiseAnotherRoundPostContent from "@/components/blog/WhatHappensToASafeIfYouNeverRaiseAnotherRoundPostContent";
 import WhatHappensToPreferredStockIfYouStopRaisingPostContent from "@/components/blog/WhatHappensToPreferredStockIfYouStopRaisingPostContent";
 import HowCoreweaveFinancesGpusOneContractOneLoanCompanyPostContent from "@/components/blog/HowCoreweaveFinancesGpusOneContractOneLoanCompanyPostContent";
+import NvidiaRevenueSharingCloudProvidersAiFinancingPostContent from "@/components/blog/NvidiaRevenueSharingCloudProvidersAiFinancingPostContent";
 import WhatIfYouAreStillGrowingAndTheNextVentureRoundIsNotComingPostContent from "@/components/blog/WhatIfYouAreStillGrowingAndTheNextVentureRoundIsNotComingPostContent";
 import WhatHappensIfYouDontGetAllTheFundingYouAskedForPostContent from "@/components/blog/WhatHappensIfYouDontGetAllTheFundingYouAskedForPostContent";
 import WhatHappensToYourValuationIfYouStopRaisingPostContent from "@/components/blog/WhatHappensToYourValuationIfYouStopRaisingPostContent";
@@ -85,6 +86,7 @@ import {
   WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_POST,
   WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_POST,
   WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST,
+  NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST,
   WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_POST,
   WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_POST,
   HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_POST,
@@ -143,6 +145,11 @@ import {
 
 /** Article body only (no chrome). Shared by the blog page and agent markdown export. */
 export function BlogPostBody({ slug }: { slug: string }) {
+  if (
+    slug ===
+    NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST.slug
+  )
+    return <NvidiaRevenueSharingCloudProvidersAiFinancingPostContent />;
   if (
     slug ===
     WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_POST.slug

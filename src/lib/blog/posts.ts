@@ -1218,6 +1218,51 @@ export const HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_POST: Blo
     breadcrumbsTitle: "CoreWeave GPU Loan Rates",
   };
 
+const NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_SLUG =
+  "nvidia-revenue-sharing-cloud-providers-ai-financing";
+
+const NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_DATE =
+  "2026-12-18";
+
+const NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_H2_TEXTS = [
+  "What is Nvidia proposing to cloud providers?",
+  "Who owns the servers today, and why does that matter for financing?",
+  "Can a cloud provider pledge servers it does not own?",
+  "Who gets paid first from each rented hour?",
+  "Will every cloud provider finance AI the same way?",
+  "What happens if GPU rental prices fall?",
+  "How does this differ from Nvidia's July revenue sharing model?",
+  "What can a software CEO take from this?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_HEADINGS: BlogHeading[] =
+  NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST: BlogPostMeta =
+  {
+    slug: NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_SLUG,
+    metaTitle:
+      "Nvidia's Cloud Revenue Sharing and AI Financing, Explained",
+    h1: "What Does Nvidia Owning the Servers Mean for AI Buildout Financing?",
+    description:
+      "Bloomberg reported that Nvidia proposed keeping the servers cloud providers rent out and taking about the first $5 an hour. What that means for financing.",
+    category: "Growth capital",
+    date: NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_DATE,
+    updated: NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage:
+      "/blog/featured-nvidia-revenue-sharing-cloud-providers-ai-financing-hero.jpg",
+    ogImage: `/og/blog-${NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_SLUG}.jpg`,
+    breadcrumbsTitle: "Nvidia Cloud Revenue Sharing and AI Financing",
+  };
+
 const WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG =
   "what-if-you-are-still-growing-and-the-next-venture-round-is-not-coming";
 
@@ -2905,6 +2950,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST,
   WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_POST,
   WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_POST,
   HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_POST,
@@ -3061,6 +3107,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     slug === HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_SLUG
   )
     return HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_HEADINGS;
+  if (slug === NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_SLUG)
+    return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_HEADINGS;
   if (
     slug ===
     WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG
@@ -3208,6 +3256,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     slug === HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_SLUG
   )
     return HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_JSON_LD;
+  if (slug === NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_SLUG)
+    return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_JSON_LD;
   if (
     slug ===
     WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG
@@ -8430,6 +8480,83 @@ export const BIG_TECH_EQUITY_JSON_LD = {
           text: item.answer,
         },
       })),
+    },
+  ],
+} as const;
+
+export const NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_FAQ: FaqItem[] =
+  [
+    {
+      question:
+        "What is Nvidia's proposed revenue sharing model for cloud providers?",
+      answer:
+        "Bloomberg reported that Nvidia would keep ownership of servers outside the United States and share hourly GPU rental revenue with cloud providers that make multiyear commitments to use its Vera Rubin 200 chips.",
+    },
+    {
+      question: "Does Nvidia keep ownership of the servers?",
+      answer:
+        "That is Nvidia's plan for regional cloud providers. Jensen Huang told the House Permanent Select Committee on Intelligence on December 10, 2026 that Nvidia will keep ownership of the systems for their entire useful life.",
+    },
+    {
+      question: "How would the hourly revenue split work?",
+      answer:
+        "Bloomberg reported that Nvidia proposed keeping roughly the first $5 per GPU hour. The cloud provider would keep revenue above that up to about $8, and the two would split anything above $8. The ratio above $8 was not reported.",
+    },
+    {
+      question: "Can a cloud provider use these servers as collateral?",
+      answer:
+        "Likely not. The cloud provider would not own the servers, and analyst Stephen Sopko told TechTarget that operators would probably lose the ability to pledge the systems as collateral.",
+    },
+    {
+      question: "Is the proposal final?",
+      answer:
+        "No. Bloomberg reported that the terms are still being finalized and could change.",
+    },
+    {
+      question: "What period does this post cover?",
+      answer:
+        "Reports, filings and statements through December 17, 2026.",
+    },
+  ];
+
+/**
+ * Article + FAQPage JSON-LD from the draft @graph, pasted as-is.
+ * FAQ answers match the visible FAQ word for word.
+ */
+export const NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline:
+        "Nvidia's Cloud Revenue Sharing and AI Financing, Explained",
+      description:
+        "Bloomberg reported that Nvidia proposed keeping the servers cloud providers rent out and taking about the first $5 an hour. What that means for financing.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-18",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+      mainEntityOfPage:
+        "https://www.lambdavp.com/blog/nvidia-revenue-sharing-cloud-providers-ai-financing",
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity:
+        NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_FAQ.map((item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        })),
     },
   ],
 } as const;
