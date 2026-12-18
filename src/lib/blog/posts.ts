@@ -1218,6 +1218,52 @@ export const HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_POST: Blo
     breadcrumbsTitle: "CoreWeave GPU Loan Rates",
   };
 
+const WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG =
+  "what-if-you-are-still-growing-and-the-next-venture-round-is-not-coming";
+
+const WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_DATE =
+  "2026-12-18";
+
+const WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_H2_TEXTS =
+  [
+    "The direct answer",
+    "What does it mean if you are still growing and the next venture round is not coming?",
+    "What does the SEC staff report say about mature businesses and growth?",
+    "What does a later venture round often support?",
+    "What can you still choose if you are still growing and the next round is not coming?",
+    "What should you work out first if you are still growing and the next round is not coming?",
+    "What is the next step if you want capital to keep growing?",
+    "Frequently asked questions",
+    "About Lambda Capital",
+  ] as const;
+
+export const WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_HEADINGS: BlogHeading[] =
+  WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_H2_TEXTS.map(
+    (text) => ({
+      id: slugifyHeading(text),
+      text,
+    }),
+  );
+
+export const WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_POST: BlogPostMeta =
+  {
+    slug: WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG,
+    metaTitle: "Still Growing but the Next Venture Round Is Not Coming?",
+    h1: "What If You Are Still Growing and the Next Venture Round Is Not Coming?",
+    description:
+      "An SEC staff report says mature businesses are generally growing. See what you can still choose if the next venture round is not coming.",
+    category: "Growth capital",
+    date: WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_DATE,
+    updated:
+      WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage:
+      "/blog/featured-what-if-you-are-still-growing-and-the-next-venture-round-is-not-coming-hero.jpg",
+    ogImage: `/og/blog-${WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG}.jpg`,
+    breadcrumbsTitle: "Still Growing, Next Round Not Coming",
+  };
+
 const WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_SLUG =
   "what-happens-if-you-dont-get-all-the-funding-you-asked-for";
 
@@ -2859,6 +2905,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_POST,
   WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_POST,
   HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_POST,
   WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_POST,
@@ -3015,6 +3062,11 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
   )
     return HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_HEADINGS;
   if (
+    slug ===
+    WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG
+  )
+    return WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_HEADINGS;
+  if (
     slug === WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_SLUG
   )
     return WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_HEADINGS;
@@ -3156,6 +3208,11 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     slug === HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_SLUG
   )
     return HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_JSON_LD;
+  if (
+    slug ===
+    WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG
+  )
+    return WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_JSON_LD;
   if (
     slug === WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_SLUG
   )
@@ -5480,6 +5537,82 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
     },
   ],
 } as const;
+
+export const WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_FAQ: FaqItem[] =
+  [
+    {
+      question:
+        "What does it mean if you are still growing and the next venture round is not coming?",
+      answer:
+        "It means the business keeps growing. But the next venture round you expected is not coming. Growth and that round are not the same thing.",
+    },
+    {
+      question:
+        "What does the SEC staff report say about mature businesses and growth?",
+      answer:
+        "It says mature and later stage businesses are generally growing. They are looking for larger amounts of capital.",
+    },
+    {
+      question: "What does a later venture round often support?",
+      answer:
+        "An SEC staff glossary says Series C often supports companies optimizing operations before a future public offering. It says often, not always.",
+    },
+    {
+      question:
+        "What can you still choose if you are still growing and the next round is not coming?",
+      answer: "You can still choose how to fund that growth.",
+    },
+    {
+      question:
+        "What should you work out first if you are still growing and the next round is not coming?",
+      answer:
+        "Write down the growth you want to fund, in plain words. Read your company papers with your lawyer and your board. List the places money for the company can come from.",
+    },
+    {
+      question: "Who offers growth capital to venture backed software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_JSON_LD =
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline:
+          "What If You Are Still Growing and the Next Venture Round Is Not Coming?",
+        description:
+          "An SEC staff report says mature businesses are generally growing. See what you can still choose if the next venture round is not coming.",
+        author: {
+          "@type": "Person",
+          name: "Domenic Giovanzana",
+          jobTitle: "Founder and General Partner",
+        },
+        datePublished: "2026-12-18",
+        publisher: {
+          "@type": "Organization",
+          name: "Lambda Capital",
+          url: "https://www.lambdavp.com",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity:
+          WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_FAQ.map(
+            (item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: item.answer,
+              },
+            }),
+          ),
+      },
+    ],
+  } as const;
 
 export const WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_FAQ: FaqItem[] =
   [
