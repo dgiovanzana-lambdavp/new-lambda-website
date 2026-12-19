@@ -1263,6 +1263,52 @@ export const NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST: BlogPostM
     breadcrumbsTitle: "Nvidia Cloud Revenue Sharing and AI Financing",
   };
 
+const WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG =
+  "what-if-you-have-customers-and-the-next-venture-round-is-not-coming";
+
+const WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_DATE =
+  "2026-12-19";
+
+const WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_H2_TEXTS =
+  [
+    "The direct answer",
+    "What does it mean if you have customers and the next venture round is not coming?",
+    "What does an SEC staff glossary say Series A often supports?",
+    "What may capital in a seed round be used for?",
+    "What can you still choose if you have customers and the next round is not coming?",
+    "What should you work out first if you have customers and the next round is not coming?",
+    "What is the next step if you want capital to keep growing?",
+    "Frequently asked questions",
+    "About Lambda Capital",
+  ] as const;
+
+export const WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_HEADINGS: BlogHeading[] =
+  WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_H2_TEXTS.map(
+    (text) => ({
+      id: slugifyHeading(text),
+      text,
+    }),
+  );
+
+export const WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_POST: BlogPostMeta =
+  {
+    slug: WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG,
+    metaTitle: "Customers but the Next Venture Round Is Not Coming?",
+    h1: "What If You Have Customers and the Next Venture Round Is Not Coming?",
+    description:
+      "Having customers is not the same as having the next venture round. See what an SEC staff glossary says Series A often supports.",
+    category: "Growth capital",
+    date: WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_DATE,
+    updated:
+      WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage:
+      "/blog/featured-what-if-you-have-customers-and-the-next-venture-round-is-not-coming-hero.jpg",
+    ogImage: `/og/blog-${WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG}.jpg`,
+    breadcrumbsTitle: "Customers, Next Round Not Coming",
+  };
+
 const WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG =
   "what-if-you-are-still-growing-and-the-next-venture-round-is-not-coming";
 
@@ -2950,6 +2996,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_POST,
   NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST,
   WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_POST,
   WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_POST,
@@ -3111,6 +3158,11 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_HEADINGS;
   if (
     slug ===
+    WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG
+  )
+    return WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_HEADINGS;
+  if (
+    slug ===
     WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG
   )
     return WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_HEADINGS;
@@ -3258,6 +3310,11 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_JSON_LD;
   if (slug === NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_SLUG)
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_JSON_LD;
+  if (
+    slug ===
+    WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG
+  )
+    return WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_JSON_LD;
   if (
     slug ===
     WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG
@@ -5587,6 +5644,82 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
     },
   ],
 } as const;
+
+export const WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_FAQ: FaqItem[] =
+  [
+    {
+      question:
+        "What does it mean if you have customers and the next venture round is not coming?",
+      answer:
+        "It means people or organizations buy your product or service, but the next venture round you expected is not coming. Your customers and that round are two different things.",
+    },
+    {
+      question:
+        "What does an SEC staff glossary say Series A often supports?",
+      answer:
+        "An SEC staff glossary says Series A often supports a company with an initial customer base and proof of concept. It says often, not always.",
+    },
+    {
+      question: "What may capital in a seed round be used for?",
+      answer:
+        "The same glossary says capital in a seed round may be used for product development and market research. It says may, not always.",
+    },
+    {
+      question:
+        "What can you still choose if you have customers and the next round is not coming?",
+      answer: "You can still choose how to fund growth.",
+    },
+    {
+      question:
+        "What should you work out first if you have customers and the next round is not coming?",
+      answer:
+        "Write down who your customers are and what they buy. Read your company papers with your lawyer and your board. List the places money for the company can come from.",
+    },
+    {
+      question: "Who offers growth capital to venture backed software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_JSON_LD =
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline:
+          "What If You Have Customers and the Next Venture Round Is Not Coming?",
+        description:
+          "Having customers is not the same as having the next venture round. See what an SEC staff glossary says Series A often supports.",
+        author: {
+          "@type": "Person",
+          name: "Domenic Giovanzana",
+          jobTitle: "Founder and General Partner",
+        },
+        datePublished: "2026-12-19",
+        publisher: {
+          "@type": "Organization",
+          name: "Lambda Capital",
+          url: "https://www.lambdavp.com",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity:
+          WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_FAQ.map(
+            (item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: item.answer,
+              },
+            }),
+          ),
+      },
+    ],
+  } as const;
 
 export const WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_FAQ: FaqItem[] =
   [
