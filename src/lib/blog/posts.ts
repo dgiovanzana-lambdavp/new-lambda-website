@@ -1263,6 +1263,51 @@ export const NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST: BlogPostM
     breadcrumbsTitle: "Nvidia Cloud Revenue Sharing and AI Financing",
   };
 
+const HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_SLUG =
+  "how-do-you-keep-growing-if-your-company-is-years-old-and-venture-rounds-stop";
+
+const HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_DATE =
+  "2026-12-20";
+
+const HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_H2_TEXTS =
+  [
+    "The direct answer",
+    "What does it mean if your company is years old and venture rounds stop?",
+    "What does an SEC staff report say about the age of companies raising a later venture round?",
+    "What does an SEC staff resource say about VC funds and a company's growth life cycle?",
+    "What can you still choose if your company is years old and venture rounds stop?",
+    "What should you work out first if your company is years old and venture rounds stop?",
+    "What is the next step if you want capital to keep growing?",
+    "Frequently asked questions",
+    "About Lambda Capital",
+  ] as const;
+
+export const HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_HEADINGS: BlogHeading[] =
+  HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_H2_TEXTS.map(
+    (text) => ({
+      id: slugifyHeading(text),
+      text,
+    }),
+  );
+
+export const HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_POST: BlogPostMeta =
+  {
+    slug: HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_SLUG,
+    metaTitle: "Years Old and Venture Rounds Stop? How to Keep Growing",
+    h1: "How Do You Keep Growing If Your Company Is Years Old and Venture Rounds Stop?",
+    description:
+      "Companies raising a later venture round can be years old. Your company's age and the next venture round are separate questions.",
+    category: "Growth capital",
+    date: HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_DATE,
+    updated:
+      HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage: `/blog/featured-${HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_SLUG}-hero.jpg`,
+    ogImage: `/og/blog-${HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_SLUG}.jpg`,
+    breadcrumbsTitle: "Years Old, Venture Rounds Stop",
+  };
+
 const WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG =
   "what-if-you-have-customers-and-the-next-venture-round-is-not-coming";
 
@@ -2996,6 +3041,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_POST,
   WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_POST,
   NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST,
   WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_POST,
@@ -3158,6 +3204,11 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_HEADINGS;
   if (
     slug ===
+    HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_SLUG
+  )
+    return HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_HEADINGS;
+  if (
+    slug ===
     WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG
   )
     return WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_HEADINGS;
@@ -3310,6 +3361,11 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_JSON_LD;
   if (slug === NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_SLUG)
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_JSON_LD;
+  if (
+    slug ===
+    HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_SLUG
+  )
+    return HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_JSON_LD;
   if (
     slug ===
     WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_SLUG
@@ -5644,6 +5700,84 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
     },
   ],
 } as const;
+
+export const HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_FAQ: FaqItem[] =
+  [
+    {
+      question:
+        "What does it mean if your company is years old and venture rounds stop?",
+      answer:
+        "It means your company has been in business for a number of years, and venture rounds have stopped. How long you have been in business and the next venture round are two different things.",
+    },
+    {
+      question:
+        "What does an SEC staff report say about the age of companies raising a later venture round?",
+      answer:
+        "An SEC staff report says that in 2024, the median age of a company raising Series D+ reached 9.7 years. It gives one year, 2024.",
+    },
+    {
+      question:
+        "What does an SEC staff resource say about VC funds and a company's growth life cycle?",
+      answer:
+        "An SEC staff resource says VC funds invest in companies across their growth life cycle, from Series A through their public offering. That line describes where VC funds invest, not a path every company must take.",
+    },
+    {
+      question:
+        "How do you keep growing if your company is years old and venture rounds stop?",
+      answer:
+        "A company that is years old can keep growing when venture rounds stop. You can still choose how to fund growth.",
+    },
+    {
+      question:
+        "What should you work out first if your company is years old and venture rounds stop?",
+      answer:
+        "Write down the growth you want to fund, in plain words. Read your company papers with your lawyer and your board. List the places money for the company can come from.",
+    },
+    {
+      question: "Who offers growth capital to venture backed software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_JSON_LD =
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline:
+          "How Do You Keep Growing If Your Company Is Years Old and Venture Rounds Stop?",
+        description:
+          "Companies raising a later venture round can be years old. Your company's age and the next venture round are separate questions.",
+        author: {
+          "@type": "Person",
+          name: "Domenic Giovanzana",
+          jobTitle: "Founder and General Partner",
+        },
+        datePublished: "2026-12-20",
+        publisher: {
+          "@type": "Organization",
+          name: "Lambda Capital",
+          url: "https://www.lambdavp.com",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity:
+          HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_FAQ.map(
+            (item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: item.answer,
+              },
+            }),
+          ),
+      },
+    ],
+  } as const;
 
 export const WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_FAQ: FaqItem[] =
   [
