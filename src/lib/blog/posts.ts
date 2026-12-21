@@ -1263,6 +1263,46 @@ export const NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST: BlogPostM
     breadcrumbsTitle: "Nvidia Cloud Revenue Sharing and AI Financing",
   };
 
+const DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_SLUG =
+  "do-bigger-venture-deals-change-how-you-fund-growth";
+
+const DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_DATE = "2026-12-21";
+
+const DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_H2_TEXTS = [
+  "The direct answer",
+  "Do bigger venture deals change how you fund growth?",
+  "What does an SEC staff report say about venture deal sizes?",
+  "Does a market of bigger venture deals say anything about your company?",
+  "What can you still choose if venture deals are getting bigger?",
+  "What should you work out first if venture deals are getting bigger?",
+  "What is the next step if you want capital to keep growing?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_HEADINGS: BlogHeading[] =
+  DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_POST: BlogPostMeta =
+  {
+    slug: DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_SLUG,
+    metaTitle: "Do Bigger Venture Deals Change How You Fund Growth?",
+    h1: "Do Bigger Venture Deals Change How You Fund Growth?",
+    description:
+      "An SEC staff report says deal sizes continued to increase across funding stages. Bigger venture deals in the market do not decide how a company funds growth.",
+    category: "Growth capital",
+    date: DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_DATE,
+    updated: DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage: `/blog/featured-${DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_SLUG}-hero.jpg`,
+    ogImage: `/og/blog-${DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_SLUG}.jpg`,
+    breadcrumbsTitle: "Bigger Venture Deals and Growth Funding",
+  };
+
 const HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_SLUG =
   "how-do-you-keep-growing-if-your-company-is-years-old-and-venture-rounds-stop";
 
@@ -3041,6 +3081,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_POST,
   HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_POST,
   WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_POST,
   NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST,
@@ -3202,6 +3243,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_HEADINGS;
   if (slug === NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_SLUG)
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_HEADINGS;
+  if (slug === DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_SLUG)
+    return DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_HEADINGS;
   if (
     slug ===
     HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_SLUG
@@ -3361,6 +3404,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_JSON_LD;
   if (slug === NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_SLUG)
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_JSON_LD;
+  if (slug === DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_SLUG)
+    return DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_JSON_LD;
   if (
     slug ===
     HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_SLUG
@@ -5697,6 +5742,77 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
           text: item.answer,
         },
       })),
+    },
+  ],
+} as const;
+
+export const DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_FAQ: FaqItem[] =
+  [
+    {
+      question: "Do bigger venture deals change how you fund growth?",
+      answer:
+        "No. How venture deals look across the market and how your company funds growth are separate questions.",
+    },
+    {
+      question: "What does an SEC staff report say about venture deal sizes?",
+      answer:
+        "An SEC staff report says that as deals became more concentrated, deal sizes continued to increase across funding stages.",
+    },
+    {
+      question:
+        "Does a market of bigger venture deals say anything about your company?",
+      answer:
+        "The report describes the venture market. It does not describe your company, and it does not say whether your next round will come.",
+    },
+    {
+      question: "What can you still choose if venture deals are getting bigger?",
+      answer: "You can still choose how to fund growth.",
+    },
+    {
+      question:
+        "What should you work out first if venture deals are getting bigger?",
+      answer:
+        "Write down the growth you want to fund. Read your company papers with your lawyer and your board. List the places money for the company can come from.",
+    },
+    {
+      question: "Who offers growth capital to venture backed software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Do Bigger Venture Deals Change How You Fund Growth?",
+      description:
+        "An SEC staff report says deal sizes continued to increase across funding stages. Bigger venture deals in the market do not decide how a company funds growth.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-21",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_FAQ.map(
+        (item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        }),
+      ),
     },
   ],
 } as const;
