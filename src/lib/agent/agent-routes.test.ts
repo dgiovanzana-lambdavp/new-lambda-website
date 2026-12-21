@@ -26,7 +26,7 @@ describe("agent artifacts", () => {
 
   it("serves key markdown paths", () => {
     expect(readMarkdownForPath("/")).toBeTruthy();
-    expect(readMarkdownForPath("/about")).toMatch(/Profitable Businesses/i);
+    expect(readMarkdownForPath("/about")).toMatch(/Growth Capital for Profitable Software Businesses/i);
     expect(readMarkdownForPath("/what-we-fund")).toMatch(/permanent capital holding company/i);
     expect(readMarkdownForPath("/blog")).toMatch(/Blog/);
     expect(readMarkdownForPath("/privacy")).toMatch(/Privacy Policy/i);
