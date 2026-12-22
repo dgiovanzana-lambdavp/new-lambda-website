@@ -1263,6 +1263,51 @@ export const NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST: BlogPostM
     breadcrumbsTitle: "Nvidia Cloud Revenue Sharing and AI Financing",
   };
 
+const ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_SLUG =
+  "are-down-rounds-at-record-high-levels-a-sign-about-your-company";
+
+const ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_DATE =
+  "2026-12-22";
+
+const ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_H2_TEXTS =
+  [
+    "The direct answer",
+    "Are down rounds at record high levels a sign about your company?",
+    "What does an SEC staff report say about down rounds?",
+    "Does a market of record high down rounds say anything about your company?",
+    "What can you still choose if down rounds are at record high levels?",
+    "What should you work out first if down rounds are at record high levels?",
+    "What is the next step if you want capital to keep growing?",
+    "Frequently asked questions",
+    "About Lambda Capital",
+  ] as const;
+
+export const ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_HEADINGS: BlogHeading[] =
+  ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_H2_TEXTS.map(
+    (text) => ({
+      id: slugifyHeading(text),
+      text,
+    }),
+  );
+
+export const ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_POST: BlogPostMeta =
+  {
+    slug: ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_SLUG,
+    metaTitle:
+      "Are Down Rounds at Record High Levels a Sign About Your Company?",
+    h1: "Are Down Rounds at Record High Levels a Sign About Your Company?",
+    description:
+      "An SEC staff report says down rounds reached record high levels. Record high down rounds in the market are not a sign about your company.",
+    category: "Growth capital",
+    date: ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_DATE,
+    updated: ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage: `/blog/featured-${ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_SLUG}-hero.jpg`,
+    ogImage: `/og/blog-${ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_SLUG}.jpg`,
+    breadcrumbsTitle: "Record High Down Rounds and Your Company",
+  };
+
 const DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_SLUG =
   "do-bigger-venture-deals-change-how-you-fund-growth";
 
@@ -3081,6 +3126,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_POST,
   DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_POST,
   HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_POST,
   WHAT_IF_YOU_HAVE_CUSTOMERS_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_POST,
@@ -3243,6 +3289,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_HEADINGS;
   if (slug === NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_SLUG)
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_HEADINGS;
+  if (slug === ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_SLUG)
+    return ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_HEADINGS;
   if (slug === DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_SLUG)
     return DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_HEADINGS;
   if (
@@ -3404,6 +3452,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_JSON_LD;
   if (slug === NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_SLUG)
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_JSON_LD;
+  if (slug === ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_SLUG)
+    return ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_JSON_LD;
   if (slug === DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_SLUG)
     return DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_JSON_LD;
   if (
@@ -5745,6 +5795,82 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
     },
   ],
 } as const;
+
+export const ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_FAQ: FaqItem[] =
+  [
+    {
+      question:
+        "Are down rounds at record high levels a sign about your company?",
+      answer:
+        "No. How common down rounds are across the market and what your company does next are separate questions.",
+    },
+    {
+      question: "What does an SEC staff report say about down rounds?",
+      answer:
+        "An SEC staff report says down rounds reached record high levels.",
+    },
+    {
+      question:
+        "Does a market of record high down rounds say anything about your company?",
+      answer:
+        "The report describes the venture market. It does not describe your company, and it does not say whether your next round will come.",
+    },
+    {
+      question:
+        "What can you still choose if down rounds are at record high levels?",
+      answer: "You can still choose how to fund growth.",
+    },
+    {
+      question:
+        "What should you work out first if down rounds are at record high levels?",
+      answer:
+        "Write down the growth you want to fund. Read your company papers with your lawyer and your board. List the places money for the company can come from.",
+    },
+    {
+      question: "Who offers growth capital to venture backed software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_JSON_LD =
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline:
+          "Are Down Rounds at Record High Levels a Sign About Your Company?",
+        description:
+          "An SEC staff report says down rounds reached record high levels. Record high down rounds in the market are not a sign about your company.",
+        author: {
+          "@type": "Person",
+          name: "Domenic Giovanzana",
+          jobTitle: "Founder and General Partner",
+        },
+        datePublished: "2026-12-22",
+        publisher: {
+          "@type": "Organization",
+          name: "Lambda Capital",
+          url: "https://www.lambdavp.com",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity:
+          ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_FAQ.map(
+            (item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: item.answer,
+              },
+            }),
+          ),
+      },
+    ],
+  } as const;
 
 export const DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_FAQ: FaqItem[] =
   [
