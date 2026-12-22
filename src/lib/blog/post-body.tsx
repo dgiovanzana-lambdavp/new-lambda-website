@@ -47,6 +47,7 @@ import WhatHappensToASafeIfYouNeverRaiseAnotherRoundPostContent from "@/componen
 import WhatHappensToPreferredStockIfYouStopRaisingPostContent from "@/components/blog/WhatHappensToPreferredStockIfYouStopRaisingPostContent";
 import HowCoreweaveFinancesGpusOneContractOneLoanCompanyPostContent from "@/components/blog/HowCoreweaveFinancesGpusOneContractOneLoanCompanyPostContent";
 import NvidiaRevenueSharingCloudProvidersAiFinancingPostContent from "@/components/blog/NvidiaRevenueSharingCloudProvidersAiFinancingPostContent";
+import AreDownRoundsAtRecordHighLevelsASignAboutYourCompanyPostContent from "@/components/blog/AreDownRoundsAtRecordHighLevelsASignAboutYourCompanyPostContent";
 import DoBiggerVentureDealsChangeHowYouFundGrowthPostContent from "@/components/blog/DoBiggerVentureDealsChangeHowYouFundGrowthPostContent";
 import HowDoYouKeepGrowingIfYourCompanyIsYearsOldAndVentureRoundsStopPostContent from "@/components/blog/HowDoYouKeepGrowingIfYourCompanyIsYearsOldAndVentureRoundsStopPostContent";
 import WhatIfYouHaveCustomersAndTheNextVentureRoundIsNotComingPostContent from "@/components/blog/WhatIfYouHaveCustomersAndTheNextVentureRoundIsNotComingPostContent";
@@ -94,6 +95,7 @@ import {
   WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_POST,
   WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_POST,
   HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_POST,
+  ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_POST,
   DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_POST,
   HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_POST,
   WHAT_HAPPENS_TO_YOUR_VALUATION_IF_YOU_STOP_RAISING_POST,
@@ -156,6 +158,13 @@ export function BlogPostBody({ slug }: { slug: string }) {
     NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST.slug
   )
     return <NvidiaRevenueSharingCloudProvidersAiFinancingPostContent />;
+  if (
+    slug ===
+    ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_POST.slug
+  )
+    return (
+      <AreDownRoundsAtRecordHighLevelsASignAboutYourCompanyPostContent />
+    );
   if (slug === DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_POST.slug)
     return <DoBiggerVentureDealsChangeHowYouFundGrowthPostContent />;
   if (
