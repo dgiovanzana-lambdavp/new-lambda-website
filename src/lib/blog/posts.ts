@@ -1263,6 +1263,48 @@ export const NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST: BlogPostM
     breadcrumbsTitle: "Nvidia Cloud Revenue Sharing and AI Financing",
   };
 
+const GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_SLUG =
+  "google-backstop-terawulf-fluidstack-data-center-notes";
+
+const GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_DATE =
+  "2026-12-23";
+
+const GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_H2_TEXTS = [
+  "What was happening at Lake Mariner between April and July 2026?",
+  "Who is on the hook, and from when?",
+  "What does Google's backstop promise?",
+  "What did Google get, and why is it pledged?",
+  "What switched on in July 2026?",
+  "How is this different from the deals we have covered?",
+  "What can a software CEO take from this?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_HEADINGS: BlogHeading[] =
+  GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_POST: BlogPostMeta =
+  {
+    slug: GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_SLUG,
+    metaTitle: "When Google's Backstop Starts at TeraWulf, Explained",
+    h1: "When Does Google's Backstop Switch On at TeraWulf's Lake Mariner?",
+    description:
+      "TeraWulf sold $3.2 billion of notes. Google's backstop on the Fluidstack leases starts lease by lease. See who stands behind the rent, and when.",
+    category: "Growth capital",
+    date: GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_DATE,
+    updated: GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage: `/blog/featured-${GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_SLUG}-hero.jpg`,
+    ogImage: `/og/blog-${GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_SLUG}.jpg`,
+    breadcrumbsTitle: "Google Backstop at TeraWulf Lake Mariner",
+  };
+
 const ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_SLUG =
   "are-down-rounds-at-record-high-levels-a-sign-about-your-company";
 
@@ -3126,6 +3168,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_POST,
   ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_POST,
   DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_POST,
   HOW_DO_YOU_KEEP_GROWING_IF_YOUR_COMPANY_IS_YEARS_OLD_AND_VENTURE_ROUNDS_STOP_POST,
@@ -3289,6 +3332,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_HEADINGS;
   if (slug === NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_SLUG)
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_HEADINGS;
+  if (slug === GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_SLUG)
+    return GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_HEADINGS;
   if (slug === ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_SLUG)
     return ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_HEADINGS;
   if (slug === DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_SLUG)
@@ -3452,6 +3497,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_JSON_LD;
   if (slug === NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_SLUG)
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_JSON_LD;
+  if (slug === GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_SLUG)
+    return GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_JSON_LD;
   if (slug === ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_SLUG)
     return ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_JSON_LD;
   if (slug === DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_SLUG)
@@ -5792,6 +5839,82 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
           text: item.answer,
         },
       })),
+    },
+  ],
+} as const;
+
+export const GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_FAQ: FaqItem[] =
+  [
+    {
+      question: "What is a Google backstop?",
+      answer:
+        "It is Google's promise to stand behind certain obligations of Fluidstack under the Lake Mariner leases. After a payment default or insolvency of the tenant, Google can pay the lease's termination fee. Or it can pay the rent due and take over the lease as the tenant.",
+    },
+    {
+      question: "Does Google guarantee TeraWulf's notes?",
+      answer:
+        "No. The filings we read say Google backstops certain tenant obligations under the leases. Separately, an affiliate of Google agreed with the collateral agent to pay the termination fee.",
+    },
+    {
+      question: "When does the backstop start?",
+      answer:
+        "On the commencement date of each Fluidstack lease. TeraWulf said delivering one building in early July 2026 met the conditions for $600 million of Google's credit support to become effective.",
+    },
+    {
+      question: "Why did Google get warrants?",
+      answer:
+        "The filing says the warrants were issued in consideration for Google providing the backstop. The filings do not say why Google agreed.",
+    },
+    {
+      question: "How big are the notes?",
+      answer: "$3.2 billion, at 7.750 percent, due October 15, 2030.",
+    },
+    {
+      question: "What period does this post cover?",
+      answer: "Filings through the quarter ended September 30, 2026.",
+    },
+  ];
+
+/**
+ * Article + FAQPage JSON-LD from the draft @graph, pasted as-is.
+ * FAQ answers match the visible FAQ word for word.
+ */
+export const GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "When Google's Backstop Starts at TeraWulf, Explained",
+      description:
+        "TeraWulf sold $3.2 billion of notes. Google's backstop on the Fluidstack leases starts lease by lease. See who stands behind the rent, and when.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-23",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+      mainEntityOfPage:
+        "https://www.lambdavp.com/blog/google-backstop-terawulf-fluidstack-data-center-notes",
+    },
+    {
+      "@type": "FAQPage",
+      datePublished: "2026-12-23",
+      mainEntity:
+        GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_FAQ.map(
+          (item) => ({
+            "@type": "Question",
+            name: item.question,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: item.answer,
+            },
+          }),
+        ),
     },
   ],
 } as const;
