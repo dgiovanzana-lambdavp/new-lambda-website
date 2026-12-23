@@ -23,7 +23,7 @@ export default function FounderCtaBlock({
 
   function onClick(cta: "form" | "linkedin_dm") {
     track(
-      "blog_cta_clicked",
+      "blog_cta_click",
       { position, cta, post_slug: postSlug },
       { send_instantly: true },
     );
