@@ -3,9 +3,12 @@ import Link from "next/link";
 import TableWrap from "./TableWrap";
 import Faq from "./Faq";
 import {
+  COMMON_STOCK_FINANCING_POST,
+  WHAT_ARE_RESTRICTED_SECURITIES_POST,
   WHAT_IS_AN_ACCREDITED_INVESTOR_FAQ,
   WHAT_IS_AN_ACCREDITED_INVESTOR_HEADINGS,
   WHAT_IS_AN_ACCREDITED_INVESTOR_POST,
+  WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST,
 } from "@/lib/blog/posts";
 
 const H = Object.fromEntries(
@@ -607,6 +610,24 @@ export default function WhatIsAnAccreditedInvestorPostContent() {
       </p>
       <h2 id={H["Frequently asked questions"]}>Frequently asked questions</h2>
       <Faq items={WHAT_IS_AN_ACCREDITED_INVESTOR_FAQ} />
+      <h2 id={H["Related reading"]}>Related reading</h2>
+      <ul>
+        <li>
+          <Link href={`/blog/${WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST.slug}`}>
+            Investors if venture funds won't
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${WHAT_ARE_RESTRICTED_SECURITIES_POST.slug}`}>
+            What are restricted securities
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${COMMON_STOCK_FINANCING_POST.slug}`}>
+            Common stock financing for GovTech software
+          </Link>
+        </li>
+      </ul>
       <p>
         <em>
           This post is general education, not financial, legal, accounting, or tax

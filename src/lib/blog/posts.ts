@@ -17,6 +17,7 @@ const H2_TEXTS = [
   "How to negotiate and structure contracts to shrink the gap",
   "What Lambda Capital offers GovTech software companies",
   "Frequently asked questions",
+  "Related reading",
 ] as const;
 
 export const POST_HEADINGS: BlogHeading[] = H2_TEXTS.map((text) => ({
@@ -52,6 +53,7 @@ const PROMPT_PAYMENT_H2_TEXTS = [
   "A practical playbook when an agency or city pays late",
   "What the law does not fix: the cash gap",
   "Frequently asked questions",
+  "Related reading",
 ] as const;
 
 export const PROMPT_PAYMENT_HEADINGS: BlogHeading[] = PROMPT_PAYMENT_H2_TEXTS.map(
@@ -89,6 +91,7 @@ const UPFRONT_PAYMENT_H2_TEXTS = [
   "How to ask for upfront annual billing",
   "When upfront billing is not available: closing the cash gap",
   "Frequently asked questions",
+  "Related reading",
 ] as const;
 
 export const UPFRONT_PAYMENT_HEADINGS: BlogHeading[] =
@@ -126,6 +129,7 @@ const IMPLEMENTATION_MILESTONES_H2_TEXTS = [
   "Federal contracts: commercial interim and advance payments, and performance-based payments",
   "When the schedule still leaves a gap",
   "Frequently asked questions",
+  "Related reading",
 ] as const;
 
 export const IMPLEMENTATION_MILESTONES_HEADINGS: BlogHeading[] =
@@ -1587,6 +1591,7 @@ const WHAT_IF_YOUR_EXISTING_INVESTORS_DONT_FOLLOW_ON_H2_TEXTS = [
   "What should you work out first if your existing investors are not following on?",
   "What is the next step if you want capital to keep growing?",
   "Frequently asked questions",
+  "Related reading",
   "About Lambda Capital",
 ] as const;
 
@@ -1628,6 +1633,7 @@ const HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_H2_TEXTS = [
   "What should you work out first if you want to grow without another venture round?",
   "What is the next step if you want capital to keep growing?",
   "Frequently asked questions",
+  "Related reading",
   "About Lambda Capital",
 ] as const;
 
@@ -1671,6 +1677,7 @@ const WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_H2_TEXTS = [
   "What should you work out first when venture rounds are taking longer?",
   "What is the next step if you want capital to keep growing?",
   "Frequently asked questions",
+  "Related reading",
   "About Lambda Capital",
 ] as const;
 
@@ -1712,6 +1719,7 @@ const WHAT_HAPPENS_TO_YOUR_COMPANY_IF_AN_INVESTOR_SELLS_ITS_SHARES_H2_TEXTS = [
   "What should you do first if an investor says it wants to sell?",
   "What is the next step if you want capital to keep growing?",
   "Frequently asked questions",
+  "Related reading",
   "About Lambda Capital",
 ] as const;
 
@@ -1758,6 +1766,7 @@ const CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_H2_TEXTS = [
   "What should you work out first before you look at SBIR?",
   "What is the next step if you want capital to keep growing?",
   "Frequently asked questions",
+  "Related reading",
   "About Lambda Capital",
 ] as const;
 
@@ -1849,6 +1858,7 @@ const WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_H2_TEXTS = [
   "What should you work out first before you look at a new kind of investor?",
   "What is the next step if you want capital to keep growing?",
   "Frequently asked questions",
+  "Related reading",
   "About Lambda Capital",
 ] as const;
 
@@ -1981,6 +1991,7 @@ const WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_H2_TEXTS = [
   "What should you do first if a down round is on the table?",
   "What is the next step if you want capital to keep growing?",
   "Frequently asked questions",
+  "Related reading",
   "About Lambda Capital",
 ] as const;
 
@@ -2023,6 +2034,7 @@ const WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_H2_TEXTS = [
   "What should you do first if you hold SAFEs or notes and the round is not coming?",
   "What is the next step if you want capital to keep growing?",
   "Frequently asked questions",
+  "Related reading",
   "About Lambda Capital",
 ] as const;
 
@@ -2068,6 +2080,7 @@ const WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_H2_TEXTS = [
   "Who has to agree before you take new financing?",
   "What is the next step if you want capital to keep growing?",
   "Frequently asked questions",
+  "Related reading",
   "About Lambda Capital",
 ] as const;
 
@@ -2109,6 +2122,7 @@ const HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_H2_TEXTS = [
   "Does getting profitable mean you can never raise money again?",
   "What is the next step if you want capital to keep growing?",
   "Frequently asked questions",
+  "Related reading",
   "About Lambda Capital",
 ] as const;
 
@@ -2151,6 +2165,7 @@ const OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_H2_TEXTS = [
   "How is growth capital different from another venture round?",
   "What should you do first when the round is not coming?",
   "Frequently asked questions",
+  "Related reading",
   "About Lambda Capital",
 ] as const;
 
@@ -2191,6 +2206,7 @@ const WHAT_IS_A_BALANCE_SHEET_H2_TEXTS = [
   "What are the lines inside the equity section?",
   "How is a balance sheet different from an income statement?",
   "Frequently asked questions",
+  "Related reading",
   "About Lambda Capital",
 ] as const;
 
@@ -2230,6 +2246,7 @@ const WHAT_ARE_RESTRICTED_SECURITIES_H2_TEXTS = [
   "Are restricted securities the same as restricted stock?",
   "Why are private company shares often hard to sell, and why does this matter when you issue shares?",
   "Frequently asked questions",
+  "Related reading",
   "About Lambda Capital",
 ] as const;
 
@@ -2269,6 +2286,7 @@ const WHAT_IS_AN_ACCREDITED_INVESTOR_H2_TEXTS = [
   "Why does the accredited label matter when your company raises money?",
   "What is a Form D, and is it public?",
   "Frequently asked questions",
+  "Related reading",
   "About Lambda Capital",
 ] as const;
 
@@ -2307,6 +2325,7 @@ const WHAT_IS_A_CAP_TABLE_H2_TEXTS = [
   "What is dilution, and how does a cap table change?",
   "Is a cap table the same thing as market cap?",
   "Frequently asked questions",
+  "Related reading",
   "About Lambda Capital",
 ] as const;
 

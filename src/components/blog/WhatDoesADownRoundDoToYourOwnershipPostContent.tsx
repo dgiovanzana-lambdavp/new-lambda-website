@@ -6,6 +6,9 @@ import {
   WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_FAQ,
   WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_HEADINGS,
   WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_POST,
+  WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_POST,
+  WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST,
+  WHAT_IS_A_CAP_TABLE_POST,
 } from "@/lib/blog/posts";
 
 const H = Object.fromEntries(
@@ -361,6 +364,24 @@ export default function WhatDoesADownRoundDoToYourOwnershipPostContent() {
       </p>
       <h2 id={H["Frequently asked questions"]}>Frequently asked questions</h2>
       <Faq items={WHAT_DOES_A_DOWN_ROUND_DO_TO_YOUR_OWNERSHIP_FAQ} />
+      <h2 id={H["Related reading"]}>Related reading</h2>
+      <ul>
+        <li>
+          <Link href={`/blog/${WHAT_IS_A_CAP_TABLE_POST.slug}`}>
+            What is a cap table
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST.slug}`}>
+            Preferred stock if you stop raising
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_POST.slug}`}>
+            SAFE if you never raise another round
+          </Link>
+        </li>
+      </ul>
       <p>
         <em>
           This post is general education, not financial, legal, accounting, or tax

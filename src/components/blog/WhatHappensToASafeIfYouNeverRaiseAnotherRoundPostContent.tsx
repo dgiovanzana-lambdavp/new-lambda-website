@@ -3,9 +3,12 @@ import Link from "next/link";
 import TableWrap from "./TableWrap";
 import Faq from "./Faq";
 import {
+  COMMON_STOCK_FINANCING_POST,
+  OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST,
   WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_FAQ,
   WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_HEADINGS,
   WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_POST,
+  WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST,
 } from "@/lib/blog/posts";
 
 const H = Object.fromEntries(
@@ -397,6 +400,24 @@ export default function WhatHappensToASafeIfYouNeverRaiseAnotherRoundPostContent
       </p>
       <h2 id={H["Frequently asked questions"]}>Frequently asked questions</h2>
       <Faq items={WHAT_HAPPENS_TO_A_SAFE_IF_YOU_NEVER_RAISE_ANOTHER_ROUND_FAQ} />
+      <h2 id={H["Related reading"]}>Related reading</h2>
+      <ul>
+        <li>
+          <Link href={`/blog/${WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST.slug}`}>
+            Preferred stock if you stop raising
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${COMMON_STOCK_FINANCING_POST.slug}`}>
+            Common stock financing for GovTech software
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST.slug}`}>
+            Options if you can't raise your next round
+          </Link>
+        </li>
+      </ul>
       <p>
         <em>
           This post is general education, not financial, legal, accounting, or tax

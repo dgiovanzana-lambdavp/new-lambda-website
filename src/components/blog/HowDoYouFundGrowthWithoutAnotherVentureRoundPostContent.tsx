@@ -7,6 +7,9 @@ import {
   HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_FAQ,
   HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_HEADINGS,
   HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_POST,
+  HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST,
+  OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST,
+  SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_POST,
 } from "@/lib/blog/posts";
 
 const H = Object.fromEntries(
@@ -273,6 +276,24 @@ export default function HowDoYouFundGrowthWithoutAnotherVentureRoundPostContent(
       </p>
       <h2 id={H["Frequently asked questions"]}>Frequently asked questions</h2>
       <Faq items={HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_FAQ} />
+      <h2 id={H["Related reading"]}>Related reading</h2>
+      <ul>
+        <li>
+          <Link href={`/blog/${HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST.slug}`}>
+            Get to profitability without a new round
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST.slug}`}>
+            Options if you can't raise your next round
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_POST.slug}`}>
+            Self funded growth for government contractors
+          </Link>
+        </li>
+      </ul>
       <p>
         <em>
           This post is general education, not financial, legal, accounting, or tax advice.
