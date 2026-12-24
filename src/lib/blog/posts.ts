@@ -1263,6 +1263,50 @@ export const NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST: BlogPostM
     breadcrumbsTitle: "Nvidia Cloud Revenue Sharing and AI Financing",
   };
 
+const IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_SLUG =
+  "is-capital-planned-for-venture-funds-money-for-your-company";
+
+const IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_DATE =
+  "2026-12-24";
+
+const IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_H2_TEXTS = [
+  "The direct answer",
+  "Is capital planned for venture funds money for your company?",
+  "What does an SEC staff report say about capital planned for venture funds?",
+  "Do plans to invest more capital into venture funds say anything about your company?",
+  "What can you still choose if investors plan to put more capital into venture funds?",
+  "What should you work out first if investors plan to put more capital into venture funds?",
+  "What is the next step if you want capital to keep growing?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_HEADINGS: BlogHeading[] =
+  IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_H2_TEXTS.map(
+    (text) => ({
+      id: slugifyHeading(text),
+      text,
+    }),
+  );
+
+export const IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_POST: BlogPostMeta =
+  {
+    slug: IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_SLUG,
+    metaTitle:
+      "Is Capital Planned for Venture Funds Money for Your Company?",
+    h1: "Is Capital Planned for Venture Funds Money for Your Company?",
+    description:
+      "An SEC staff report: a larger share of investors reported that they planned to invest more capital into VC funds in 2025. That is not money for your company.",
+    category: "Growth capital",
+    date: IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_DATE,
+    updated: IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage: `/blog/featured-${IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_SLUG}-hero.jpg`,
+    ogImage: `/og/blog-${IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_SLUG}.jpg`,
+    breadcrumbsTitle: "Venture Fund Plans and Your Company",
+  };
+
 const GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_SLUG =
   "google-backstop-terawulf-fluidstack-data-center-notes";
 
@@ -3168,6 +3212,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_POST,
   GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_POST,
   ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_POST,
   DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_POST,
@@ -3334,6 +3379,10 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_HEADINGS;
   if (slug === GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_SLUG)
     return GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_HEADINGS;
+  if (
+    slug === IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_SLUG
+  )
+    return IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_HEADINGS;
   if (slug === ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_SLUG)
     return ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_HEADINGS;
   if (slug === DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_SLUG)
@@ -3499,6 +3548,10 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_JSON_LD;
   if (slug === GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_SLUG)
     return GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_JSON_LD;
+  if (
+    slug === IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_SLUG
+  )
+    return IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_JSON_LD;
   if (slug === ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_SLUG)
     return ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_JSON_LD;
   if (slug === DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_SLUG)
@@ -5918,6 +5971,83 @@ export const GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_JSON_LD = {
     },
   ],
 } as const;
+
+export const IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_FAQ: FaqItem[] =
+  [
+    {
+      question:
+        "Is capital planned for venture funds money for your company?",
+      answer:
+        "No. Capital that investors plan to put into venture funds and money for your company are separate things.",
+    },
+    {
+      question:
+        "What does an SEC staff report say about capital planned for venture funds?",
+      answer:
+        "An SEC staff report says a larger share of investors reported that they planned to invest more capital into VC funds in 2025.",
+    },
+    {
+      question:
+        "Do plans to invest more capital into venture funds say anything about your company?",
+      answer:
+        "The report describes plans by investors in venture funds. It does not describe your company, and it does not say whether your next round will come.",
+    },
+    {
+      question:
+        "What can you still choose if investors plan to put more capital into venture funds?",
+      answer: "You can still choose how to fund growth.",
+    },
+    {
+      question:
+        "What should you work out first if investors plan to put more capital into venture funds?",
+      answer:
+        "Write down the growth you want to fund. Read your company papers with your lawyer and your board. List the places money for the company can come from.",
+    },
+    {
+      question: "Who offers growth capital to venture backed software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_JSON_LD =
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline:
+          "Is Capital Planned for Venture Funds Money for Your Company?",
+        description:
+          "An SEC staff report: a larger share of investors reported that they planned to invest more capital into VC funds in 2025. That is not money for your company.",
+        author: {
+          "@type": "Person",
+          name: "Domenic Giovanzana",
+          jobTitle: "Founder and General Partner",
+        },
+        datePublished: "2026-12-24",
+        publisher: {
+          "@type": "Organization",
+          name: "Lambda Capital",
+          url: "https://www.lambdavp.com",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity:
+          IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_FAQ.map(
+            (item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: item.answer,
+              },
+            }),
+          ),
+      },
+    ],
+  } as const;
 
 export const ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_FAQ: FaqItem[] =
   [
