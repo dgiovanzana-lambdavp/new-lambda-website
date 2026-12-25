@@ -1263,6 +1263,47 @@ export const NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST: BlogPostM
     breadcrumbsTitle: "Nvidia Cloud Revenue Sharing and AI Financing",
   };
 
+const SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_SLUG =
+  "should-your-growth-plan-follow-the-venture-fund-cycle";
+
+const SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_DATE =
+  "2026-12-25";
+
+const SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_H2_TEXTS = [
+  "The direct answer",
+  "Should your growth plan follow the venture fund cycle?",
+  "What does an SEC staff report say about how VC works?",
+  "Does how venture funds work set the pace for your growth plan?",
+  "What can you still choose if your growth plan does not follow the venture fund cycle?",
+  "What should you work out first for your own growth plan?",
+  "What is the next step if you want capital to keep growing?",
+  "Frequently asked questions",
+  "About Lambda Capital",
+] as const;
+
+export const SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_HEADINGS: BlogHeading[] =
+  SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_H2_TEXTS.map((text) => ({
+    id: slugifyHeading(text),
+    text,
+  }));
+
+export const SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_POST: BlogPostMeta =
+  {
+    slug: SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_SLUG,
+    metaTitle: "Should Your Growth Plan Follow the Venture Fund Cycle?",
+    h1: "Should Your Growth Plan Follow the Venture Fund Cycle?",
+    description:
+      "An SEC staff report says that after proceeds are distributed to investors, many investors invest in new funds. Your growth plan need not follow that cycle.",
+    category: "Growth capital",
+    date: SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_DATE,
+    updated: SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage: `/blog/featured-${SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_SLUG}-hero.jpg`,
+    ogImage: `/og/blog-${SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_SLUG}.jpg`,
+    breadcrumbsTitle: "Venture Fund Cycle and Your Growth Plan",
+  };
+
 const IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_SLUG =
   "is-capital-planned-for-venture-funds-money-for-your-company";
 
@@ -3212,6 +3253,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_POST,
   IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_POST,
   GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_POST,
   ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_POST,
@@ -3379,6 +3421,8 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_HEADINGS;
   if (slug === GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_SLUG)
     return GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_HEADINGS;
+  if (slug === SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_SLUG)
+    return SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_HEADINGS;
   if (
     slug === IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_SLUG
   )
@@ -3548,6 +3592,8 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_JSON_LD;
   if (slug === GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_SLUG)
     return GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_JSON_LD;
+  if (slug === SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_SLUG)
+    return SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_JSON_LD;
   if (
     slug === IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_SLUG
   )
@@ -5968,6 +6014,77 @@ export const GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_JSON_LD = {
             },
           }),
         ),
+    },
+  ],
+} as const;
+
+export const SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_FAQ: FaqItem[] =
+  [
+    {
+      question: "Should your growth plan follow the venture fund cycle?",
+      answer:
+        "No. The steps a venture fund follows belong to the fund, and your growth plan belongs to your company.",
+    },
+    {
+      question: "What does an SEC staff report say about how VC works?",
+      answer:
+        "An SEC staff report says that after proceeds are distributed to investors, many investors invest in new funds.",
+    },
+    {
+      question:
+        "Does how venture funds work set the pace for your growth plan?",
+      answer:
+        "No. The report describes how VC works. It does not set a pace for your company, and it does not say whether your next round will come.",
+    },
+    {
+      question:
+        "What can you still choose if your growth plan does not follow the venture fund cycle?",
+      answer: "You can still choose how to fund growth.",
+    },
+    {
+      question: "What should you work out first for your own growth plan?",
+      answer:
+        "Write down the growth you want to fund. Read your company papers with your lawyer and your board. List the places money for the company can come from.",
+    },
+    {
+      question: "Who offers growth capital to venture backed software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Should Your Growth Plan Follow the Venture Fund Cycle?",
+      description:
+        "An SEC staff report says that after proceeds are distributed to investors, many investors invest in new funds. Your growth plan need not follow that cycle.",
+      author: {
+        "@type": "Person",
+        name: "Domenic Giovanzana",
+        jobTitle: "Founder and General Partner",
+      },
+      datePublished: "2026-12-25",
+      publisher: {
+        "@type": "Organization",
+        name: "Lambda Capital",
+        url: "https://www.lambdavp.com",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_FAQ.map(
+        (item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        }),
+      ),
     },
   ],
 } as const;
