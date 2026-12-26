@@ -1263,6 +1263,53 @@ export const NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST: BlogPostM
     breadcrumbsTitle: "Nvidia Cloud Revenue Sharing and AI Financing",
   };
 
+const WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_SLUG =
+  "which-alternative-to-venture-capital-fits-your-b2b-software-company";
+
+const WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_DATE =
+  "2026-12-26";
+
+const WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_H2_TEXTS =
+  [
+    "The direct answer",
+    "Which alternative to venture capital fits your B2B software company?",
+    "What is revenue based financing?",
+    "What is venture debt?",
+    "What is growth capital?",
+    "How do revenue based financing, venture debt, and growth capital compare?",
+    "What should you work out first before you compare alternatives?",
+    "What is the next step if you want capital to keep growing?",
+    "Frequently asked questions",
+    "About Lambda Capital",
+  ] as const;
+
+export const WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_HEADINGS: BlogHeading[] =
+  WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_H2_TEXTS.map(
+    (text) => ({
+      id: slugifyHeading(text),
+      text,
+    }),
+  );
+
+export const WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_POST: BlogPostMeta =
+  {
+    slug: WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_SLUG,
+    metaTitle:
+      "Which Alternative to Venture Capital Fits Your B2B Software Company?",
+    h1: "Which Alternative to Venture Capital Fits Your B2B Software Company?",
+    description:
+      "Alternatives to venture capital for B2B software founders, compared: revenue based financing, venture debt, and growth capital, and the problem each tends to fit.",
+    category: "Growth capital",
+    date: WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_DATE,
+    updated:
+      WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage: `/blog/featured-${WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_SLUG}-hero.jpg`,
+    ogImage: `/og/blog-${WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_SLUG}.jpg`,
+    breadcrumbsTitle: "Venture Capital Alternatives for B2B Software",
+  };
+
 const SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_SLUG =
   "should-your-growth-plan-follow-the-venture-fund-cycle";
 
@@ -3253,6 +3300,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_POST,
   SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_POST,
   IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_POST,
   GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_POST,
@@ -3421,6 +3469,11 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_HEADINGS;
   if (slug === GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_SLUG)
     return GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_HEADINGS;
+  if (
+    slug ===
+    WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_SLUG
+  )
+    return WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_HEADINGS;
   if (slug === SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_SLUG)
     return SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_HEADINGS;
   if (
@@ -3592,6 +3645,11 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_JSON_LD;
   if (slug === GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_SLUG)
     return GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_JSON_LD;
+  if (
+    slug ===
+    WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_SLUG
+  )
+    return WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_JSON_LD;
   if (slug === SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_SLUG)
     return SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_JSON_LD;
   if (
@@ -6017,6 +6075,82 @@ export const GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_JSON_LD = {
     },
   ],
 } as const;
+
+export const WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_FAQ: FaqItem[] =
+  [
+    {
+      question:
+        "Which alternative to venture capital fits your B2B software company?",
+      answer:
+        "The one that fits the problem you need to solve. Revenue based financing, venture debt, and growth capital each fit a different problem.",
+    },
+    {
+      question: "What is revenue based financing?",
+      answer:
+        "Revenue based financing is money a company repays as a share of its sales or revenue.",
+    },
+    {
+      question: "What is venture debt?",
+      answer:
+        "Venture debt is borrowed money offered to venture backed companies, and the company repays it over time.",
+    },
+    {
+      question: "What is growth capital?",
+      answer:
+        "Growth capital is money from an investor to fund growth. It is for companies that are profitable or working toward profit. They do not plan on more venture rounds.",
+    },
+    {
+      question:
+        "What should you work out first before you compare alternatives?",
+      answer:
+        "Start with the problem you need to solve and the growth you want to fund. Read your company papers with your lawyer and your board.",
+    },
+    {
+      question:
+        "Who offers growth capital to venture backed software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_JSON_LD =
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline:
+          "Which Alternative to Venture Capital Fits Your B2B Software Company?",
+        description:
+          "Alternatives to venture capital for B2B software founders, compared: revenue based financing, venture debt, and growth capital, and the problem each tends to fit.",
+        author: {
+          "@type": "Person",
+          name: "Domenic Giovanzana",
+          jobTitle: "Founder and General Partner",
+        },
+        datePublished: "2026-12-26",
+        publisher: {
+          "@type": "Organization",
+          name: "Lambda Capital",
+          url: "https://www.lambdavp.com",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity:
+          WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_FAQ.map(
+            (item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: item.answer,
+              },
+            }),
+          ),
+      },
+    ],
+  } as const;
 
 export const SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_FAQ: FaqItem[] =
   [
