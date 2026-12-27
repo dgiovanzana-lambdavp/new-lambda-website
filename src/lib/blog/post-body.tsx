@@ -50,6 +50,7 @@ import NvidiaRevenueSharingCloudProvidersAiFinancingPostContent from "@/componen
 import GoogleBackstopTerawulfFluidstackDataCenterNotesPostContent from "@/components/blog/GoogleBackstopTerawulfFluidstackDataCenterNotesPostContent";
 import IsCapitalPlannedForVentureFundsMoneyForYourCompanyPostContent from "@/components/blog/IsCapitalPlannedForVentureFundsMoneyForYourCompanyPostContent";
 import ShouldYourGrowthPlanFollowTheVentureFundCyclePostContent from "@/components/blog/ShouldYourGrowthPlanFollowTheVentureFundCyclePostContent";
+import HowDoesSbicFinancingCompareWithGrowthCapitalForB2BSoftwareCompaniesPostContent from "@/components/blog/HowDoesSbicFinancingCompareWithGrowthCapitalForB2BSoftwareCompaniesPostContent";
 import WhichAlternativeToVentureCapitalFitsYourB2BSoftwareCompanyPostContent from "@/components/blog/WhichAlternativeToVentureCapitalFitsYourB2BSoftwareCompanyPostContent";
 import AreDownRoundsAtRecordHighLevelsASignAboutYourCompanyPostContent from "@/components/blog/AreDownRoundsAtRecordHighLevelsASignAboutYourCompanyPostContent";
 import DoBiggerVentureDealsChangeHowYouFundGrowthPostContent from "@/components/blog/DoBiggerVentureDealsChangeHowYouFundGrowthPostContent";
@@ -102,6 +103,7 @@ import {
   GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_POST,
   IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_POST,
   SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_POST,
+  HOW_DOES_SBIC_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST,
   WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_POST,
   ARE_DOWN_ROUNDS_AT_RECORD_HIGH_LEVELS_A_SIGN_ABOUT_YOUR_COMPANY_POST,
   DO_BIGGER_VENTURE_DEALS_CHANGE_HOW_YOU_FUND_GROWTH_POST,
@@ -170,6 +172,13 @@ export function BlogPostBody({ slug }: { slug: string }) {
     slug === GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_POST.slug
   )
     return <GoogleBackstopTerawulfFluidstackDataCenterNotesPostContent />;
+  if (
+    slug ===
+    HOW_DOES_SBIC_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST.slug
+  )
+    return (
+      <HowDoesSbicFinancingCompareWithGrowthCapitalForB2BSoftwareCompaniesPostContent />
+    );
   if (
     slug ===
     WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_POST.slug
