@@ -1263,6 +1263,53 @@ export const NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST: BlogPostM
     breadcrumbsTitle: "Nvidia Cloud Revenue Sharing and AI Financing",
   };
 
+const HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG =
+  "how-does-ssbci-funding-compare-with-growth-capital-for-b2b-software-companies";
+
+const HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_DATE =
+  "2026-12-28";
+
+const HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_H2_TEXTS =
+  [
+    "The direct answer",
+    "How does SSBCI funding compare with growth capital for B2B software companies?",
+    "What is SSBCI?",
+    "What forms can SSBCI funding take?",
+    "How do you find the SSBCI programs where your company is based?",
+    "When does each option fit your B2B software company?",
+    "What should you work out first before you compare SSBCI funding and growth capital?",
+    "What is the next step if you want capital to keep growing?",
+    "Frequently asked questions",
+    "About Lambda Capital",
+  ] as const;
+
+export const HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_HEADINGS: BlogHeading[] =
+  HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_H2_TEXTS.map(
+    (text) => ({
+      id: slugifyHeading(text),
+      text,
+    }),
+  );
+
+export const HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST: BlogPostMeta =
+  {
+    slug: HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG,
+    metaTitle:
+      "How Does SSBCI Funding Compare with Growth Capital for B2B Software Companies?",
+    h1: "How Does SSBCI Funding Compare with Growth Capital for B2B Software Companies?",
+    description:
+      "SSBCI funding and growth capital are alternatives to venture capital for B2B software companies. Lambda Capital explains how each works and when each may fit.",
+    category: "Growth capital",
+    date: HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_DATE,
+    updated:
+      HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage: `/blog/featured-${HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG}-hero.jpg`,
+    ogImage: `/og/blog-${HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG}.jpg`,
+    breadcrumbsTitle: "SSBCI Funding vs Growth Capital for B2B Software",
+  };
+
 const HOW_DOES_SBIC_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG =
   "how-does-sbic-financing-compare-with-growth-capital-for-b2b-software-companies";
 
@@ -3347,6 +3394,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST,
   HOW_DOES_SBIC_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST,
   WHICH_ALTERNATIVE_TO_VENTURE_CAPITAL_FITS_YOUR_B2B_SOFTWARE_COMPANY_POST,
   SHOULD_YOUR_GROWTH_PLAN_FOLLOW_THE_VENTURE_FUND_CYCLE_POST,
@@ -3517,6 +3565,11 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_HEADINGS;
   if (slug === GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_SLUG)
     return GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_HEADINGS;
+  if (
+    slug ===
+    HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG
+  )
+    return HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_HEADINGS;
   if (
     slug ===
     HOW_DOES_SBIC_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG
@@ -3698,6 +3751,11 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_JSON_LD;
   if (slug === GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_SLUG)
     return GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_JSON_LD;
+  if (
+    slug ===
+    HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG
+  )
+    return HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_JSON_LD;
   if (
     slug ===
     HOW_DOES_SBIC_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG
@@ -6133,6 +6191,82 @@ export const GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_JSON_LD = {
     },
   ],
 } as const;
+
+export const HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_FAQ: FaqItem[] =
+  [
+    {
+      question:
+        "How does SSBCI funding compare with growth capital for B2B software companies?",
+      answer:
+        "SSBCI funding comes through programs that participating governments design, and growth capital is money from an investor to fund growth. Both are alternatives to venture capital.",
+    },
+    {
+      question: "What is SSBCI?",
+      answer:
+        "SSBCI is the State Small Business Credit Initiative, a U.S. Department of the Treasury program that supports small businesses with capital and technical assistance.",
+    },
+    {
+      question: "What forms can SSBCI funding take?",
+      answer:
+        "SSBCI programs can offer equity or venture capital, and other SSBCI programs help small businesses get debt financing.",
+    },
+    {
+      question:
+        "How do you find the SSBCI programs where your company is based?",
+      answer:
+        "Look at the programs for your state, territory, or Tribal government. The Treasury publishes a list of SSBCI capital programs and their contacts.",
+    },
+    {
+      question: "What is growth capital?",
+      answer:
+        "Growth capital is money from an investor to fund growth. It is for companies that are profitable or working toward profit. They do not plan on more venture rounds.",
+    },
+    {
+      question:
+        "Who offers growth capital to venture backed software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_JSON_LD =
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline:
+          "How Does SSBCI Funding Compare with Growth Capital for B2B Software Companies?",
+        description:
+          "SSBCI funding and growth capital are alternatives to venture capital for B2B software companies. Lambda Capital explains how each works and when each may fit.",
+        author: {
+          "@type": "Person",
+          name: "Domenic Giovanzana",
+          jobTitle: "Founder and General Partner",
+        },
+        datePublished: "2026-12-28",
+        publisher: {
+          "@type": "Organization",
+          name: "Lambda Capital",
+          url: "https://www.lambdavp.com",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity:
+          HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_FAQ.map(
+            (item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: item.answer,
+              },
+            }),
+          ),
+      },
+    ],
+  } as const;
 
 export const HOW_DOES_SBIC_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_FAQ: FaqItem[] =
   [
