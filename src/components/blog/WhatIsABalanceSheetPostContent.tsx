@@ -3,9 +3,12 @@ import Link from "next/link";
 import TableWrap from "./TableWrap";
 import Faq from "./Faq";
 import {
+  FINANCING_STRATEGY_POST,
+  HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST,
   WHAT_IS_A_BALANCE_SHEET_FAQ,
   WHAT_IS_A_BALANCE_SHEET_HEADINGS,
   WHAT_IS_A_BALANCE_SHEET_POST,
+  WHAT_IS_A_CAP_TABLE_POST,
 } from "@/lib/blog/posts";
 
 const H = Object.fromEntries(
@@ -497,6 +500,24 @@ export default function WhatIsABalanceSheetPostContent() {
       </p>
       <h2 id={H["Frequently asked questions"]}>Frequently asked questions</h2>
       <Faq items={WHAT_IS_A_BALANCE_SHEET_FAQ} />
+      <h2 id={H["Related reading"]}>Related reading</h2>
+      <ul>
+        <li>
+          <Link href={`/blog/${WHAT_IS_A_CAP_TABLE_POST.slug}`}>
+            What is a cap table
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST.slug}`}>
+            Get to profitability without a new round
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${FINANCING_STRATEGY_POST.slug}`}>
+            Software company financing strategy
+          </Link>
+        </li>
+      </ul>
       <p>
         <em>
           This post is general education, not financial, legal, accounting, or tax

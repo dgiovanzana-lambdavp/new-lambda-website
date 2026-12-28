@@ -3,9 +3,12 @@ import Link from "next/link";
 import TableWrap from "./TableWrap";
 import Faq from "./Faq";
 import {
+  HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_POST,
   HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_FAQ,
   HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_HEADINGS,
   HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST,
+  OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST,
+  WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_POST,
 } from "@/lib/blog/posts";
 
 const H = Object.fromEntries(
@@ -494,6 +497,24 @@ export default function HowToGetToProfitabilityWithoutANewRoundPostContent() {
       </p>
       <h2 id={H["Frequently asked questions"]}>Frequently asked questions</h2>
       <Faq items={HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_FAQ} />
+      <h2 id={H["Related reading"]}>Related reading</h2>
+      <ul>
+        <li>
+          <Link href={`/blog/${OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST.slug}`}>
+            Options if you can't raise your next round
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_POST.slug}`}>
+            Fund growth without another venture round
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${WHY_IS_IT_TAKING_LONGER_TO_RAISE_A_VENTURE_ROUND_POST.slug}`}>
+            Why venture rounds take longer
+          </Link>
+        </li>
+      </ul>
       <p>
         <em>
           This post is general education, not financial, legal, accounting, or tax advice.

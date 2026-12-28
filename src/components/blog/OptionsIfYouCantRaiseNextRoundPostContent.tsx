@@ -3,9 +3,12 @@ import Link from "next/link";
 import TableWrap from "./TableWrap";
 import Faq from "./Faq";
 import {
+  HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_POST,
+  HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST,
   OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_FAQ,
   OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_HEADINGS,
   OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_POST,
+  WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST,
 } from "@/lib/blog/posts";
 
 const H = Object.fromEntries(
@@ -527,6 +530,24 @@ export default function OptionsIfYouCantRaiseNextRoundPostContent() {
       </p>
       <h2 id={H["Frequently asked questions"]}>Frequently asked questions</h2>
       <Faq items={OPTIONS_IF_YOU_CANT_RAISE_NEXT_ROUND_FAQ} />
+      <h2 id={H["Related reading"]}>Related reading</h2>
+      <ul>
+        <li>
+          <Link href={`/blog/${HOW_TO_GET_TO_PROFITABILITY_WITHOUT_A_NEW_ROUND_POST.slug}`}>
+            Get to profitability without a new round
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${WHAT_HAPPENS_TO_PREFERRED_STOCK_IF_YOU_STOP_RAISING_POST.slug}`}>
+            Preferred stock if you stop raising
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_POST.slug}`}>
+            Fund growth without another venture round
+          </Link>
+        </li>
+      </ul>
       <p>
         <em>
           This post is general education, not financial, legal, accounting, or tax

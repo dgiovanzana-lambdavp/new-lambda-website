@@ -7,6 +7,9 @@ import {
   CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_FAQ,
   CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_HEADINGS,
   CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_POST,
+  HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_POST,
+  SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_POST,
+  WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST,
 } from "@/lib/blog/posts";
 
 const H = Object.fromEntries(
@@ -394,6 +397,24 @@ export default function CanAVentureBackedSoftwareCompanyGetSbirFundingPostConten
       </p>
       <h2 id={H["Frequently asked questions"]}>Frequently asked questions</h2>
       <Faq items={CAN_A_VENTURE_BACKED_SOFTWARE_COMPANY_GET_SBIR_FUNDING_FAQ} />
+      <h2 id={H["Related reading"]}>Related reading</h2>
+      <ul>
+        <li>
+          <Link href={`/blog/${WHO_CAN_INVEST_IN_YOUR_COMPANY_IF_VENTURE_FUNDS_WONT_POST.slug}`}>
+            Investors if venture funds won't
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${HOW_DO_YOU_FUND_GROWTH_WITHOUT_ANOTHER_VENTURE_ROUND_POST.slug}`}>
+            Fund growth without another venture round
+          </Link>
+        </li>
+        <li>
+          <Link href={`/blog/${SELF_FUNDED_GROWTH_GOVERNMENT_CONTRACTORS_POST.slug}`}>
+            Self funded growth for government contractors
+          </Link>
+        </li>
+      </ul>
       <p>
         <em>
           This post is general education, not financial, legal, accounting, or tax advice.
