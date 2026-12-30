@@ -1263,6 +1263,53 @@ export const NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_POST: BlogPostM
     breadcrumbsTitle: "Nvidia Cloud Revenue Sharing and AI Financing",
   };
 
+const APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_SLUG =
+  "applied-digital-coreweave-data-center-notes-tenant-borrower";
+
+const APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_DATE =
+  "2026-12-30";
+
+const APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_H2_TEXTS = [
+  "Who owed the rent when investors bought the notes?",
+  "What did the note holders buy?",
+  "What happens if a building is late or the tenant wants out?",
+  "What changed on March 30, 2026?",
+  "Why would a tenant move its lease into a company that also borrows?",
+  "What is a springing guaranty, and when does it wake up?",
+  "Who stands behind the rent now?",
+  "Where do things stand, and what do the filings not tell us?",
+  "How is this different from the other deals we have covered?",
+  "What can a software CEO take from this?",
+  "Frequently asked questions",
+  "Related reading",
+  "About Lambda Capital",
+] as const;
+
+export const APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_HEADINGS: BlogHeading[] =
+  APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_H2_TEXTS.map(
+    (text) => ({
+      id: slugifyHeading(text),
+      text,
+    }),
+  );
+
+export const APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_POST: BlogPostMeta =
+  {
+    slug: APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_SLUG,
+    metaTitle: "Who Backs the Rent on Applied Digital's Notes?",
+    h1: "Who Really Stands Behind the Rent on Applied Digital's $2.35 Billion Notes?",
+    description:
+      "An Applied Digital unit sold $2.35 billion of notes. Four months later the tenant moved leases into a borrower. See what stands behind the rent.",
+    category: "AI buildout SPVs",
+    date: APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_DATE,
+    updated: APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage: `/blog/featured-${APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_SLUG}-hero.jpg`,
+    ogImage: `/og/blog-${APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_SLUG}.jpg`,
+    breadcrumbsTitle: "Applied Digital Notes and CoreWeave Tenant",
+  };
+
 const HOW_DOES_CDFI_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG =
   "how-does-cdfi-financing-compare-with-growth-capital-for-b2b-software-companies";
 
@@ -3441,6 +3488,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_POST,
   HOW_DOES_CDFI_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST,
   HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST,
   HOW_DOES_SBIC_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST,
@@ -3613,6 +3661,10 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_HEADINGS;
   if (slug === GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_SLUG)
     return GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_HEADINGS;
+  if (
+    slug === APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_SLUG
+  )
+    return APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_HEADINGS;
   if (
     slug ===
     HOW_DOES_CDFI_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG
@@ -3804,6 +3856,10 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     return NVIDIA_REVENUE_SHARING_CLOUD_PROVIDERS_AI_FINANCING_JSON_LD;
   if (slug === GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_SLUG)
     return GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_JSON_LD;
+  if (
+    slug === APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_SLUG
+  )
+    return APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_JSON_LD;
   if (
     slug ===
     HOW_DOES_CDFI_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG
@@ -6173,6 +6229,82 @@ export const META_CRUX_AI_GOOGLE_TPU_LEASE_JSON_LD = {
     },
   ],
 } as const;
+
+export const APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_FAQ: FaqItem[] =
+  [
+    {
+      question: "What is a springing guaranty?",
+      answer:
+        "A promise from a parent that starts only if listed events happen.",
+    },
+    {
+      question: "Is CoreWeave, Inc. on the hook for Applied Digital's notes?",
+      answer:
+        "The filings we read do not show CoreWeave, Inc. promising to repay the notes. CoreWeave, Inc. gave a springing guaranty to each landlord. It covers the CoreWeave unit's lease duties after listed events.",
+    },
+    {
+      question: "Who is the tenant?",
+      answer:
+        "Since March 30, 2026, a CoreWeave unit is the tenant of Building 3 and two Building 2 halls. CoreWeave, Inc. stays the tenant of the other two.",
+    },
+    {
+      question: "How big are the notes?",
+      answer:
+        "$2.35 billion. They pay 9.250 percent, are due 2030, and were issued at 97.000 percent of face amount.",
+    },
+    {
+      question: "Why did CoreWeave get a warrant?",
+      answer:
+        "The filing says it was issued in connection with the leases. It does not say why.",
+    },
+    {
+      question: "What period does this post cover?",
+      answer:
+        "Filings through the quarterly report for the period ended August 31, 2026. Also Applied Digital's October 7, 2026 earnings release.",
+    },
+  ];
+
+/**
+ * Article + FAQPage JSON-LD from the draft @graph, pasted as-is.
+ * FAQ answers match the visible FAQ word for word.
+ */
+export const APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_JSON_LD =
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline: "Who Backs the Rent on Applied Digital's Notes?",
+        description:
+          "An Applied Digital unit sold $2.35 billion of notes. Four months later the tenant moved leases into a borrower. See what stands behind the rent.",
+        author: {
+          "@type": "Person",
+          name: "Domenic Giovanzana",
+          jobTitle: "Founder and General Partner",
+        },
+        datePublished: "2026-12-30",
+        publisher: {
+          "@type": "Organization",
+          name: "Lambda Capital",
+          url: "https://www.lambdavp.com",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity:
+          APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_FAQ.map(
+            (item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: item.answer,
+              },
+            }),
+          ),
+      },
+    ],
+  } as const;
 
 export const GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_FAQ: FaqItem[] =
   [
