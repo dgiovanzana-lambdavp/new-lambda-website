@@ -1310,6 +1310,53 @@ export const APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_POST: B
     breadcrumbsTitle: "Applied Digital Notes and CoreWeave Tenant",
   };
 
+const HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG =
+  "how-does-revenue-based-financing-compare-with-growth-capital-for-b2b-software-companies";
+
+const HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_DATE =
+  "2026-12-31";
+
+const HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_H2_TEXTS =
+  [
+    "The direct answer",
+    "How does revenue based financing compare with growth capital for B2B software companies?",
+    "What is revenue based financing?",
+    "How does a company pay back revenue based financing?",
+    "What is growth capital?",
+    "When does each option fit your B2B software company?",
+    "What should you work out first before you compare revenue based financing and growth capital?",
+    "What is the next step if you want capital to keep growing?",
+    "Frequently asked questions",
+    "About Lambda Capital",
+  ] as const;
+
+export const HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_HEADINGS: BlogHeading[] =
+  HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_H2_TEXTS.map(
+    (text) => ({
+      id: slugifyHeading(text),
+      text,
+    }),
+  );
+
+export const HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST: BlogPostMeta =
+  {
+    slug: HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG,
+    metaTitle:
+      "How Does Revenue Based Financing Compare with Growth Capital for B2B Software Companies?",
+    h1: "How Does Revenue Based Financing Compare with Growth Capital for B2B Software Companies?",
+    description:
+      "Revenue based financing and growth capital are alternatives to venture capital for B2B software companies. Lambda Capital explains how each works and when each may fit.",
+    category: "Venture stalled founder series",
+    date: HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_DATE,
+    updated:
+      HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage: `/blog/featured-${HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG}-hero.jpg`,
+    ogImage: `/og/blog-${HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG}.jpg`,
+    breadcrumbsTitle: "Revenue Based Financing vs Growth Capital",
+  };
+
 const HOW_DOES_CDFI_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG =
   "how-does-cdfi-financing-compare-with-growth-capital-for-b2b-software-companies";
 
@@ -3488,6 +3535,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST,
   APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_POST,
   HOW_DOES_CDFI_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST,
   HOW_DOES_SSBCI_FUNDING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST,
@@ -3665,6 +3713,11 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     slug === APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_SLUG
   )
     return APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_HEADINGS;
+  if (
+    slug ===
+    HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG
+  )
+    return HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_HEADINGS;
   if (
     slug ===
     HOW_DOES_CDFI_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG
@@ -3860,6 +3913,11 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     slug === APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_SLUG
   )
     return APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_JSON_LD;
+  if (
+    slug ===
+    HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG
+  )
+    return HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_JSON_LD;
   if (
     slug ===
     HOW_DOES_CDFI_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG
@@ -6381,6 +6439,82 @@ export const GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_JSON_LD = {
     },
   ],
 } as const;
+
+export const HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_FAQ: FaqItem[] =
+  [
+    {
+      question:
+        "How does revenue based financing compare with growth capital for B2B software companies?",
+      answer:
+        "Revenue based financing is paid back as a share of the company's revenue, and growth capital is money from an investor to fund growth. Both are alternatives to venture capital.",
+    },
+    {
+      question: "What is revenue based financing?",
+      answer:
+        "Revenue based financing is money a company pays back as a share of its sales or revenue.",
+    },
+    {
+      question: "How does a company pay back revenue based financing?",
+      answer:
+        "The company pays back a share of its revenue as revenue comes in, so the payments move with that revenue.",
+    },
+    {
+      question: "What is growth capital?",
+      answer:
+        "Growth capital is money from an investor to fund growth. It is for companies that are profitable or working toward profit. They do not plan on more venture rounds.",
+    },
+    {
+      question:
+        "What should you work out first before you compare revenue based financing and growth capital?",
+      answer:
+        "Start with how steady your collected revenue is and the growth you want to fund. Read your company papers with your lawyer and your board.",
+    },
+    {
+      question:
+        "Who offers growth capital to venture backed software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_JSON_LD =
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline:
+          "How Does Revenue Based Financing Compare with Growth Capital for B2B Software Companies?",
+        description:
+          "Revenue based financing and growth capital are alternatives to venture capital for B2B software companies. Lambda Capital explains how each works and when each may fit.",
+        author: {
+          "@type": "Person",
+          name: "Domenic Giovanzana",
+          jobTitle: "Founder and General Partner",
+        },
+        datePublished: "2026-12-31",
+        publisher: {
+          "@type": "Organization",
+          name: "Lambda Capital",
+          url: "https://www.lambdavp.com",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity:
+          HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_FAQ.map(
+            (item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: item.answer,
+              },
+            }),
+          ),
+      },
+    ],
+  } as const;
 
 export const HOW_DOES_CDFI_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_FAQ: FaqItem[] =
   [

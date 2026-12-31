@@ -47,6 +47,7 @@ import WhatHappensToASafeIfYouNeverRaiseAnotherRoundPostContent from "@/componen
 import WhatHappensToPreferredStockIfYouStopRaisingPostContent from "@/components/blog/WhatHappensToPreferredStockIfYouStopRaisingPostContent";
 import HowCoreweaveFinancesGpusOneContractOneLoanCompanyPostContent from "@/components/blog/HowCoreweaveFinancesGpusOneContractOneLoanCompanyPostContent";
 import NvidiaRevenueSharingCloudProvidersAiFinancingPostContent from "@/components/blog/NvidiaRevenueSharingCloudProvidersAiFinancingPostContent";
+import HowDoesRevenueBasedFinancingCompareWithGrowthCapitalForB2BSoftwareCompaniesPostContent from "@/components/blog/HowDoesRevenueBasedFinancingCompareWithGrowthCapitalForB2BSoftwareCompaniesPostContent";
 import AppliedDigitalCoreweaveDataCenterNotesTenantBorrowerPostContent from "@/components/blog/AppliedDigitalCoreweaveDataCenterNotesTenantBorrowerPostContent";
 import GoogleBackstopTerawulfFluidstackDataCenterNotesPostContent from "@/components/blog/GoogleBackstopTerawulfFluidstackDataCenterNotesPostContent";
 import IsCapitalPlannedForVentureFundsMoneyForYourCompanyPostContent from "@/components/blog/IsCapitalPlannedForVentureFundsMoneyForYourCompanyPostContent";
@@ -103,6 +104,7 @@ import {
   WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_POST,
   WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_POST,
   HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_POST,
+  HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST,
   APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_POST,
   GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_POST,
   IS_CAPITAL_PLANNED_FOR_VENTURE_FUNDS_MONEY_FOR_YOUR_COMPANY_POST,
@@ -178,6 +180,13 @@ export function BlogPostBody({ slug }: { slug: string }) {
     slug === GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_POST.slug
   )
     return <GoogleBackstopTerawulfFluidstackDataCenterNotesPostContent />;
+  if (
+    slug ===
+    HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST.slug
+  )
+    return (
+      <HowDoesRevenueBasedFinancingCompareWithGrowthCapitalForB2BSoftwareCompaniesPostContent />
+    );
   if (
     slug ===
     APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_POST.slug
