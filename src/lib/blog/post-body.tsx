@@ -47,6 +47,7 @@ import WhatHappensToASafeIfYouNeverRaiseAnotherRoundPostContent from "@/componen
 import WhatHappensToPreferredStockIfYouStopRaisingPostContent from "@/components/blog/WhatHappensToPreferredStockIfYouStopRaisingPostContent";
 import HowCoreweaveFinancesGpusOneContractOneLoanCompanyPostContent from "@/components/blog/HowCoreweaveFinancesGpusOneContractOneLoanCompanyPostContent";
 import NvidiaRevenueSharingCloudProvidersAiFinancingPostContent from "@/components/blog/NvidiaRevenueSharingCloudProvidersAiFinancingPostContent";
+import HowDoYouChooseAGrowthCapitalProviderForAB2BSoftwareCompanyPostContent from "@/components/blog/HowDoYouChooseAGrowthCapitalProviderForAB2BSoftwareCompanyPostContent";
 import HowDoesNondilutiveFinancingCompareWithGrowthCapitalForB2BSoftwareCompaniesPostContent from "@/components/blog/HowDoesNondilutiveFinancingCompareWithGrowthCapitalForB2BSoftwareCompaniesPostContent";
 import HowDoesRevenueBasedFinancingCompareWithGrowthCapitalForB2BSoftwareCompaniesPostContent from "@/components/blog/HowDoesRevenueBasedFinancingCompareWithGrowthCapitalForB2BSoftwareCompaniesPostContent";
 import AppliedDigitalCoreweaveDataCenterNotesTenantBorrowerPostContent from "@/components/blog/AppliedDigitalCoreweaveDataCenterNotesTenantBorrowerPostContent";
@@ -105,6 +106,7 @@ import {
   WHAT_IF_YOU_ARE_STILL_GROWING_AND_THE_NEXT_VENTURE_ROUND_IS_NOT_COMING_POST,
   WHAT_HAPPENS_IF_YOU_DONT_GET_ALL_THE_FUNDING_YOU_ASKED_FOR_POST,
   HOW_COREWEAVE_FINANCES_GPUS_ONE_CONTRACT_ONE_LOAN_COMPANY_POST,
+  HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_POST,
   HOW_DOES_NONDILUTIVE_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST,
   HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST,
   APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_POST,
@@ -182,6 +184,13 @@ export function BlogPostBody({ slug }: { slug: string }) {
     slug === GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_POST.slug
   )
     return <GoogleBackstopTerawulfFluidstackDataCenterNotesPostContent />;
+  if (
+    slug ===
+    HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_POST.slug
+  )
+    return (
+      <HowDoYouChooseAGrowthCapitalProviderForAB2BSoftwareCompanyPostContent />
+    );
   if (
     slug ===
     HOW_DOES_NONDILUTIVE_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST.slug
