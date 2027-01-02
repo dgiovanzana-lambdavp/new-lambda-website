@@ -1310,6 +1310,53 @@ export const APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_POST: B
     breadcrumbsTitle: "Applied Digital Notes and CoreWeave Tenant",
   };
 
+const HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_SLUG =
+  "how-do-you-choose-a-growth-capital-provider-for-a-b2b-software-company";
+
+const HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_DATE =
+  "2027-01-02";
+
+const HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_H2_TEXTS =
+  [
+    "The direct answer",
+    "How do you choose a growth capital provider for a B2B software company?",
+    "What is growth capital?",
+    "Does the provider invest in companies like yours?",
+    "Will you be comfortable working with the provider?",
+    "What will a growth capital provider want to see from your company?",
+    "How can you learn how a provider works with founders?",
+    "What should you work out first before you talk with growth capital providers?",
+    "What is the next step if you want capital to keep growing?",
+    "Frequently asked questions",
+    "About Lambda Capital",
+  ] as const;
+
+export const HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_HEADINGS: BlogHeading[] =
+  HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_H2_TEXTS.map(
+    (text) => ({
+      id: slugifyHeading(text),
+      text,
+    }),
+  );
+
+export const HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_POST: BlogPostMeta =
+  {
+    slug: HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_SLUG,
+    metaTitle:
+      "How Do You Choose a Growth Capital Provider for a B2B Software Company?",
+    h1: "How Do You Choose a Growth Capital Provider for a B2B Software Company?",
+    description:
+      "Choosing a growth capital provider starts with fit: industry, stage, size, and how you work together. Lambda Capital explains what B2B software founders can check.",
+    category: "Venture stalled founder series",
+    date: HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_DATE,
+    updated: HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_DATE,
+    author: BLOG_AUTHOR.name,
+    authorRole: BLOG_AUTHOR.role,
+    featuredImage: `/blog/featured-${HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_SLUG}-hero.jpg`,
+    ogImage: `/og/blog-${HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_SLUG}.jpg`,
+    breadcrumbsTitle: "Choosing a Growth Capital Provider",
+  };
+
 const HOW_DOES_NONDILUTIVE_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG =
   "how-does-nondilutive-financing-compare-with-growth-capital-for-b2b-software-companies";
 
@@ -3582,6 +3629,7 @@ export const BIG_TECH_EQUITY_POST: BlogPostMeta = {
 };
 
 export const ALL_POSTS: BlogPostMeta[] = [
+  HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_POST,
   HOW_DOES_NONDILUTIVE_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST,
   HOW_DOES_REVENUE_BASED_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_POST,
   APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_POST,
@@ -3761,6 +3809,11 @@ export function getHeadingsForSlug(slug: string): BlogHeading[] {
     slug === APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_SLUG
   )
     return APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_HEADINGS;
+  if (
+    slug ===
+    HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_SLUG
+  )
+    return HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_HEADINGS;
   if (
     slug ===
     HOW_DOES_NONDILUTIVE_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG
@@ -3966,6 +4019,11 @@ export function getArticleFaqGraphJsonLdForSlug(slug: string): object | null {
     slug === APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_SLUG
   )
     return APPLIED_DIGITAL_COREWEAVE_DATA_CENTER_NOTES_TENANT_BORROWER_JSON_LD;
+  if (
+    slug ===
+    HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_SLUG
+  )
+    return HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_JSON_LD;
   if (
     slug ===
     HOW_DOES_NONDILUTIVE_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_SLUG
@@ -6497,6 +6555,82 @@ export const GOOGLE_BACKSTOP_TERAWULF_FLUIDSTACK_DATA_CENTER_NOTES_JSON_LD = {
     },
   ],
 } as const;
+
+export const HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_FAQ: FaqItem[] =
+  [
+    {
+      question:
+        "How do you choose a growth capital provider for a B2B software company?",
+      answer:
+        "Choose by fit. Check whether the provider invests in your industry, at your stage, and at the size you need, and whether you would be comfortable working with it.",
+    },
+    {
+      question: "What is growth capital?",
+      answer:
+        "Growth capital is money from an investor to fund growth. It is for companies that are profitable or working toward profit. They do not plan on more venture rounds.",
+    },
+    {
+      question: "Why does a provider's industry and stage focus matter?",
+      answer:
+        "Some investors specialize in particular industries or company stages, and many funds have policies on minimum investment size and growth stage. Checking that focus first shows whether your company fits.",
+    },
+    {
+      question:
+        "What will a growth capital provider want to see from your company?",
+      answer:
+        "Expect the provider to study your company before it invests. Investors typically review legal and financial disclosures and may meet with management to ask questions.",
+    },
+    {
+      question:
+        "What should you work out first before you talk with growth capital providers?",
+      answer:
+        "Start with the growth you want to fund and how much capital it needs. Read your company papers with your lawyer and your board.",
+    },
+    {
+      question: "Who offers growth capital to B2B software companies?",
+      answer:
+        "Growth capital is one way to fund growth after a venture round stalls. Lambda Capital offers this type of financing, helping companies go from a venture style business to a profitable, cash flow style business.",
+    },
+  ];
+
+export const HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_JSON_LD =
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline:
+          "How Do You Choose a Growth Capital Provider for a B2B Software Company?",
+        description:
+          "Choosing a growth capital provider starts with fit: industry, stage, size, and how you work together. Lambda Capital explains what B2B software founders can check.",
+        author: {
+          "@type": "Person",
+          name: "Domenic Giovanzana",
+          jobTitle: "Founder and General Partner",
+        },
+        datePublished: "2027-01-02",
+        publisher: {
+          "@type": "Organization",
+          name: "Lambda Capital",
+          url: "https://www.lambdavp.com",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity:
+          HOW_DO_YOU_CHOOSE_A_GROWTH_CAPITAL_PROVIDER_FOR_A_B2B_SOFTWARE_COMPANY_FAQ.map(
+            (item) => ({
+              "@type": "Question",
+              name: item.question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: item.answer,
+              },
+            }),
+          ),
+      },
+    ],
+  } as const;
 
 export const HOW_DOES_NONDILUTIVE_FINANCING_COMPARE_WITH_GROWTH_CAPITAL_FOR_B2B_SOFTWARE_COMPANIES_FAQ: FaqItem[] =
   [
